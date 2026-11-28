@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-11-28T22:31:17+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-28T22:11:43+00:00",
+  "reason": "region: latvia, latvian, nato, russia · matched “Breaches Latvian Airspace” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border Latin Times",
+  "tier": "news",
+  "title": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border - Latin Times",
+  "uid": "ca0e70a445db3519",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZTEhKVTlibVhFeEZISmVpMWY2Yk9PTXFwOG82dUZoTUJrMzBERUdNR3ZRWmE1aDFZMjNKcHlpZHlsTnRPSDllOFQyT044M1A2RmVvbW5iTUJESFluZUZLR1I0YUZCZDljdmZPVktwX2haRGptMjNFa3hsZ3FpZw?oc=5",
+  "warning": false
+ }
+]
