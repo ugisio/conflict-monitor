@@ -145,5 +145,26 @@
   "uid": "d0599ed1fe77d83d",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybmF3SmYxeVB1WVhlTi1lNzlOZkxHTjRKdVRuVm56dXlCTklpYkd4MjdaeTFGZVNPT2FmOXZfa2FCQURXRUdkbmk5bm4yZ1pRMUpueGpzZjExdlpGUXFIY1p6QTJIOE1DNnhkUlllQmJfc2_SAXhBVV95cUxNQkh3NVMyTm93QjkzYTA5RUI4eWtWV2RxWjFRWlFWMl8wN3dmVVotMEFNbGRrSGo0YUdUZUcwdjVHZjRHM1UzaVRKRmNqQnVHVEViZVFOVWxhMEFBYlRwZVdiWEpCcC1kRmRaWi1PY3cyZ2NWa1NWVjA?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-29T16:31:28+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-11-29T16:09:50+00:00",
+  "reason": "region: балти, калининград, росси, кремл · matched “угроз (in text)” · another report of a story already in the channel",
+  "repeat_of": "Латвия требует от Ирландии выдать своего гражданина за поддержку России Латвийская Служба госбезопасности добивается экстрадиции 35-летнего …",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Калининградцы вышли на митинг в Праге и требуют прекратить втягивать их регион в войну Активисты Балтийской республиканской партии передали в российское посольство петицию. Протестующие требуют от Кремля прекратить перебрасывать войска в Калининградскую область, остановить размещение там ракет «Искандер-1000» и не допустить в регионе введения военного положения. Также участники акции призывают перестать использовать их регион для военных угроз Польше, Литве и другим европейским странам. В противном случае активисты оставляют за собой право организовать протесты уже в самой Калининградской области. Акция также призвана напомнить о праве народов РФ на самоопределение.",
+  "tier": "osint",
+  "title": "Калининградцы вышли на митинг в Праге и требуют прекратить втягивать их регион в войну Активисты Балтийской республиканской партии передали …",
+  "uid": "57003051e6b37313",
+  "url": "https://t.me/nexta_live/127409",
+  "warning": false
  }
 ]
