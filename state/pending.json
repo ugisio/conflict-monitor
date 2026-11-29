@@ -19,5 +19,26 @@
   "uid": "ca0e70a445db3519",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZTEhKVTlibVhFeEZISmVpMWY2Yk9PTXFwOG82dUZoTUJrMzBERUdNR3ZRWmE1aDFZMjNKcHlpZHlsTnRPSDllOFQyT044M1A2RmVvbW5iTUJESFluZUZLR1I0YUZCZDljdmZPVktwX2haRGptMjNFa3hsZ3FpZw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-29T00:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-29T00:01:00+00:00",
+  "reason": "region: article 5, nato, russia · matched “sabotage”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "How Russian sabotage could trigger Nato’s Article 5 The Times",
+  "tier": "news",
+  "title": "How Russian sabotage could trigger Nato’s Article 5 - The Times",
+  "uid": "b2ae40ccb729d537",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0p4SkdvWU9UZ0FJQ0tQb2dLQ0xaMUpqblEyTXY5cEtVRkVGVy1KVVdaQ2x3Tm5DWHZLRU05WDZuTUVZSGhsTGVabW9YUlNzY3JBc1pNOVc3THljU1p2NnVJSjY5S2s5TVluS0lqWmtGWDhrcU9Za01SYlBZOVBTbnZUSm5pUzZDb2FqLUdJQ0ptTmktWS1Vd202TFRWb3JjN3ptSU9SNU9uRDc4Y0E?oc=5",
+  "warning": false
  }
 ]
