@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-11-29T20:01:25+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-11-29T19:34:09+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border - Latin Times",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Zelensky: We are not ready to legally and officially recognize the temporarily occupied territories. We are not ready to give Putin this gift. It is not just land. These are our homes, our cities, and even the destroyed villages. Despite what he has done to them, they are ours.",
+  "tier": "osint",
+  "title": "Zelensky: We are not ready to legally and officially recognize the temporarily occupied territories. We are not ready to give Putin this gif…",
+  "uid": "2e8af1105959ee5f",
+  "url": "https://t.me/ClashReport/107970",
+  "warning": true
+ }
+]
