@@ -40,5 +40,26 @@
   "uid": "9d8802a3c3b2de71",
   "url": "https://t.me/nexta_live/127380",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-29T10:31:14+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-29T10:00:15+00:00",
+  "reason": "official warning about Russia / NATO · matched “Drone” · another report of a story already in the channel",
+  "repeat_of": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border - Latin Times",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Retired General Warns NATO's $40 Billion Counter-Drone Push Will Fall Short Without One Missing Piece Military.com",
+  "tier": "news",
+  "title": "Retired General Warns NATO's $40 Billion Counter-Drone Push Will Fall Short Without One Missing Piece - Military.com",
+  "uid": "c6db069c762e6322",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbktianRqVXU2aTVSZTUzTWZXOVBSUG9iMDk2V1VEZ19TMFRkeGI0TlBqMWR1TGpVZ29tZ1FNMGNveUZUNEhmbUNJZHdjVWdoOVhFZDlZemZGVlNrNVlYZUxlN3ZzRjJybU9VMnJISmhCY3hFVmQwb2t5SHZBUHNVd1hlME9EalcxeFNtYUJFMzlmT3JnMVVONTUwV3NqZw?oc=5",
+  "warning": true
  }
 ]

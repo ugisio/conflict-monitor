@@ -352,13 +352,20 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "airsp",
+   "billi",
    "breac",
    "drone",
-   "scram"
+   "gener",
+   "missi",
+   "piece",
+   "retir",
+   "scram",
+   "short",
+   "witho"
   ],
   "title": "NATO Jets Scramble as Drone Breaches Latvian Airspace Near the Russian Border - Latin Times",
   "ts": "2026-11-28T22:31:25+00:00"
