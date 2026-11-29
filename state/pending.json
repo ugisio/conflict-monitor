@@ -40,5 +40,26 @@
   "uid": "b2ae40ccb729d537",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0p4SkdvWU9UZ0FJQ0tQb2dLQ0xaMUpqblEyTXY5cEtVRkVGVy1KVVdaQ2x3Tm5DWHZLRU05WDZuTUVZSGhsTGVabW9YUlNzY3JBc1pNOVc3THljU1p2NnVJSjY5S2s5TVluS0lqWmtGWDhrcU9Za01SYlBZOVBTbnZUSm5pUzZDb2FqLUdJQ0ptTmktWS1Vd202TFRWb3JjN3ptSU9SNU9uRDc4Y0E?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-29T04:31:24+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-29T03:33:41+00:00",
+  "reason": "region: estonia, russia · matched “Arson”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot Latin Times",
+  "tier": "news",
+  "title": "Estonia Plans To Shut Three Road Crossings With Russia After Alleged Gru-Linked Arson Plot - Latin Times",
+  "uid": "da1ce4dcfdab8ff3",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0x6NndRWUFhckNJRmJfWmE1T2JNaERfZUZZZEVsWlB0UkFIU1Z4MncwbGs2aG9LTXo1Yl9JZUs2V3RsUXVoTUV5QlRyQnVDM3BrSnQ3X3JSY1g0V0M2Y0ZKQXJTNU5qTi02TTVaX1lCaTk2aUFoRHB0ZXVHbWZEYXdIbzFJUkpi?oc=5",
+  "warning": false
  }
 ]
