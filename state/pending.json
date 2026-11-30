@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-11-30T18:31:17+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T17:46:49+00:00",
+  "reason": "region: article 5, nato, russia · planning/hypothetical wording, softened · matched “trigger Article 5” · another report of a story already in the channel",
+  "repeat_of": "Poland would send troops to Baltics before Nato invokes Article 5, Onet reports - IntelliNews",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "NATO draws red line for Russia: Hybrid attacks could trigger Article 5 RBC-Ukraine",
+  "tier": "news",
+  "title": "NATO draws red line for Russia: Hybrid attacks could trigger Article 5 - RBC-Ukraine",
+  "uid": "9404a26a518a34f4",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONEJ4R24ySm8tRDZiZmV0LTluanYzREZEUlptbnVFd1ZuR2RIbmd0WVlBNGpLMDZGdEdaMDlTaFh0N2ZHNExiSk5IMVU3ZzJ6M3lNN0M5Q0pwalZ5bnh0bEQtb21fX3BldnEwTnNJVkFGdDhETXozb2dXTFlpQWJ2a2htY01mYy1vcldaUlY4MTJIVy1NeGFWZw?oc=5",
+  "warning": false
+ }
+]
