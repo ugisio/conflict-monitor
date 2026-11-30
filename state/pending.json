@@ -40,5 +40,26 @@
   "uid": "9a3acf26a90d8f88",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGNROElwMWVnTTI0OVluYXJReUVrLXY1Xzlma1dRckJOM1NHMWRMclloTi14dVdXZ3VwR0MtVnIzSXQ0UC1NZ3Qwb3BRbmh1cmJsS1dQZ3pqRlZtYjV0dGJxajh2d1ZuTXNKb0VvUG1mUE92WVNnQUZYc2RPbWlhVHNycFRielMwWENVLVVhaDFXckhmYzZSbGpPOTI1bnBCT0NaUzV1a2twUQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-30T21:31:14+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-11-30T21:15:35+00:00",
+  "reason": "region: baltic, russia · matched “drone (in text)” · another report of a story already in the channel",
+  "repeat_of": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Russian cargo ship Baltic Leader is presumed to have sunk off Egypt after a reported attack on Nov. 11. Two sources said small craft and drones likely hit the sanctioned vessel. READ MORE",
+  "tier": "osint",
+  "title": "Russian cargo ship Baltic Leader is presumed to have sunk off Egypt after a reported attack on Nov. 11. Two sources said small craft and dro…",
+  "uid": "4e4e0b7c714eb0c8",
+  "url": "https://t.me/ClashReport/108089",
+  "warning": false
  }
 ]
