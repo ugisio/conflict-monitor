@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-11-30T06:31:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T03:21:16+00:00",
+  "reason": "region: estonia, russia · matched “close border” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia set to close border with Russia amid mounting tensions France 24",
+  "tier": "news",
+  "title": "Estonia set to close border with Russia amid mounting tensions - France 24",
+  "uid": "6a010a3b3ca81bcf",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2U0UlV2V3phWUFhWFRlcUQtTkEtcThWdUNJa3dNaTFRQV83OVo0clozcHVFdjlldGczZVpkN3JPMU51Wkh6VkRURVRkOHRodVRKalFYYVp4TjBKQzgtejRBV2JsTmFrYkxmY0htdlBnSnl3blVTeVgwUzNzSXR2Wk5XTnVJMTJaWTFadXFGdUZ1SFR4Qmh4YlJRaDUyU2xxZ01sWEVUQ1JOOTdLTGc?oc=5",
+  "warning": false
+ }
+]
