@@ -208,5 +208,26 @@
   "uid": "53f990dadaca4609",
   "url": "https://t.me/meduzalive/151290",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-30T16:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T15:16:15+00:00",
+  "reason": "region: estonia, russia · planning/hypothetical wording, softened · matched “closes its border” · another report of a story already in the channel",
+  "repeat_of": "Estonia set to close border with Russia amid mounting tensions - France 24",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Norway prepares for increased traffic as Estonia closes its border with Russia The Barents Observer",
+  "tier": "news",
+  "title": "Norway prepares for increased traffic as Estonia closes its border with Russia - The Barents Observer",
+  "uid": "04813a1b053b4d01",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlFZb1NVUzhCTGZ1dmtCbHZXYUM3UmFpSzZMNHdrS1p0a2tlb2NMTDVaVmQ0TUd3Q2JzSTh0UVZZbmxjVFhJSzVQTjhWcXVKLU11Y2JkTmZzeHR1dFdUV0N6UTFJWTh4SE40R3BUaTBuUmhoVUJzdHprenlOdGNwLVdwcERCQVozTU1kV0VwSFZ6STNvRlNhT2d3Tkd1blYyTG5PT25xV3ZJdHJVbl9GUTBSc2xWZ2ZlanE2ZVRLdVZuSkE?oc=5",
+  "warning": false
  }
 ]
