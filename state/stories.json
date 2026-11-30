@@ -298,5 +298,58 @@
   ],
   "title": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
   "ts": "2026-11-30T12:01:43+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "aircr",
+   "bolst",
+   "deplo",
+   "easte",
+   "flank",
+   "surve"
+  ],
+  "title": "NATO deploys surveillance aircraft to Lithuania to bolster eastern flank - Anadolu Ajansı",
+  "ts": "2026-11-30T13:01:43+00:00"
+ },
+ {
+  "level": 2,
+  "n": 2,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "artic",
+   "befor",
+   "commi",
+   "invok",
+   "reass",
+   "troop",
+   "trump",
+   "warsa"
+  ],
+  "title": "Poland would send troops to Baltics before Nato invokes Article 5, Onet reports - IntelliNews",
+  "ts": "2026-11-30T13:01:43+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Meduza",
+  "stems": [
+   "грани",
+   "недел",
+   "очере",
+   "погра",
+   "после",
+   "прошл",
+   "работ",
+   "росси",
+   "сейча",
+   "стоял",
+   "сутка",
+   "эстон"
+  ],
+  "title": "Последний день работы границы Эстонии с Россией. На прошлой неделе люди сутками стояли в очередях на погранпереходах, но сейчас там уже почт…",
+  "ts": "2026-11-30T13:01:43+00:00"
  }
 ]
