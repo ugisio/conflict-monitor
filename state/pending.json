@@ -229,5 +229,26 @@
   "uid": "04813a1b053b4d01",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlFZb1NVUzhCTGZ1dmtCbHZXYUM3UmFpSzZMNHdrS1p0a2tlb2NMTDVaVmQ0TUd3Q2JzSTh0UVZZbmxjVFhJSzVQTjhWcXVKLU11Y2JkTmZzeHR1dFdUV0N6UTFJWTh4SE40R3BUaTBuUmhoVUJzdHprenlOdGNwLVdwcERCQVozTU1kV0VwSFZ6STNvRlNhT2d3Tkd1blYyTG5PT25xV3ZJdHJVbl9GUTBSc2xWZ2ZlanE2ZVRLdVZuSkE?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-11-30T17:01:34+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T16:10:00+00:00",
+  "reason": "region: lithuania, nato, russia · matched “Airspace Violation” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "NATO deploys surveillance aircraft to Lithuania to bolster eastern flank - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO E-3A AWACS Forward Deploys to Lithuania Following Russian Airspace Violations in Poland The Aviationist",
+  "tier": "news",
+  "title": "NATO E-3A AWACS Forward Deploys to Lithuania Following Russian Airspace Violations in Poland - The Aviationist",
+  "uid": "8004e1383e841685",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Kb2FVM0ZFVGU0VFlmZGpRSUlXOUprQm1WNk9SSkdYQ1Z3bk5YMUZUVTBwbFRCNmZZQUI0ZlFZVWNjZElzYUxGUzZZN0s3OEx1NHJhYTZxRDZrOGJFQjFtdzg1NFZIcmt1NDJOUFIyMlFMX0Fxc1E?oc=5",
+  "warning": false
  }
 ]
