@@ -306,12 +306,13 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "artic",
    "befor",
    "commi",
+   "conse",
    "draws",
    "hybri",
    "invok",
@@ -319,6 +320,7 @@
    "trigg",
    "troop",
    "trump",
+   "warne",
    "warsa"
   ],
   "title": "Poland would send troops to Baltics before Nato invokes Article 5, Onet reports - IntelliNews",
