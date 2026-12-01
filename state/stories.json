@@ -314,7 +314,7 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 5,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "aircr",
@@ -327,10 +327,13 @@
    "flank",
    "follo",
    "forwa",
+   "immed",
    "missi",
    "monit",
+   "provi",
    "sends",
    "sentr",
+   "suppo",
    "surve",
    "viola"
   ],
@@ -456,5 +459,36 @@
   ],
   "title": "Lithuania unlikely to become main transit route after Estonia closes Russian border",
   "ts": "2026-12-01T08:31:26+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "NEXTA Live",
+  "stems": [
+   "вашег",
+   "высту",
+   "дейст",
+   "необр",
+   "посла",
+   "призн",
+   "прова",
+   "проти",
+   "росси",
+   "рютте",
+   "сильн",
+   "украи"
+  ],
+  "title": "⚡️ Рютте выступил с посланием к России: «Мы сильнее вас, а путь Украины в НАТО необратим» «Ваши действия против нас — признак вашего провала…",
+  "ts": "2026-12-01T12:31:21+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "ready"
+  ],
+  "title": "Poland ready to help Baltic states if attacked, defense minister says - Anadolu Ajansı",
+  "ts": "2026-12-01T12:31:21+00:00"
  }
 ]
