@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-01T18:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T18:01:29+00:00",
+  "reason": "region: article 5, nato, russia · planning/hypothetical wording, softened · matched “Trigger Article 5” · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "NATO Has No Consensus on Intercepting Russian Missiles Over Ukraine, Warns Hybrid Attacks Could Trigger Article 5 UNITED24 Media",
+  "tier": "news",
+  "title": "NATO Has No Consensus on Intercepting Russian Missiles Over Ukraine, Warns Hybrid Attacks Could Trigger Article 5 - UNITED24 Media",
+  "uid": "e5163c883740c70b",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONHh5ZXV3b0hTUTlscm9CdVBtaU9wNXpxTGlQcmI3RXJfNThrcFEySGhYd1l5N0pMZFVWV3V1ODBJdXNlRFMtX3lGaGhLY2dmenRGc1YzX0ItZHNRVHRBQ3VDUmR5c3ZUUlB5R1BrUG5nUC1JdHhVU3dZS2syNFcxaHg5Q3dRUTZfMTZFb0hKNjJ6SHVvc2ZLR0pya0I5bjZybUk0VkppcFY4b2NIb3dwMHNNYVJaZHg5QldxS1VQUEpKZlJBREdpRDFwd2tKbXRoVTVneXhCc2NvRGFDeG5EaHJOWXc?oc=5",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T18:31:17+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-01T18:13:27+00:00",
+  "reason": "official warning about Russia / NATO · matched “threat” · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "UK Defense Secretary Wes Streeting: The threat of conflict looms larger than at any point in my lifetime. NATO has asked us to be ready to fight and win by 2030.",
+  "tier": "osint",
+  "title": "UK Defense Secretary Wes Streeting: The threat of conflict looms larger than at any point in my lifetime. NATO has asked us to be ready to f…",
+  "uid": "ed54bcd7ebc4f93e",
+  "url": "https://t.me/ClashReport/108271",
+  "warning": true
+ }
+]
