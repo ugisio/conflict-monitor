@@ -247,14 +247,16 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "close",
+   "headl",
    "incre",
    "mount",
    "norwa",
    "prepa",
+   "sabot",
    "tensi",
    "traff"
   ],
