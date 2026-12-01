@@ -314,7 +314,7 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "aircr",
@@ -323,11 +323,14 @@
    "bolst",
    "deplo",
    "easte",
+   "enter",
    "flank",
    "follo",
    "forwa",
+   "missi",
    "monit",
    "sends",
+   "sentr",
    "surve",
    "viola"
   ],

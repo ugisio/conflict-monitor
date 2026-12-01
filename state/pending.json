@@ -166,5 +166,26 @@
   "uid": "bd4daf28174b00e1",
   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNVo1RkpFbGFMeFkzY0NUbEs3ZE5tWXIweHloalJKazNQUlgyUGtuYzZMMDNkQnFmcW9FV3ZYNHdiUFVwRzdsUlVQWXljX05wSndsT0ZqNTdPMksxX3B2cE80NE9oRTBTdHRZX3VsQmpXYXBwU2xKWU9HNVR5bndnOVE2ckE1d3BSTHo2RnhsOXlsS2xmSzhZb0xiZjFOcEMxZDNjLVJ4ZFY5UklDVFdIR3dFZXF3Y0lIZlA1U0FfczNjbS11dEZQb19lR09wUHZhU3BGQ3NIb0UzcXBTQlZrS1V1ZFh5R2FfcUNhalBBMm9XaXFxOEhObGpwaHZhQVNtU1ZkVVNCNEhKd1llRVln?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T10:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T09:53:59+00:00",
+  "reason": "region: lithuania, nato, russia · matched “Enter Polish Airspace” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "NATO deploys surveillance aircraft to Lithuania to bolster eastern flank - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO Deploys E-3A Sentry AWACS Aircraft to Lithuania After Russian Missiles Enter Polish Airspace Мілітарний",
+  "tier": "news",
+  "title": "NATO Deploys E-3A Sentry AWACS Aircraft to Lithuania After Russian Missiles Enter Polish Airspace - Мілітарний",
+  "uid": "af83af39821bef97",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTdEZzhmSnJIOHB5cDZtZTdNa24yOUMtUHBnSDM0QUtRVVhsclE3QUxfckxVellReXpjVEFfdHRIdExyLUFBYlBxLU9vcGUwNFJ0bVdEbko0UUdJN3QtazBGd01SaWN0R2hEdm5nb2wzWXVkZGxpR1B3czV4OE5pWGl6N3VYUktURl9LZTA1UUdlYVpSRGFqd2QzR2RIeVoyVjBVdWlteDM2ZTEyZHRZUmVleWF1UWtITGtQaGU0bHM2TllKUGR5Tg?oc=5",
+  "warning": false
  }
 ]
