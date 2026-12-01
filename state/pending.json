@@ -145,5 +145,26 @@
   "uid": "5959c53b8c39795d",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGRKWnNIRUdIOE1sOENhX2d1Z210RE9BZEhZZXhkV1RlLXlZNHd6d3p0dFFGMGJ3SVhOc29oVldrOTlJVEo1OWhTY1l4UzRYSHU2NkQ4Zjd5bEx6eEVtcmxFWEw0WVZpUTJrLVRvejRia0RrMkVvWjNSUHV4NXAwb2RQdnRSeExuZWlYcW44Q05pWXdsZHJwem1kNXRzVDJBYXh6WTdR?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T05:31:25+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-01T05:15:09+00:00",
+  "reason": "region: эстони, ленинградск, росси · matched “беспилотник (in text)” · another report of a story already in the channel",
+  "repeat_of": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "❤️ Здравствуйте! Главное к этому часу: 1️⃣ Эстония закрыла сухопутную границу с Россией минимум на полгода. 2️⃣ Ким Чен Ын отправился в Китай. 3️⃣ Россияне атаковали Киев и несколько областных центров. В Запорожье убит человек. Под ударом также были Одесса и Изюм. 4️⃣ Взрывы в Ленинградской области: там насчитали 51 «сбитый» беспилотник. Аэропорт Пулково снова приостановил работу. 5️⃣ Путин подписал закон о «бюджете вечной СВО» — с рекордными тратами на войну и повышением налогов для россиян.",
+  "tier": "osint",
+  "title": "❤️ Здравствуйте! Главное к этому часу: 1️⃣ Эстония закрыла сухопутную границу с Россией минимум на полгода. 2️⃣ Ким Чен Ын отправился в Кита…",
+  "uid": "5dd71e22f595ade5",
+  "url": "https://t.me/nexta_live/127474",
+  "warning": false
  }
 ]
