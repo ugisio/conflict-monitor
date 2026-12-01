@@ -61,5 +61,26 @@
   "uid": "a584b6a2c65de7de",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3U1YXFfSVJmMWxmQ2JDUEpwSDVVNUFqb3VUMGkzTTRyZURMMGlmRjVfX0t3bDJ6R2JxZmY5eUduN1dNbXBCQk41WnkxVEhSZmFsM2ZsZlJiMkNQMG5McC1mYTJ1QWhxMnRUaFIzQko3QmpWX2pJVnlEaHM3cWF1elc1YlM?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-01T21:01:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-01T20:47:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Rutte Warns Putin as NATO Reports Rising Russian War Losses Demokratis.co.id",
+  "tier": "news",
+  "title": "Rutte Warns Putin as NATO Reports Rising Russian War Losses - Demokratis.co.id",
+  "uid": "c6267780a715eb2e",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2RyMHhfSzBGMVRDOGNaTVpEVDBPOExsME82djlxVWNjNDlYa3J2ejdyOTZ2Y2JEbTZ5NTZFWTJ2ZEo5dFdZaVFJUnZVTTZUQXJLSHJHNmhlRVFmRG1oZGdTbDVJbURGMWc3dmNrRjhBVnVoTkhBb290bU1GOVJlQQ?oc=5",
+  "warning": true
  }
 ]
