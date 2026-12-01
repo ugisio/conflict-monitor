@@ -145,5 +145,26 @@
   "uid": "862df9a233316dee",
   "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T10:01:24+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T09:28:45+00:00",
+  "reason": "region: latvia, riga, baltic, estonia · matched “close its border” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "INTERVIEW Latvia's Foreign Minister: \"Estonia’s decision to close its border with Russia is the right one and Riga weighs ban on Russian grain transit\" The Baltic Sentinel",
+  "tier": "news",
+  "title": "INTERVIEW Latvia's Foreign Minister: \"Estonia’s decision to close its border with Russia is the right one and Riga weighs ban on Russian grain transit\" - The Baltic Sentinel",
+  "uid": "bd4daf28174b00e1",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPNVo1RkpFbGFMeFkzY0NUbEs3ZE5tWXIweHloalJKazNQUlgyUGtuYzZMMDNkQnFmcW9FV3ZYNHdiUFVwRzdsUlVQWXljX05wSndsT0ZqNTdPMksxX3B2cE80NE9oRTBTdHRZX3VsQmpXYXBwU2xKWU9HNVR5bndnOVE2ckE1d3BSTHo2RnhsOXlsS2xmSzhZb0xiZjFOcEMxZDNjLVJ4ZFY5UklDVFdIR3dFZXF3Y0lIZlA1U0FfczNjbS11dEZQb19lR09wUHZhU3BGQ3NIb0UzcXBTQlZrS1V1ZFh5R2FfcUNhalBBMm9XaXFxOEhObGpwaHZhQVNtU1ZkVVNCNEhKd1llRVln?oc=5",
+  "warning": false
  }
 ]
