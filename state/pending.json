@@ -313,5 +313,26 @@
   "uid": "96b9c18ae7c9b530",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ0FYbktrS055Vy1DY0E3eGVfMWE0b0hZakl6Y0JjTWJPSk9kWkFMX19BWnF5UWFMUWpKRmFTOUN5cWFNQ0VPQVZMaWtudU93VTF6clBiNnM3VmZEZEpPdlRIN2hpRFdKSm1ZNV9TWl9FaUQ0MHpEVEpCSGw2VzZTLWZUWFNTZmJySVAxekhmNHVwWlJYQ0FSdUtwdmsxVWJLSUQ4WWQtUzFYMm1HdW9XVkNjcWFqclk2cDlrbXdnbVNiZmFGWEFNazhtVEItRnZQN1l1dS1lSGNNc0dpbF8wd21WdUZSa00?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T13:01:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T12:47:30+00:00",
+  "reason": "region: latvia, latvian · matched “conscript”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lsm_en",
+  "source_name": "LSM (Latvian public media, EN)",
+  "summary": "",
+  "text": "The Latvian Ministry of Defence announced the conditions for the next round of military service conscription on December 1st, revealing a large increase in the numbers set to be called up.",
+  "tier": "news",
+  "title": "Significant increase announced in Latvian conscription numbers",
+  "uid": "ce75dc64a4530f79",
+  "url": "https://eng.lsm.lv/article/society/defence/01.12.2026-significant-increase-announced-in-latvian-conscription-numbers.a674227/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "warning": false
  }
 ]
