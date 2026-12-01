@@ -103,5 +103,26 @@
   "uid": "deea07d59a5eea4d",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPejdrWW1FTUUtb0pvZ2NzeGQzWWhOWmFEZlpiMUF2TDFjV2hha3hLQlFxaWw1ZDNTSjdHOVlWTWxCVWp0aUdKeGJ3TjYxS1FTTFZJNWhiVGFib3BFdnFmdHJ0YzRMa0h5dnFCSTdXVXB4XzkwclhseklmRUltT1BDMDhUaTQtRndYNGg1WmNHTQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T02:31:23+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent; incidents inside Russia (Pskov, Leningrad region, Kaliningrad)",
+  "posted": false,
+  "published": "2026-12-01T02:24:05+00:00",
+  "reason": "region: baltic, росси · matched “дрон (in text)” · another report of a story already in the channel",
+  "repeat_of": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
+  "repeats": 0,
+  "source_id": "tg_astra",
+  "source_name": "ASTRA",
+  "summary": "",
+  "text": "У берегов Египта, вероятно, затонуло российское грузовое судно Baltic Leader, находящееся под санкциями США и ЕС, — Reuters Связь с судном была потеряна примерно в 180 км к северу от Эль-Аламейна. 11 ноября сухогруз Napa спас 15 членов экипажа Baltic Leader у берегов Египта, сообщила 30 ноября одна из страховых компаний. Три источника утверждают, что судно типа Ro-Ro (судно для перевозки колесной техники и грузов, которые могут самостоятельно заезжать на борт и съезжать с него) затонуло после атаки дронов, пишет Reuters. Baltic Leader исчез неподалеку от Суэцкого канала, жизненно важного экспортного маршрута для саудовской нефти с начала конфликта США с Ираном, который серьезно нарушил судоходство в регионе. «Министерство обороны России и его постоянный представитель в Международной морской организации не ответили на комментарии. Связаться с владельцем судна Baltic Leader, которое в судоходных базах данных указано как «МГ-Флот», для получения комментариев не удалось», — сообщает Reuters, отмечая, что не может подтвердить, что произошло с судном. Согласно данным MarineTraffic, последнее навигационное местоположение судна Baltic Leader, зафиксированное в общедоступной системе AIS, относится к 11 ноября в 16:31 по Гринвичу у египетского средиземноморского порта Александрия. Судно вышло из Санкт-Петербурга 17 октября в направлении Индии, сделало остановку в Алжире, а затем направилось на восток через Средиземное море. Что за груз перевозил Baltic Leader — неизвестно. 11 ноября, н",
+  "tier": "osint",
+  "title": "У берегов Египта, вероятно, затонуло российское грузовое судно Baltic Leader, находящееся под санкциями США и ЕС, — Reuters Связь с судном б…",
+  "uid": "12341e78c0483505",
+  "url": "https://t.me/astrapress/132669",
+  "warning": false
  }
 ]
