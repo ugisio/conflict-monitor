@@ -103,5 +103,26 @@
   "uid": "6245898e7b87e515",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUdYUmlGS3J6dGhqRXhHT2Y0SWtMOTRYSlRGSm1tZUh0ZDI5eDVTNkUxd0EzZU9aUXJ2enI4OEZBWWdxR0xfVGVtMnlSWS1qaVZkOWhWVERsVGtkU19qRDRJRmwzcGJWMldVZXN4VlV2OXE0TEg1alJuYjdCX05vc2J6VUcweERvdE1kQnRFZEFPMms3YXJDRkxlTWotN0J2bG9hNl9TX1J0NUZUbHZ4REM5Yw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T23:01:29+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T21:44:09+00:00",
+  "reason": "region: estonia, russia · matched “closes border” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "As Estonia closes border, some Russians see a new Iron Curtain The Washington Post",
+  "tier": "news",
+  "title": "As Estonia closes border, some Russians see a new Iron Curtain - The Washington Post",
+  "uid": "4f94f0f764f5f45f",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUF3VU9uUGNaRXRZRVpVOGlYZ3dSMno4eWJWQXNkTHhqREFyV2NkcDJvdXBfTVMwWm0zWks1YXk0R0tTSG8tUjh2TWpNd3hwcnl3eTduOTdHUGQxRnZfRThBYlJZZXRrdTRZU19XeExkNlJxTWV6MXVtek12NVhIUDZMWFBxWmFaaWE3VHJzeWJoem93ZWVWZnY4YVRHUXphTEZNZEJ5UW0?oc=5",
+  "warning": false
  }
 ]
