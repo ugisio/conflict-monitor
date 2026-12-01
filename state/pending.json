@@ -124,5 +124,26 @@
   "uid": "72610ca5d4537cc8",
   "url": "https://www.lrt.lt/en/news-in-english/19/3131120/lithuania-unlikely-to-become-main-transit-route-after-estonia-closes-russian-border",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T09:31:21+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T08:54:00+00:00",
+  "reason": "region: estonia, russia · matched “threat (in text)” · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Estonia closed its land border crossing points with Russia on December 1 for at least six months, with ministers saying the gates would only reopen once \"the threat is gone.\"",
+  "tier": "news",
+  "title": "Estonia closes land border crossing points with Russia",
+  "uid": "862df9a233316dee",
+  "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+  "warning": false
  }
 ]
