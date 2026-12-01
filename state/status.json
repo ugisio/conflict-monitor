@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:13+00:00",
-   "last_run": "2026-12-01T08:01:13+00:00",
+   "last_ok": "2026-12-01T08:31:10+00:00",
+   "last_run": "2026-12-01T08:31:10+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 40,
-   "last_ok": "2026-12-01T08:01:20+00:00",
-   "last_run": "2026-12-01T08:01:20+00:00",
+   "last_ok": "2026-12-01T08:31:18+00:00",
+   "last_run": "2026-12-01T08:31:18+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:12+00:00",
-   "last_run": "2026-12-01T08:01:12+00:00",
+   "last_ok": "2026-12-01T08:31:09+00:00",
+   "last_run": "2026-12-01T08:31:09+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:11+00:00",
-   "last_run": "2026-12-01T08:01:11+00:00",
+   "last_ok": "2026-12-01T08:31:08+00:00",
+   "last_run": "2026-12-01T08:31:08+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:12+00:00",
-   "last_run": "2026-12-01T08:01:12+00:00",
+   "last_ok": "2026-12-01T08:31:09+00:00",
+   "last_run": "2026-12-01T08:31:09+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:14+00:00",
-   "last_run": "2026-12-01T08:01:14+00:00",
+   "last_ok": "2026-12-01T08:31:11+00:00",
+   "last_run": "2026-12-01T08:31:11+00:00",
    "ok": true
   },
   "gnews_airspace": {
@@ -60,9 +60,9 @@
   "gnews_embassy": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 2,
-   "last_ok": "2026-12-01T07:31:12+00:00",
-   "last_run": "2026-12-01T07:31:12+00:00",
+   "items_last": 1,
+   "last_ok": "2026-12-01T08:31:20+00:00",
+   "last_run": "2026-12-01T08:31:20+00:00",
    "ok": true
   },
   "gnews_flank_warnings": {
@@ -85,16 +85,16 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T07:31:08+00:00",
-   "last_run": "2026-12-01T07:31:08+00:00",
+   "last_ok": "2026-12-01T08:31:16+00:00",
+   "last_run": "2026-12-01T08:31:16+00:00",
    "ok": true
   },
   "gnews_latvia_security": {
    "error": "",
    "fail_streak": 0,
    "items_last": 36,
-   "last_ok": "2026-12-01T07:31:11+00:00",
-   "last_run": "2026-12-01T07:31:11+00:00",
+   "last_ok": "2026-12-01T08:31:19+00:00",
+   "last_run": "2026-12-01T08:31:19+00:00",
    "ok": true
   },
   "gnews_nato": {
@@ -117,176 +117,176 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-01T08:01:17+00:00",
-   "last_run": "2026-12-01T08:01:17+00:00",
+   "last_ok": "2026-12-01T08:31:14+00:00",
+   "last_run": "2026-12-01T08:31:14+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-01T08:01:17+00:00",
-   "last_run": "2026-12-01T08:01:17+00:00",
+   "last_ok": "2026-12-01T08:31:15+00:00",
+   "last_run": "2026-12-01T08:31:15+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-01T08:01:16+00:00",
-   "last_run": "2026-12-01T08:01:16+00:00",
+   "last_ok": "2026-12-01T08:31:13+00:00",
+   "last_run": "2026-12-01T08:31:13+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-01T08:01:18+00:00",
-   "last_run": "2026-12-01T08:01:18+00:00",
+   "last_ok": "2026-12-01T08:31:16+00:00",
+   "last_run": "2026-12-01T08:31:16+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-01T08:01:15+00:00",
-   "last_run": "2026-12-01T08:01:15+00:00",
+   "last_ok": "2026-12-01T08:31:12+00:00",
+   "last_run": "2026-12-01T08:31:12+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 13,
-   "last_ok": "2026-12-01T08:01:21+00:00",
-   "last_run": "2026-12-01T08:01:21+00:00",
+   "items_last": 14,
+   "last_ok": "2026-12-01T08:31:19+00:00",
+   "last_run": "2026-12-01T08:31:19+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 27,
-   "last_ok": "2026-12-01T08:01:20+00:00",
-   "last_run": "2026-12-01T08:01:20+00:00",
+   "last_ok": "2026-12-01T08:31:18+00:00",
+   "last_run": "2026-12-01T08:31:18+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:28+00:00",
-   "last_run": "2026-12-01T08:01:28+00:00",
+   "last_ok": "2026-12-01T08:31:26+00:00",
+   "last_run": "2026-12-01T08:31:26+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 11,
-   "last_ok": "2026-12-01T08:01:25+00:00",
-   "last_run": "2026-12-01T08:01:25+00:00",
+   "last_ok": "2026-12-01T08:31:22+00:00",
+   "last_run": "2026-12-01T08:31:22+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-01T08:01:23+00:00",
-   "last_run": "2026-12-01T08:01:23+00:00",
+   "last_ok": "2026-12-01T08:31:20+00:00",
+   "last_run": "2026-12-01T08:31:20+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 7,
-   "last_ok": "2026-12-01T08:01:23+00:00",
-   "last_run": "2026-12-01T08:01:23+00:00",
+   "last_ok": "2026-12-01T08:31:21+00:00",
+   "last_run": "2026-12-01T08:31:21+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 20,
-   "last_ok": "2026-12-01T08:01:24+00:00",
-   "last_run": "2026-12-01T08:01:24+00:00",
+   "items_last": 18,
+   "last_ok": "2026-12-01T08:31:22+00:00",
+   "last_run": "2026-12-01T08:31:22+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-01T08:01:24+00:00",
-   "last_run": "2026-12-01T08:01:24+00:00",
+   "last_ok": "2026-12-01T08:31:21+00:00",
+   "last_run": "2026-12-01T08:31:21+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-01T08:01:25+00:00",
-   "last_run": "2026-12-01T08:01:25+00:00",
+   "last_ok": "2026-12-01T08:31:23+00:00",
+   "last_run": "2026-12-01T08:31:23+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-01T08:01:26+00:00",
-   "last_run": "2026-12-01T08:01:26+00:00",
+   "last_ok": "2026-12-01T08:31:24+00:00",
+   "last_run": "2026-12-01T08:31:24+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:19+00:00",
-   "last_run": "2026-12-01T08:01:19+00:00",
+   "last_ok": "2026-12-01T08:31:18+00:00",
+   "last_run": "2026-12-01T08:31:18+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:11+00:00",
-   "last_run": "2026-12-01T08:01:11+00:00",
+   "last_ok": "2026-12-01T08:31:08+00:00",
+   "last_run": "2026-12-01T08:31:08+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:19+00:00",
-   "last_run": "2026-12-01T08:01:19+00:00",
+   "last_ok": "2026-12-01T08:31:17+00:00",
+   "last_run": "2026-12-01T08:31:17+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:19+00:00",
-   "last_run": "2026-12-01T08:01:19+00:00",
+   "last_ok": "2026-12-01T08:31:17+00:00",
+   "last_run": "2026-12-01T08:31:17+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:pl.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "fail_streak": 1,
    "items_last": 0,
    "last_ok": "2026-12-01T08:01:19+00:00",
-   "last_run": "2026-12-01T08:01:19+00:00",
-   "ok": true
+   "last_run": "2026-12-01T08:31:17+00:00",
+   "ok": false
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:10+00:00",
-   "last_run": "2026-12-01T08:01:10+00:00",
+   "last_ok": "2026-12-01T08:31:07+00:00",
+   "last_run": "2026-12-01T08:31:07+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-01T08:01:11+00:00",
-   "last_run": "2026-12-01T08:01:11+00:00",
+   "last_ok": "2026-12-01T08:31:07+00:00",
+   "last_run": "2026-12-01T08:31:07+00:00",
    "ok": true
   }
  },
@@ -295,26 +295,6 @@
  "overall_since": "2026-11-30T14:01:40+00:00",
  "pinned_message_id": 338,
  "recent_levels": [
-  {
-   "level": 1,
-   "raw_level": 1,
-   "reason": "region: lithuania, kaliningrad, russia · matched “military chief”",
-   "source": "LRT (Lithuania, EN)",
-   "title": "Lithuania’s military chief suggests building physical barriers along Kaliningrad border",
-   "title_key": "lithuania military chief suggests building physical barriers along",
-   "ts": "2026-11-17T08:02:00+00:00",
-   "url": "https://www.lrt.lt/en/news-in-english/19/3117079/lithuania-s-military-chief-suggests-building-physical-barriers-along-kaliningrad-border"
-  },
-  {
-   "level": 3,
-   "raw_level": 3,
-   "reason": "matched “Security Alert”",
-   "source": "US Embassy Riga alerts",
-   "title": "Security Alert: U.S. Embassy Riga, November 16, 2026 - U.S. Embassy in Latvia (.gov)",
-   "title_key": "security alert embassy riga november 2026",
-   "ts": "2026-11-17T08:31:24+00:00",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mcDZYTC1TWUZJOGNPVDZXRzFpRXFFN2NyQ0xyM290ZTlpTUFnaEhnRENXbjlqa1hCeldjT09ib2laZllsdFJSNktJZ2o3a2k2U2hBWWg2QkdZRFJnTC0xdERQMmVicFBTOGF4VlVMWUNCSnVDSkNhb25QSnlUVXc?oc=5"
-  },
   {
    "level": 3,
    "raw_level": 3,
@@ -1434,8 +1414,18 @@
    "title_key": "estonian municipalities want answers will evacuation points",
    "ts": "2026-12-01T07:01:30+00:00",
    "url": "https://news.err.ee/1610211331/estonian-municipalities-want-answers-on-who-will-pay-for-evacuation-points"
+  },
+  {
+   "level": 1,
+   "raw_level": 1,
+   "reason": "region: estonia, lithuania, russia · reassurance, not a warning · matched “closed its border (in text)”",
+   "source": "LRT (Lithuania, EN)",
+   "title": "Lithuania unlikely to become main transit route after Estonia closes Russian border",
+   "title_key": "lithuania unlikely become main transit route after estonia",
+   "ts": "2026-12-01T08:31:26+00:00",
+   "url": "https://www.lrt.lt/en/news-in-english/19/3131120/lithuania-unlikely-to-become-main-transit-route-after-estonia-closes-russian-border"
   }
  ],
- "runs": 3286,
- "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> FCDO update: New information about the closure of Estonia’s border with Russia and updated information about drone incidents (‘Entry requirements’ and ‘Safety and security’ pages).\n<a href=\"https://www.gov.uk/foreign-travel-advice/estonia\">UK FCDO travel advice (Estonia)</a> · Mon 30 Nov 16:01\n<b>Why L3:</b> matched “crossed into Estonian airspace”\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Tue 01 Dec 10:01 · sources OK 31/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 3287,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> FCDO update: New information about the closure of Estonia’s border with Russia and updated information about drone incidents (‘Entry requirements’ and ‘Safety and security’ pages).\n<a href=\"https://www.gov.uk/foreign-travel-advice/estonia\">UK FCDO travel advice (Estonia)</a> · Mon 30 Nov 16:01\n<b>Why L3:</b> matched “crossed into Estonian airspace”\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Tue 01 Dec 10:31 · sources OK 30/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
