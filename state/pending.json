@@ -40,5 +40,26 @@
   "uid": "ed54bcd7ebc4f93e",
   "url": "https://t.me/ClashReport/108271",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-01T20:01:32+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T18:55:40+00:00",
+  "reason": "region: article 5, nato · official warning · matched “Defence minister” · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty AOL.co.uk",
+  "tier": "news",
+  "title": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty - AOL.co.uk",
+  "uid": "a584b6a2c65de7de",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3U1YXFfSVJmMWxmQ2JDUEpwSDVVNUFqb3VUMGkzTTRyZURMMGlmRjVfX0t3bDJ6R2JxZmY5eUduN1dNbXBCQk41WnkxVEhSZmFsM2ZsZlJiMkNQMG5McC1mYTJ1QWhxMnRUaFIzQko3QmpWX2pJVnlEaHM3cWF1elc1YlM?oc=5",
+  "warning": true
  }
 ]

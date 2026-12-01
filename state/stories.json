@@ -354,10 +354,11 @@
  },
  {
   "level": 2,
-  "n": 8,
+  "n": 9,
   "source": "ERR News (Estonia, EN)",
   "stems": [
    "alleg",
+   "allie",
    "answe",
    "artic",
    "asked",
@@ -390,11 +391,12 @@
    "stree",
    "terri",
    "trans",
+   "treat",
    "trigg",
    "troop",
+   "under",
    "unila",
-   "weigh",
-   "wheth"
+   "weigh"
   ],
   "title": "Estonian municipalities want answers on who will pay for evacuation points",
   "ts": "2026-12-01T07:01:30+00:00"
