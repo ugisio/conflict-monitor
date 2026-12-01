@@ -229,5 +229,26 @@
   "uid": "50859a34ed62c0c8",
   "url": "https://t.me/astrapress/132716",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T12:01:20+00:00",
+  "kind": "advisory_change",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T11:33:26+00:00",
+  "reason": "matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "fcdo_latvia",
+  "source_name": "UK FCDO travel advice (Latvia)",
+  "summary": "",
+  "text": "− Follow FCDO : travel advice on X travel advice on Facebook Travel Aware on Instagram\nTerrorism There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets.\n+ Follow FCDO : travel advice on X travel advice on Facebook Travel Aware on Instagram\nTerrorism During the festive period, Christmas markets, festive events and other large public gatherings could be targets for terrorist attacks.\n+ Take particular care in these places, stay aware of your surroundings and follow the advice of local authorities.\n+ There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets.",
+  "tier": "official",
+  "title": "FCDO update: New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+  "uid": "3d811057b2971bdd",
+  "url": "https://www.gov.uk/foreign-travel-advice/latvia",
+  "warning": false
  }
 ]
