@@ -82,5 +82,26 @@
   "uid": "c6267780a715eb2e",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2RyMHhfSzBGMVRDOGNaTVpEVDBPOExsME82djlxVWNjNDlYa3J2ejdyOTZ2Y2JEbTZ5NTZFWTJ2ZEo5dFdZaVFJUnZVTTZUQXJLSHJHNmhlRVFmRG1oZGdTbDVJbURGMWc3dmNrRjhBVnVoTkhBb290bU1GOVJlQQ?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-01T21:31:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T21:21:41+00:00",
+  "reason": "region: lithuania, eastern flank, nato, russia · matched “threat” · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwnews Facebook",
+  "tier": "news",
+  "title": "DW News. . German Defense Minister Boris Pistorius is visiting Lithuania ahead of Christmas to see how preparations are going on Germany’s first brigade to be permanently deployed abroad. As Russia’s threat to NATO’s eastern flank grows, the deployment sends a clear message to Moscow: Germany is serious about its new role in helping defend its NATO allies. #dwnews - Facebook",
+  "uid": "6245898e7b87e515",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUdYUmlGS3J6dGhqRXhHT2Y0SWtMOTRYSlRGSm1tZUh0ZDI5eDVTNkUxd0EzZU9aUXJ2enI4OEZBWWdxR0xfVGVtMnlSWS1qaVZkOWhWVERsVGtkU19qRDRJRmwzcGJWMldVZXN4VlV2OXE0TEg1alJuYjdCX05vc2J6VUcweERvdE1kQnRFZEFPMms3YXJDRkxlTWotN0J2bG9hNl9TX1J0NUZUbHZ4REM5Yw?oc=5",
+  "warning": false
  }
 ]
