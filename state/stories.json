@@ -389,15 +389,17 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 6,
   "source": "ERR News (Estonia, EN)",
   "stems": [
+   "alleg",
    "answe",
    "artic",
    "befor",
    "close",
    "cross",
    "decis",
+   "decli",
    "deplo",
    "easte",
    "evacu",
@@ -409,11 +411,13 @@
    "munic",
    "point",
    "right",
+   "sabot",
    "terri",
    "trans",
    "troop",
    "unila",
-   "weigh"
+   "weigh",
+   "wheth"
   ],
   "title": "Estonian municipalities want answers on who will pay for evacuation points",
   "ts": "2026-12-01T07:01:30+00:00"
@@ -434,19 +438,30 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "NEXTA Live",
   "stems": [
    "африк",
+   "берег",
+   "будем",
    "вашег",
    "воева",
    "высту",
+   "газет",
+   "грани",
    "греки",
    "даниэ",
    "дейст",
+   "декаб",
    "доста",
+   "европ",
+   "жизнь",
    "жител",
+   "закры",
+   "измен",
+   "крича",
    "необр",
+   "новой",
    "пожиз",
    "получ",
    "посла",
@@ -454,12 +469,15 @@
    "призн",
    "прова",
    "проти",
+   "репор",
    "росси",
    "рютте",
    "сильн",
    "тайно",
    "украи",
-   "финля"
+   "финля",
+   "через",
+   "эстон"
   ],
   "title": "⚡️ Рютте выступил с посланием к России: «Мы сильнее вас, а путь Украины в НАТО необратим» «Ваши действия против нас — признак вашего провала…",
   "ts": "2026-12-01T12:31:21+00:00"
@@ -487,5 +505,19 @@
   ],
   "title": "Significant increase announced in Latvian conscription numbers",
   "ts": "2026-12-01T13:01:31+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "LRT (Lithuania, EN)",
+  "stems": [
+   "briga",
+   "fille",
+   "germa",
+   "pisto",
+   "posit"
+  ],
+  "title": "Pistorius: 83% of German brigade positions in Lithuania filled",
+  "ts": "2026-12-01T14:31:26+00:00"
  }
 ]
