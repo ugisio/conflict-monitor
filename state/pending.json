@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-01T06:31:17+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-01T06:00:51+00:00",
+  "reason": "region: ленинградск, росси · matched “дрон” · another report of a story already in the channel",
+  "repeat_of": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Не везёт в последнее время россиянам. Что ни ночь — то сплошная бессонница На видео — Ленинградская область, которую сегодня кошмарили дроны. Аэропорт Пулково закрыт, сообщает мониторинговая группа «Крымского ветра».",
+  "tier": "osint",
+  "title": "Не везёт в последнее время россиянам. Что ни ночь — то сплошная бессонница На видео — Ленинградская область, которую сегодня кошмарили дроны…",
+  "uid": "13f34a460dcbfb37",
+  "url": "https://t.me/nexta_live/127477",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T06:31:17+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-01T06:28:57+00:00",
+  "reason": "region: baltic, росси · matched “беспилотник (in text)” · another report of a story already in the channel",
+  "repeat_of": "Russian Ferry AMBAL Undergoes Repairs After Drone Strike in the Baltic Sea - Мілітарний",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Очень похоже на то, что у берегов Египта затонуло российское судно Baltic Leader По данным источников Reuters, корабль пошёл на дно после атаки беспилотников и небольших катеров. Ещё 11 ноября в Средиземном море из воды подняли 15 членов экипажа. Связь с Baltic Leader потеряли примерно в 180 километрах к северу от Эль-Аламейна. Официального подтверждения затопления пока нет.",
+  "tier": "osint",
+  "title": "Очень похоже на то, что у берегов Египта затонуло российское судно Baltic Leader По данным источников Reuters, корабль пошёл на дно после ат…",
+  "uid": "9b71ce36aaf3665f",
+  "url": "https://t.me/nexta_live/127479",
+  "warning": false
+ }
+]
