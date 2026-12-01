@@ -124,5 +124,26 @@
   "uid": "12341e78c0483505",
   "url": "https://t.me/astrapress/132669",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-01T05:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-11-30T10:52:05+00:00",
+  "reason": "region: lithuania, nato · matched “NATO sends AWACS aircraft to Lithuania” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "NATO deploys surveillance aircraft to Lithuania to bolster eastern flank - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO sends AWACS aircraft to Lithuania to help monitor its airspace Cyprus Inform",
+  "tier": "news",
+  "title": "NATO sends AWACS aircraft to Lithuania to help monitor its airspace - Cyprus Inform",
+  "uid": "5959c53b8c39795d",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGRKWnNIRUdIOE1sOENhX2d1Z210RE9BZEhZZXhkV1RlLXlZNHd6d3p0dFFGMGJ3SVhOc29oVldrOTlJVEo1OWhTY1l4UzRYSHU2NkQ4Zjd5bEx6eEVtcmxFWEw0WVZpUTJrLVRvejRia0RrMkVvWjNSUHV4NXAwb2RQdnRSeExuZWlYcW44Q05pWXdsZHJwem1kNXRzVDJBYXh6WTdR?oc=5",
+  "warning": false
  }
 ]

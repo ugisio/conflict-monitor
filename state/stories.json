@@ -299,7 +299,7 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "aircr",
@@ -311,6 +311,8 @@
    "flank",
    "follo",
    "forwa",
+   "monit",
+   "sends",
    "surve",
    "viola"
   ],
