@@ -390,12 +390,16 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
    "along",
+   "citin",
+   "deplo",
+   "excla",
    "provo",
    "reinf",
+   "sends",
    "troop"
   ],
   "title": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations - The Kyiv Independent",
@@ -431,5 +435,16 @@
   ],
   "title": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
   "ts": "2026-12-02T07:01:37+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "inter",
+   "plane"
+  ],
+  "title": "Polish jets intercept Russian spy plane over the Baltic Sea - Around Prague",
+  "ts": "2026-12-02T07:31:25+00:00"
  }
 ]
