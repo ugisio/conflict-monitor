@@ -439,5 +439,26 @@
   "uid": "a36114973d27a588",
   "url": "https://t.me/novaya_europe/70411",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-02T13:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T13:21:00+00:00",
+  "reason": "region: estonia, russia · matched “threat (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Estonia's decision to close its land border crossings with Russia drew on police, border guard and security agency findings and specific threat assessments, officials said.",
+  "tier": "news",
+  "title": "Government Office pushes back against justice chancellor on Russia border closure",
+  "uid": "fbf8faeec252a8bd",
+  "url": "https://news.err.ee/1610212975/government-office-pushes-back-against-justice-chancellor-on-russia-border-closure",
+  "warning": false
  }
 ]
