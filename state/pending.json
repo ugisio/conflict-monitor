@@ -586,5 +586,26 @@
   "uid": "7644dda85a94e5f0",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3BIMURualZSUjQ3c0RGeVRlYmdTVFZ5bHpZY2Jva0ItME9JbVFVcGFCdEMzWUpJX2prd0NENHF4LWhYXzNoWDZ4M3FwSnlzaGk5QXpCUWNuaTVyQmF5ckRrZnlQbzE3ZTJCX1dDeHJHWU02TXZUSHNSMV95S2FNMUtHVEIyeFJWUjZyS3prSDhzUVYtRFV1QWhtWVNpV25HenRXYUtYbXptNE9haHJ2YTQ2MmdaU3NzWE03Mkt5aHk3anR3MS1QeHBySUowWk1KTXVxdnlB0gHbAUFVX3lxTE12aTJTOU5tOGlwVXdFMWpJZGJqeUliem1YTXpzMHVucUwtRS1jZU5oeklhQ3FTck01VHZob09Uam1RejlTeVgxZkhkOXVwdl9ET0tlQlU1T3BiblBjOW5wX1d0OUtMdThKaVpUWWJPX1NQVFpyazFRX0NjS3EtenBQalFVYTdoMHl2Z3VTMU81T1RKTkFYX3p2ZGFER2NLU2NVM195SVRNdmtWeWpJVkhUYUxEX2JCZzlxM2NxX3RNQ3JWV3oxVHRGSURIbko2d0lZUUdyaHZwYXkzNA?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-02T17:01:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T11:38:01+00:00",
+  "reason": "region: article 5, nato, russia · official warning · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "Rutte Warns Putin as NATO Reports Rising Russian War Losses - Demokratis.co.id",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Russia knows alliance's 'red lines' on Article 5, NATO's Rutte says TRT World",
+  "tier": "news",
+  "title": "Russia knows alliance's 'red lines' on Article 5, NATO's Rutte says - TRT World",
+  "uid": "2a7b3b5fd6d6b92f",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BQ1JhUk5pT3dxTk52YmNmTV9rZ2liX0xablcwSDZHTFJNQ0dhMFNqNHh5R2V3WXVSYUVWa1lYLTRhV1NvMk16UzJpM19raXRsbHdRTGswSkQ?oc=5",
+  "warning": true
  }
 ]
