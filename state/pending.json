@@ -19,5 +19,26 @@
   "uid": "6239af80c1214127",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWZzNjV0Zk9jQ0pHanQtaWRDQnRSODZBSVkxQ0NpLVI3ZjlidGNXOTkxY0lBQmhMNFVVd0M5bXlGSE1CTW81VFZsXzJjTER2dmZXUC1qeWJfVk5FdVhpSGQzZllTcnRVcExtY05uNUxvSWtpQ2dRRFhDdWhfWnpRaUZzTE9ubVN1QlVtV3ZRU1dDWm_SAZgBQVVfeXFMTzktRm0tbndCdXVFNFZjR3oydk15U09jNWxuZ3Q1NlN6SG1MWDhkcXEwZjREMGl5eExucFpvUmZISW5ZLVY3ZmkxWldTNmRHZTJCNEpyVTJHS25HZEdJMlZEak1ScUthXzVHa09oWGxSMWNfTlBwZVNVUjNHa1RtMFhRbzAwRC1XTHlnb0hnYlZwWFZld0FSOVE?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-02T20:31:14+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-02T20:27:14+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "Латвия отказалась закрывать границу с Россией вслед за Эстонией Латвийские власти решили пока сохранить работу пограничных переходов с Росси…",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Трамп не ответил на вопрос, будут ли США защищать союзников по НАТО в случае нападения России Вместо прямого ответа президент США похвастался увеличением оборонных расходов стран альянса с 2% до 5% ВВП, приписав эту заслугу себе. Он также назвал генсека НАТО Марка Рютте «фантастическим».",
+  "tier": "osint",
+  "title": "Трамп не ответил на вопрос, будут ли США защищать союзников по НАТО в случае нападения России Вместо прямого ответа президент США похвасталс…",
+  "uid": "cf73af60775f55b7",
+  "url": "https://t.me/nexta_live/127574",
+  "warning": true
  }
 ]
