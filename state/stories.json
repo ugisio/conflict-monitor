@@ -381,9 +381,14 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — official warnings",
   "stems": [
+   "ambig",
+   "artic",
+   "despi",
+   "knows",
+   "lines",
    "losse",
    "putin",
    "risin",
@@ -394,13 +399,16 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 6,
   "source": "Google News — Latvia security",
   "stems": [
    "along",
    "citin",
    "deplo",
+   "drone",
    "excla",
+   "fears",
+   "moves",
    "provo",
    "reinf",
    "sends",
