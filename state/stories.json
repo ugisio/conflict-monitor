@@ -253,26 +253,34 @@
  },
  {
   "level": 3,
-  "n": 5,
+  "n": 6,
   "source": "LRT (Lithuania, EN)",
   "stems": [
    "agenc",
    "becom",
    "chang",
    "close",
+   "comma",
+   "consi",
    "custo",
    "discu",
    "expla",
    "follo",
    "forei",
+   "germa",
+   "hybri",
+   "johan",
    "outli",
+   "react",
+   "respo",
    "route",
    "steps",
    "talli",
    "tonig",
    "trans",
    "unlik",
-   "video"
+   "video",
+   "wadep"
   ],
   "title": "Europe Tonight: Will Latvia follow Estonia's steps and close its border with Russia? - Euronews.com",
   "ts": "2026-12-02T13:01:41+00:00"
@@ -386,7 +394,7 @@
  },
  {
   "level": 2,
-  "n": 9,
+  "n": 10,
   "source": "Google News — Latvia security",
   "stems": [
    "addit",
@@ -399,6 +407,7 @@
    "fears",
    "flank",
    "flytr",
+   "hybri",
    "moves",
    "possi",
    "proje",
@@ -407,6 +416,7 @@
    "sends",
    "syste",
    "tests",
+   "tight",
    "troop"
   ],
   "title": "Lithuania to reinforce troops along Russia's Kaliningrad border amid threat of provocations - The Kyiv Independent",
