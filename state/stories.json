@@ -275,18 +275,22 @@
   "ts": "2026-12-01T07:01:30+00:00"
  },
  {
-  "level": 1,
-  "n": 1,
+  "level": 2,
+  "n": 2,
   "source": "LRT (Lithuania, EN)",
   "stems": [
+   "agenc",
    "becom",
+   "chang",
    "close",
+   "custo",
+   "outli",
    "route",
    "trans",
    "unlik"
   ],
-  "title": "Lithuania unlikely to become main transit route after Estonia closes Russian border",
-  "ts": "2026-12-01T08:31:26+00:00"
+  "title": "Customs agency outlines changes after Estonia closes border with Russia",
+  "ts": "2026-12-02T08:01:46+00:00"
  },
  {
   "level": 2,
@@ -446,5 +450,37 @@
   ],
   "title": "Polish jets intercept Russian spy plane over the Baltic Sea - Around Prague",
   "ts": "2026-12-02T07:31:25+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "ERR News (Estonia, EN)",
+  "stems": [
+   "anoth",
+   "attem",
+   "syste",
+   "targe",
+   "threo"
+  ],
+  "title": "Another attack attempt targets Estonia's Threod Systems",
+  "ts": "2026-12-02T08:01:46+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Clash Report",
+  "stems": [
+   "andri",
+   "feeli",
+   "kulbe",
+   "might",
+   "nucle",
+   "power",
+   "sovie",
+   "still",
+   "stuck"
+  ],
+  "title": "Latvia’s PM Andris Kulbergs: We're still stuck in this Soviet feeling that Russia has Soviet might. It's a nuclear power, but that nuclear p…",
+  "ts": "2026-12-02T08:01:46+00:00"
  }
 ]
