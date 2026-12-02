@@ -355,5 +355,26 @@
   "uid": "59efb7a98989c6db",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzBfdDh4Z0p2ejRZVlFmanNwcjZNaG5EU2g0YkV5M2d4S2lIMFJwaGozVHJCcGJ4V3BYZ1hxWmRXbHhJRWtMOW1LdzVlLVc3VDJjUThfR1BFUnZZZk1xd2JPR2RFRjFzRVdBVllSS1dEOEQxeUVuZ29ZczVaZFd5bG9KanB5SVU1RnBsQy0xbHk2VzFub0ZHYVlrYlA4dTRQVHF2UnJzbkJIZVM1eHFZakVFVHV6Mk9wWUUtRHo0c0pMS3NGNFE?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-02T11:01:11+00:00",
+  "kind": "advisory_change",
+  "lang": "en",
+  "level": 3,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-02T10:42:36+00:00",
+  "reason": "matched “crossed into Latvian airspace”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "fcdo_latvia",
+  "source_name": "UK FCDO travel advice (Latvia)",
+  "summary": "",
+  "text": "− Taxi safety To reduce the risk of being charged inflated fares: organise a ride with a major taxi company such as Baltic Taxi or Red Cab hail or go to a taxi rank to find an official registered vehicle with yellow licence plates agree the approximate price of the journey before setting off – some visitors have reported meters being adapted to clock up higher rates Drone activity Some Ukrainian drones aimed at Russia have crossed into Latvian airspace.\n− Follow official guidance as necessary.\n+ Taxi safety To reduce the risk of being charged inflated fares: organise a ride with a major taxi company such as Baltic Taxi or Red Cab hail or go to a taxi rank to find an official registered vehicle with yellow licence plates agree the approximate price of the journey before setting off – some visitors have reported meters being adapted to clock up higher rates Drone activity Due to the war in Ukraine, drones may stray into Latvian airspace.\n+ Some have crashed or been shot down in Latvia.\n+ If you receive an emergency alert, follow its instructions.\n+ See the Latvian government’s guidance on airspace threats .\n+ The Latvian authorities also recommend downloading the 112 Latvija app on Google Play or the App Store, which provides emergency information and alerts.",
+  "tier": "official",
+  "title": "FCDO update: New information about drone activity and emergency alerts in Latvia (see ‘Drone activity’ on the ‘Safety and security’ page).",
+  "uid": "cf63fec3bce91eb5",
+  "url": "https://www.gov.uk/foreign-travel-advice/latvia",
+  "warning": false
  }
 ]
