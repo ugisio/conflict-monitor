@@ -381,11 +381,13 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — official warnings",
   "stems": [
+   "allia",
    "ambig",
    "artic",
+   "chief",
    "despi",
    "knows",
    "lines",
@@ -399,9 +401,10 @@
  },
  {
   "level": 2,
-  "n": 6,
+  "n": 7,
   "source": "Google News — Latvia security",
   "stems": [
+   "addit",
    "along",
    "citin",
    "deplo",
