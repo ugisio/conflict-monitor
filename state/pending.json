@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-02T07:01:30+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T06:34:00+00:00",
+  "reason": "region: estonia, russia · matched “drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "More than 30 drones have entered Estonia's airspace this year and six have crashed, data shows. However, Minister of Defense Martin Herem believes there is no evidence to suggest Ukraine is deliberately using the airspace to attack Russia.",
+  "tier": "news",
+  "title": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
+  "uid": "5f6891c4f8e8e2ff",
+  "url": "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-02T07:01:33+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent Russian media based in Riga",
+  "posted": false,
+  "published": "2026-12-02T06:53:01+00:00",
+  "reason": "region: литв, калининград, росси · official warning · matched “угроз” · another report of a story already in the channel",
+  "repeat_of": "⚡️ Рютте выступил с посланием к России: «Мы сильнее вас, а путь Украины в НАТО необратим» «Ваши действия против нас — признак вашего провала…",
+  "repeats": 0,
+  "source_id": "tg_meduza",
+  "source_name": "Meduza",
+  "summary": "",
+  "text": "Литва перебрасывает военных к границе с Калининградской областью из-за российских провокаций и угроз Об этом заявил президент страны Гитанас Науседа в интервью эстонской общественной телерадиокомпании ERR. Россия, сообщил он, в последнее время «постоянно испытывает Литву на прочность различными провокациями и гибридными угрозами», и из-за этого в литовском обществе «ощущаются страх и нервозность». Мы снова и снова слышим о возможных провокациях на границе с Калининградом. Мы незамедлительно усиливаем пограничную охрану и направляем в этот регион необходимые воинские подразделения. Также, по словам Науседы, Литва усиливает защиту важнейших объектов энергетической инфраструктуры и планирует в ближайшее время укрепить свои военно-воздушные силы, чтобы эффективнее бороться с беспилотниками. @meduzalive",
+  "tier": "osint",
+  "title": "Литва перебрасывает военных к границе с Калининградской областью из-за российских провокаций и угроз Об этом заявил президент страны Гитанас…",
+  "uid": "546eb51d5d62108d",
+  "url": "https://t.me/meduzalive/151368",
+  "warning": true
+ }
+]
