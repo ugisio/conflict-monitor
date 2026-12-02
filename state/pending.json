@@ -40,5 +40,26 @@
   "uid": "cf73af60775f55b7",
   "url": "https://t.me/nexta_live/127574",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-02T21:01:35+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T08:28:12+00:00",
+  "reason": "official warning about Russia / NATO · matched “hybrid attack” · another report of a story already in the channel",
+  "repeat_of": "Europe Tonight: Will Latvia follow Estonia's steps and close its border with Russia? - Euronews.com",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "NATO's Rutte warns Russia over hybrid attacks Latest news from Azerbaijan",
+  "tier": "news",
+  "title": "NATO's Rutte warns Russia over hybrid attacks - Latest news from Azerbaijan",
+  "uid": "aca8f9a6301ea226",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBb1ZjQzY3eDJSek02S2VwRDlaTlF5ajZLVmgzeEpEVUlsQ25zMFcxbXVGZmRTTVkxQlRHV1cwZTl6OUVVd0VNX1hZVW0xbkQybml0ZFRuNlJSNWtoc2xrbklqX1AxZG1XNFhKREtYZXphUWp2?oc=5",
+  "warning": true
  }
 ]
