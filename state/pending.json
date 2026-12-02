@@ -565,5 +565,26 @@
   "uid": "cb23dd96d94f0528",
   "url": "https://t.me/ClashReport/108436",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-02T16:31:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T16:15:00+00:00",
+  "reason": "region: estonia, nato, russia · planning/hypothetical wording, softened · matched “invasion of Estonia” · another report of a story already in the channel",
+  "repeat_of": "Rutte Warns Putin as NATO Reports Rising Russian War Losses - Demokratis.co.id",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO could contain a Russian invasion of Estonia but struggle to prevent initial territorial losses - IISS Hromadske",
+  "tier": "news",
+  "title": "NATO could contain a Russian invasion of Estonia but struggle to prevent initial territorial losses - IISS - Hromadske",
+  "uid": "7644dda85a94e5f0",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3BIMURualZSUjQ3c0RGeVRlYmdTVFZ5bHpZY2Jva0ItME9JbVFVcGFCdEMzWUpJX2prd0NENHF4LWhYXzNoWDZ4M3FwSnlzaGk5QXpCUWNuaTVyQmF5ckRrZnlQbzE3ZTJCX1dDeHJHWU02TXZUSHNSMV95S2FNMUtHVEIyeFJWUjZyS3prSDhzUVYtRFV1QWhtWVNpV25HenRXYUtYbXptNE9haHJ2YTQ2MmdaU3NzWE03Mkt5aHk3anR3MS1QeHBySUowWk1KTXVxdnlB0gHbAUFVX3lxTE12aTJTOU5tOGlwVXdFMWpJZGJqeUliem1YTXpzMHVucUwtRS1jZU5oeklhQ3FTck01VHZob09Uam1RejlTeVgxZkhkOXVwdl9ET0tlQlU1T3BiblBjOW5wX1d0OUtMdThKaVpUWWJPX1NQVFpyazFRX0NjS3EtenBQalFVYTdoMHl2Z3VTMU81T1RKTkFYX3p2ZGFER2NLU2NVM195SVRNdmtWeWpJVkhUYUxEX2JCZzlxM2NxX3RNQ3JWV3oxVHRGSURIbko2d0lZUUdyaHZwYXkzNA?oc=5",
+  "warning": false
  }
 ]

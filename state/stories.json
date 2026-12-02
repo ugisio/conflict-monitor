@@ -374,20 +374,26 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — official warnings",
   "stems": [
    "allia",
    "ambig",
    "artic",
    "chief",
+   "conta",
    "despi",
+   "initi",
+   "invas",
    "knows",
    "lines",
    "losse",
+   "preve",
    "putin",
    "risin",
-   "rutte"
+   "rutte",
+   "strug",
+   "terri"
   ],
   "title": "Rutte Warns Putin as NATO Reports Rising Russian War Losses - Demokratis.co.id",
   "ts": "2026-12-01T21:01:33+00:00"
