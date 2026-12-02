@@ -303,17 +303,20 @@
  },
  {
   "level": 2,
-  "n": 12,
+  "n": 13,
   "source": "ERR News (Estonia, EN)",
   "stems": [
    "abroa",
    "adapt",
    "ahead",
+   "aircr",
+   "airsp",
    "alleg",
    "allie",
    "answe",
    "artic",
    "asked",
+   "awacs",
    "befor",
    "boris",
    "briga",
@@ -342,10 +345,7 @@
    "helpi",
    "hybri",
    "immed",
-   "incur",
-   "inter",
-   "invok",
-   "large"
+   "incur"
   ],
   "title": "Estonian municipalities want answers on who will pay for evacuation points",
   "ts": "2026-12-01T07:01:30+00:00"

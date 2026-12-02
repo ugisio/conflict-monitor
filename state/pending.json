@@ -166,5 +166,26 @@
   "uid": "5a34b73df1ae1678",
   "url": "https://t.me/astrapress/132757",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-02T03:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-01T10:44:00+00:00",
+  "reason": "region: lithuania, nato, russia · matched “violations of Polish airspace” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Estonian municipalities want answers on who will pay for evacuation points",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO deploys AWACS aircraft to Lithuania amid Russian violations of Polish airspace Оборонка",
+  "tier": "news",
+  "title": "NATO deploys AWACS aircraft to Lithuania amid Russian violations of Polish airspace - Оборонка",
+  "uid": "10246221ad795b1d",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kZHM0dzB4d1M1NlNLVEFMUndoUV93LW5aZzM0VTEzYmdrZ2paTGJXTVlQNm9IS2lTZ3hGWE1IcnRmNEpXbkhNLV9MdUlsU1kzOG8wN0oyWFc5bFY4dy11c05TTXNXRTM1NnFVMUFTblVWRHJWd29z0gF8QVVfeXFMTWM5bVBfTF9xdWpmaEtZblVyRlJoOEhwMW0zZVpsVTNsbTd0X1JmdzJ3LXJCMnB0XzZfWlBjeXV2SVFCamsxSTg5WWNJMmdnd0Yyc3VUSnczU2YyR0ltbUpObnQtY05MTnBuNlRteEFLcjhibnR2UE5oeTRiZg?oc=5",
+  "warning": false
  }
 ]
