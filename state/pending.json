@@ -208,5 +208,26 @@
   "uid": "b9f7691fd6008b08",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTNRM0pBQ0phUGR2MmhBVmxUU2NXWlFlMVVuLWFkNzRYZnB2emdFTnRJRE1qa0hLY2xKLVp0RVZPNmJRd3NIdGVNZ29ZNEg4NkdDU1hIV1h4WS05dmo5YzZLb2RrSGpRVUVoS3FkV0k3eDd3ek4xMl85MUNYbVlLSFp6c2pHM2NSUTBQbUtmMlBWSnlHdk5iVXQ0ZnBtMk0yMWFTQVAxd0dzQVNDMTJYM0ZqRDVoajc0V1Jz?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-02T05:31:30+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 1,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-02T05:08:15+00:00",
+  "reason": "region: литв, калининград, росси · matched “дрон (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Здравствуйте! Главное к этому часу 1️⃣ Умер Уоррен Баффет — американский инвестор, миллиардер и филантроп. Ему было 96 лет. Баффет с состоянием около $160 млрд входил в десятку самых богатых людей планеты. 2️⃣ Литва перебрасывает войска к границе с Калининградской областью из-за угрозы российских провокаций. 3️⃣ Военные ЕС впервые высадились на танкер «теневого флота» в Аравийском море, перевозящий российскую нефть. Досмотр провели в рамках военно-морской операции Atalanta. 4️⃣ Пентагон подтвердил, что Китай провёл испытания нового космического оружия на низкой околоземной орбите. Предполагается, что эта система способна поражать спутники ракетами или снарядами. 5️⃣ В порту Азов Ростовской области повреждены два судна после атаки дронов.",
+  "tier": "osint",
+  "title": "Здравствуйте! Главное к этому часу 1️⃣ Умер Уоррен Баффет — американский инвестор, миллиардер и филантроп. Ему было 96 лет. Баффет с состоян…",
+  "uid": "1c86a5cf56a12b64",
+  "url": "https://t.me/nexta_live/127532",
+  "warning": false
  }
 ]
