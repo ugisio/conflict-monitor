@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-02T20:01:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T10:52:56+00:00",
+  "reason": "region: baltic, russia · matched “spy” · another report of a story already in the channel",
+  "repeat_of": "Polish jets intercept Russian spy plane over the Baltic Sea - Around Prague",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Polish fighter jets intercept Russian spy plane over Baltic Sea AeroTime",
+  "tier": "news",
+  "title": "Polish fighter jets intercept Russian spy plane over Baltic Sea - AeroTime",
+  "uid": "6239af80c1214127",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWZzNjV0Zk9jQ0pHanQtaWRDQnRSODZBSVkxQ0NpLVI3ZjlidGNXOTkxY0lBQmhMNFVVd0M5bXlGSE1CTW81VFZsXzJjTER2dmZXUC1qeWJfVk5FdVhpSGQzZllTcnRVcExtY05uNUxvSWtpQ2dRRFhDdWhfWnpRaUZzTE9ubVN1QlVtV3ZRU1dDWm_SAZgBQVVfeXFMTzktRm0tbndCdXVFNFZjR3oydk15U09jNWxuZ3Q1NlN6SG1MWDhkcXEwZjREMGl5eExucFpvUmZISW5ZLVY3ZmkxWldTNmRHZTJCNEpyVTJHS25HZEdJMlZEak1ScUthXzVHa09oWGxSMWNfTlBwZVNVUjNHa1RtMFhRbzAwRC1XTHlnb0hnYlZwWFZld0FSOVE?oc=5",
+  "warning": false
+ }
+]
