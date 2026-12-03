@@ -103,5 +103,26 @@
   "uid": "2bf2f8b301a161d0",
   "url": "https://t.me/ClashReport/108546",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T12:31:31+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent; incidents inside Russia (Pskov, Leningrad region, Kaliningrad)",
+  "posted": false,
+  "published": "2026-12-03T12:18:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “ядерн” · another report of a story already in the channel",
+  "repeat_of": "Латвия отказалась закрывать границу с Россией вслед за Эстонией Латвийские власти решили пока сохранить работу пограничных переходов с Росси…",
+  "repeats": 0,
+  "source_id": "tg_astra",
+  "source_name": "ASTRA",
+  "summary": "",
+  "text": "«Из разговора прямо следует, что президент [Франции] и премьер-министр [Великобритании], по сути планируют ядерную войну с Россией». В Кремле прокомментировали «стенограмму» якобы разговора Макрона и Бернема, которую опубликовал аноним на блог-платформе, перепечатали…",
+  "tier": "osint",
+  "title": "«Из разговора прямо следует, что президент [Франции] и премьер-министр [Великобритании], по сути планируют ядерную войну с Россией». В Кремл…",
+  "uid": "bea3a0caa4940334",
+  "url": "https://t.me/astrapress/132932",
+  "warning": true
  }
 ]
