@@ -103,5 +103,26 @@
   "uid": "f6750731c5165c0c",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ybjBBTE94Tll2RExfTERoT25WU0I2SXNLT0ZlT1hFcVFLOThJbnB1OVdxWEVWdk5Sajg2cDRUU0pxeVhsT3NON1VRWVdhRExQakM2c1NPamFZS0dVUDZVell6c0gzTVRLSVZMSjV3?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T23:31:12+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T20:22:52+00:00",
+  "reason": "region: kaliningrad, russia · matched “Nuclear” · another report of a story already in the channel",
+  "repeat_of": "Russia UK France Kaliningrad Dispute: Fake Call, Real Escalation Risk - Diplomacy and Law",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia Ominous Kaliningrad Nuclear Warning To UK France; Gerans Hit Kiev Embassy Area; Rassvet Grows - YouTube Howl.Link",
+  "tier": "news",
+  "title": "Russia Ominous Kaliningrad Nuclear Warning To UK France; Gerans Hit Kiev Embassy Area; Rassvet Grows - YouTube - Howl.Link",
+  "uid": "7cce0bca3a3ceb5e",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GU2E1aG1aRERhVE5QcW9pcGFoajhwWUwwMzh2dDBtaW1oTHNCSmJGMVlHcW5xYmlJQmRR?oc=5",
+  "warning": false
  }
 ]
