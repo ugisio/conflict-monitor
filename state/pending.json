@@ -166,5 +166,26 @@
   "uid": "2c3325b9e91d9bec",
   "url": "https://t.me/astrapress/132938",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T16:01:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T23:09:07+00:00",
+  "reason": "region: estonia, nato, russia · matched “Closed Its Border” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO. Council on Foreign Relations",
+  "tier": "news",
+  "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO. - Council on Foreign Relations",
+  "uid": "2707b0a3f000403c",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEItVmVDZkcydGlSRDlnM0tJS2Y1V2xtRmQ1cUxwdTVuZjRRX2ZYNUExVUxodU5vV2FJc1p3aXI0YjItdTJaVnN4VG92Qk94ZGRqdWlaUEFQZ0RLUFBMUWF6a29aanZoRUxwS3BYb2gxVUlLN0wtbXFVbjJKQjY3bG8xSjlwOHMwdTVvTllHTXphQ2lWSmFwcUR0d2FvSTJXS25yY0I0OVJaMHFiVDJtb3lB?oc=5",
+  "warning": false
  }
 ]
