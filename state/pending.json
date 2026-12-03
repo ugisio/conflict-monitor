@@ -82,5 +82,26 @@
   "uid": "c2cda8ff40c2893a",
   "url": "https://t.me/meduzalive/151441",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-03T11:31:17+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-03T11:13:58+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "Europe Tonight: Will Latvia follow Estonia's steps and close its border with Russia? - Euronews.com",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Germany's Merkel: In Georgia, where President Saakashvili was even more determined to assert his country's independence, we saw in that same year, 2008, how Putin occupied parts of the country. The Georgian president asked the Americans for help, and they said: \"No, you are not in NATO. We will not help you.\"",
+  "tier": "osint",
+  "title": "Germany's Merkel: In Georgia, where President Saakashvili was even more determined to assert his country's independence, we saw in that same…",
+  "uid": "2bf2f8b301a161d0",
+  "url": "https://t.me/ClashReport/108546",
+  "warning": true
  }
 ]
