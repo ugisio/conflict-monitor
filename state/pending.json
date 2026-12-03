@@ -61,5 +61,26 @@
   "uid": "aca8f9a6301ea226",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBb1ZjQzY3eDJSek02S2VwRDlaTlF5ajZLVmgzeEpEVUlsQ25zMFcxbXVGZmRTTVkxQlRHV1cwZTl6OUVVd0VNX1hZVW0xbkQybml0ZFRuNlJSNWtoc2xrbklqX1AxZG1XNFhKREtYZXphUWp2?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T00:01:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T23:09:07+00:00",
+  "reason": "region: estonia, eastern flank, nato, russia · rhetoric / commentary, softened · matched “Closed Its Border” · another report of a story already in the channel",
+  "repeat_of": "Europe Tonight: Will Latvia follow Estonia's steps and close its border with Russia? - Euronews.com",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Why Estonia Closed Its Border With Russia, and What It Means for NATO’s Eastern Flank Council on Foreign Relations",
+  "tier": "news",
+  "title": "Why Estonia Closed Its Border With Russia, and What It Means for NATO’s Eastern Flank - Council on Foreign Relations",
+  "uid": "e6815bdaa1309a71",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEItVmVDZkcydGlSRDlnM0tJS2Y1V2xtRmQ1cUxwdTVuZjRRX2ZYNUExVUxodU5vV2FJc1p3aXI0YjItdTJaVnN4VG92Qk94ZGRqdWlaUEFQZ0RLUFBMUWF6a29aanZoRUxwS3BYb2gxVUlLN0wtbXFVbjJKQjY3bG8xSjlwOHMwdTVvTllHTXphQ2lWSmFwcUR0d2FvSTJXS25yY0I0OVJaMHFiVDJtb3lB?oc=5",
+  "warning": false
  }
 ]
