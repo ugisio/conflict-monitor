@@ -82,5 +82,26 @@
   "uid": "857aaa6ca02e4c38",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaExwUG41eGtOTkF1UldJb2VzNjZMdTFCNUJkZkhrUU94QkNMRDBQX0ZtYkFlTndnaUY5cDh6OEFYQTFiNmhWR21SbVRQSFc1M1A3WE55SE1IdzJKbi0zaU05b2dxWkFlNjZMNVBlVjh6UnJJd1JwSFVJSlhBVG1MRVEzRzNNOUVDYkotemhuSTU0VVU5LU1aWGUxY0RiOFNBSGF5U3c3cnVIOG9CaE9Yc0luWUszbWZEcUpYQmFMMUx0TmVwc29tVHROcDJrQzBCOGNmNm5OZ2RsOGNBRUpZdWtuSXM?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-03T22:31:14+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T07:34:26+00:00",
+  "reason": "official warning about Russia / NATO · matched “HYBRID ATTACK” · another report of a story already in the channel",
+  "repeat_of": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "NATO'S RUTTE ON RUSSIAN HYBRID ATTACKS: RUSSIA KNOWS WHAT THE RED LINES ARE CGTN",
+  "tier": "news",
+  "title": "NATO'S RUTTE ON RUSSIAN HYBRID ATTACKS: RUSSIA KNOWS WHAT THE RED LINES ARE - CGTN",
+  "uid": "f6750731c5165c0c",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ybjBBTE94Tll2RExfTERoT25WU0I2SXNLT0ZlT1hFcVFLOThJbnB1OVdxWEVWdk5Sajg2cDRUU0pxeVhsT3NON1VRWVdhRExQakM2c1NPamFZS0dVUDZVell6c0gzTVRLSVZMSjV3?oc=5",
+  "warning": true
  }
 ]
