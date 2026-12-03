@@ -461,13 +461,20 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
+   "closu",
    "congr",
    "drone",
+   "escal",
    "exami",
-   "sabot"
+   "forms",
+   "hybri",
+   "other",
+   "sabot",
+   "spotl",
+   "warfa"
   ],
   "title": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
   "ts": "2026-12-03T17:01:37+00:00"

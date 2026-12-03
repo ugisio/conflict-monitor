@@ -61,5 +61,26 @@
   "uid": "6480640d0d3ce63a",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtc2F5S0JXamI4YndqTkdyT0JwWjRoX1FaSzJyX1NNRkRWaGEzOXJOV2JVWG9hUzF5Z0JFeUJicUhhMjR1X1Vkck05VGJmNjJGOFFteDRJcnRueDVyWkNNUF9IX3Nwb2t6R01zbzRCb0xNM3VZRlZmbS10Z0hYUQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-03T22:01:33+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-02T16:52:26+00:00",
+  "reason": "region: estonia, russia · matched “sabotage” · another report of a story already in the channel",
+  "repeat_of": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare - Spotlight France 24",
+  "tier": "news",
+  "title": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare - Spotlight - France 24",
+  "uid": "857aaa6ca02e4c38",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaExwUG41eGtOTkF1UldJb2VzNjZMdTFCNUJkZkhrUU94QkNMRDBQX0ZtYkFlTndnaUY5cDh6OEFYQTFiNmhWR21SbVRQSFc1M1A3WE55SE1IdzJKbi0zaU05b2dxWkFlNjZMNVBlVjh6UnJJd1JwSFVJSlhBVG1MRVEzRzNNOUVDYkotemhuSTU0VVU5LU1aWGUxY0RiOFNBSGF5U3c3cnVIOG9CaE9Yc0luWUszbWZEcUpYQmFMMUx0TmVwc29tVHROcDJrQzBCOGNmNm5OZ2RsOGNBRUpZdWtuSXM?oc=5",
+  "warning": false
  }
 ]
