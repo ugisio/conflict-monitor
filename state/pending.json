@@ -19,5 +19,26 @@
   "uid": "9fe4628a85490fa5",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T21:01:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T17:39:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “defence chief” · another report of a story already in the channel",
+  "repeat_of": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Polish defence chief warns NATO lacks air defence to handle Russia threats, letter shows The Straits Times",
+  "tier": "news",
+  "title": "Polish defence chief warns NATO lacks air defence to handle Russia threats, letter shows - The Straits Times",
+  "uid": "0340265935c005a0",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSHAwVng5QU5wREFYWkc0SDBtY1BTd3hrZGlaOGY1eXFYbU1wVVhza0V5NW5CT2V2bTdsVlJ4SkpWbzlwSHZMM1kxc1VTNWdkVUJ1d2tDV1hSQTNyblo3NklwTVJ0MjFYMnhtZWZ3V0gtNS1TejRvbXk2ZXhlMzJqN2tYaUkyLUhiZEdneVdrUmt4WFd0OGVyd0dGQ1hVbTgxVWxxN0VmNmh3NXVJeE9oMEJiY09Dam9fTjVIeUJOXzlNR3JWVTVPOUZrX084OTVZd2RxdUdscFkxYk1xaWN5YmxGZlU?oc=5",
+  "warning": true
  }
 ]
