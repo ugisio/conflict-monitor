@@ -40,5 +40,26 @@
   "uid": "0340265935c005a0",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSHAwVng5QU5wREFYWkc0SDBtY1BTd3hrZGlaOGY1eXFYbU1wVVhza0V5NW5CT2V2bTdsVlJ4SkpWbzlwSHZMM1kxc1VTNWdkVUJ1d2tDV1hSQTNyblo3NklwTVJ0MjFYMnhtZWZ3V0gtNS1TejRvbXk2ZXhlMzJqN2tYaUkyLUhiZEdneVdrUmt4WFd0OGVyd0dGQ1hVbTgxVWxxN0VmNmh3NXVJeE9oMEJiY09Dam9fTjVIeUJOXzlNR3JWVTVPOUZrX084OTVZd2RxdUdscFkxYk1xaWN5YmxGZlU?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-03T21:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T21:03:28+00:00",
+  "reason": "region: kaliningrad, russia · matched “Escalat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia UK France Kaliningrad Dispute: Fake Call, Real Escalation Risk Diplomacy and Law",
+  "tier": "news",
+  "title": "Russia UK France Kaliningrad Dispute: Fake Call, Real Escalation Risk - Diplomacy and Law",
+  "uid": "6480640d0d3ce63a",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtc2F5S0JXamI4YndqTkdyT0JwWjRoX1FaSzJyX1NNRkRWaGEzOXJOV2JVWG9hUzF5Z0JFeUJicUhhMjR1X1Vkck05VGJmNjJGOFFteDRJcnRueDVyWkNNUF9IX3Nwb2t6R01zbzRCb0xNM3VZRlZmbS10Z0hYUQ?oc=5",
+  "warning": false
  }
 ]
