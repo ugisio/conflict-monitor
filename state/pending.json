@@ -124,5 +124,26 @@
   "uid": "1a8e7a961790201b",
   "url": "https://news.err.ee/1610215522/estonian-defense-force-training-more-crews-for-new-french-made-caesar-howitzers",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-04T09:01:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T21:14:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “defense chief” · another report of a story already in the channel",
+  "repeat_of": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Polish defense chief warns NATO lacks air defense to handle Russian threats, letter shows Al Arabiya English",
+  "tier": "news",
+  "title": "Polish defense chief warns NATO lacks air defense to handle Russian threats, letter shows - Al Arabiya English",
+  "uid": "3a55c26d2182503d",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOanpfd2NFWm53UDdSbTdBQWlyTVQ3cHNaWEhkdzFpdUlQUHpoUDJtck9CcEJ1cWI0NWFNVmNlNU9YdXZxMWhWU0t5aG43TnA4R2dzX21nZ0JUeXk3UkV4dW1JeVBtQ0xRU2NLVm50Ui1ZQlRaRWVEaUhhVWsta0V6dDRHOWJZQkFqMThfa1pILU1UbVZJdjZmRmxETXVwXzdDWkRJdVpfNlJibWlUbGptSmJaZTBrYzJHZmNqU3YwTW1WcWkxVDN4Mlh1Z1J6RFV6UnlhcGlHSzJIZjRG0gHcAUFVX3lxTE5qel93Y0VabndQN1JtN0FBaXJNVDdwc1pYSGR3MWl1SVBQemhQMm1yT0JwQnVxYjQ1YU1WY2U1T1h1dnExaFZTS3lobjdOcDhHZ3NfbWdnQlR5eTdSRXh1bUl5UG1DTFFTY0tWbnRSLVlCVFpFZURpSGFVay1rRXp0NEc5YllCQWoxOF9rWkgtTVRtVkl2NmZGbERNdXBfN0NaREl1Wl82UmJtaVRsam1KYlplMGtjMkdmY2pTdjBNbVZxaTFUM3gyWHVnUnpEVXpSeWFwaUdLMkhmNEY?oc=5",
+  "warning": true
  }
 ]
