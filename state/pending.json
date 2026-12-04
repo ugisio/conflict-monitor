@@ -208,5 +208,26 @@
   "uid": "bb29c3bbf0fa3929",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2QzS2NENG01aEJIVDhxNFZGemp3M19xVk92RVBJY0l6bHgxelJjMzFyR2c0RURKNU83ZVROMERMRmExLVZDT0lwVkNQQ1ZLczJycjI5bHRGeHY1UldvVF9vX1NkV1d4M0JJQVl4OU5UUTFMcDFvM3N3ZUd0WC1aRDJxLTdCS2ZRa2V4dDJaT3hiNzFpUGZTR2Rwa0VOUTUyVFoyaDFTVFJCTHpHMlI0?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-04T11:01:21+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-04T09:49:46+00:00",
+  "reason": "region: estonia, nato · official warning · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Estonia's Foreign Minister Warns Moscow of ‘Serious Consequences’ Over Possible Attack on NATO Kyiv Post",
+  "tier": "news",
+  "title": "Estonia's Foreign Minister Warns Moscow of ‘Serious Consequences’ Over Possible Attack on NATO - Kyiv Post",
+  "uid": "62ce1dd32012e6a1",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1MElYQVpWOXItb1BEd05tWmRxaHhrN1dIRjlsSkI4R2M5X2lpYWFOMHN0bU5wc2huM0xwQVBxTW9KZ3lPRnFPNDRkRQ?oc=5",
+  "warning": true
  }
 ]
