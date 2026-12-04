@@ -413,7 +413,7 @@
  },
  {
   "level": 2,
-  "n": 6,
+  "n": 8,
   "source": "Google News — Latvia security",
   "stems": [
    "activ",
@@ -423,21 +423,27 @@
    "artic",
    "closu",
    "congr",
+   "deter",
    "drill",
    "drone",
    "easte",
    "escal",
    "exami",
+   "flank",
    "forms",
    "hybri",
+   "initi",
    "issue",
    "knows",
+   "launc",
    "lines",
    "other",
    "parts",
    "rutte",
    "sabot",
+   "shiel",
    "spotl",
+   "targe",
    "warfa",
    "weeke"
   ],
@@ -592,5 +598,26 @@
   ],
   "title": "Estonia's Foreign Minister Warns Moscow of ‘Serious Consequences’ Over Possible Attack on NATO - Kyiv Post",
   "ts": "2026-12-04T11:01:29+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "NEXTA Live",
+  "stems": [
+   "анали",
+   "будут",
+   "выйде",
+   "итога",
+   "отбив",
+   "путин",
+   "росси",
+   "симул",
+   "смоде",
+   "спойл",
+   "черта",
+   "эстон"
+  ],
+  "title": "Аналитики смоделировали, как Эстония и НАТО будут отбиваться от Путина в 2029 году. Спойлер — у россиян ни черта не выйдет По итогам симуляц…",
+  "ts": "2026-12-04T11:31:18+00:00"
  }
 ]
