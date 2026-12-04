@@ -414,9 +414,11 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
+   "accus",
+   "block",
    "dispu",
    "embas",
    "escal",
@@ -426,6 +428,8 @@
    "nucle",
    "omino",
    "rassv",
+   "shipp",
+   "tensi",
    "youtu"
   ],
   "title": "Russia UK France Kaliningrad Dispute: Fake Call, Real Escalation Risk - Diplomacy and Law",
