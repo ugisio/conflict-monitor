@@ -124,5 +124,26 @@
   "uid": "7cce0bca3a3ceb5e",
   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GU2E1aG1aRERhVE5QcW9pcGFoajhwWUwwMzh2dDBtaW1oTHNCSmJGMVlHcW5xYmlJQmRR?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-04T04:01:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T21:36:43+00:00",
+  "reason": "official warning about Russia / NATO · matched “military chief” · another report of a story already in the channel",
+  "repeat_of": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Polish military chief warns NATO lacks air defenses to counter Russian threats, letter shows Nacionale",
+  "tier": "news",
+  "title": "Polish military chief warns NATO lacks air defenses to counter Russian threats, letter shows - Nacionale",
+  "uid": "7f57c92ec5d60196",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVJBMk5CRWQ2X1lZUm9QdXFZTV92WEd6dWs2ck5ockEzak12dU1pcDR5aEFoRE9OQllscEFsN3Vkcjd1SE5rX1pYR21uamtCVmUxNGlHbk1GSGRKZERPVU5QLVd4QlFqN24xaWthX29RSzhNSVJoUUNOVlRxcUd6Q0xYb2QyeHEwTm5MNkpOMHJoY2tDamdDOUFxMGUyaTJxbzhMNjhwRkJ6Yi1OS1RVT3ZYOA?oc=5",
+  "warning": true
  }
 ]
