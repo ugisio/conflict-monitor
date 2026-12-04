@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-04T07:31:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T04:37:30+00:00",
+  "reason": "region: latvia, latvian, nato · matched “Drone” · another report of a story already in the channel",
+  "repeat_of": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Drone shot down by NATO jets in eastern Latvia / Article Latvian Public Media",
+  "tier": "news",
+  "title": "Drone shot down by NATO jets in eastern Latvia / Article - Latvian Public Media",
+  "uid": "2b300adcc369c5b4",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHF6WFpSbDM3TmNRSG16alNsYURwRHQ3a1RPM3ZGMmtTVnNpcGtfRkRjZ1JkaTN5bzBaY2FkSEM5U1NpX1BwZVF1Sm5Cd0lIMmxURUNtMWJodzkyU3dpU2pYTlhHYVJfNlZndDFHbXVSTWwySEdWc0RFRFNEYmdYZEVOQkJyWHRXNllwb2tpRnhHTk5qUVJXNkUtNDQ1djF5QUNfWXdsQ1NzWHhtT1E?oc=5",
+  "warning": false
+ }
+]
