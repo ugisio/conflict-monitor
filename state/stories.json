@@ -413,7 +413,7 @@
  },
  {
   "level": 2,
-  "n": 5,
+  "n": 6,
   "source": "Google News — Latvia security",
   "stems": [
    "activ",
@@ -423,6 +423,7 @@
    "artic",
    "closu",
    "congr",
+   "drill",
    "drone",
    "easte",
    "escal",
@@ -433,10 +434,12 @@
    "knows",
    "lines",
    "other",
+   "parts",
    "rutte",
    "sabot",
    "spotl",
-   "warfa"
+   "warfa",
+   "weeke"
   ],
   "title": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
   "ts": "2026-12-03T17:01:37+00:00"
@@ -554,5 +557,27 @@
   ],
   "title": "Estonian Defense Force training more crews for new French-made CAESAR howitzers",
   "ts": "2026-12-04T08:31:37+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "terri"
+  ],
+  "title": "Russian attack on NATO: Estonia threatened to take the war to Russian territory - Прямий",
+  "ts": "2026-12-04T09:31:24+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "LSM (Latvian public media, EN)",
+  "stems": [
+   "drill",
+   "parts",
+   "weeke"
+  ],
+  "title": "Military drills in parts of Latvia this weekend",
+  "ts": "2026-12-04T09:31:24+00:00"
  }
 ]
