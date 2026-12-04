@@ -145,5 +145,26 @@
   "uid": "7f57c92ec5d60196",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVJBMk5CRWQ2X1lZUm9QdXFZTV92WEd6dWs2ck5ockEzak12dU1pcDR5aEFoRE9OQllscEFsN3Vkcjd1SE5rX1pYR21uamtCVmUxNGlHbk1GSGRKZERPVU5QLVd4QlFqN24xaWthX29RSzhNSVJoUUNOVlRxcUd6Q0xYb2QyeHEwTm5MNkpOMHJoY2tDamdDOUFxMGUyaTJxbzhMNjhwRkJ6Yi1OS1RVT3ZYOA?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-04T05:01:31+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-03T03:11:41+00:00",
+  "reason": "region: latvia, latvian · matched “drone” · another report of a story already in the channel",
+  "repeat_of": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Another airspace alert issued in eastern Latvia over drone activity / Article Latvian Public Media",
+  "tier": "news",
+  "title": "Another airspace alert issued in eastern Latvia over drone activity / Article - Latvian Public Media",
+  "uid": "2ab3ad803b235df5",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWlhekh4ajA0clBoSW9JcGhFUE1tdGliSVFxSkZUOHN5RzMwZjlhODJscmtlSm5jWGR3eGRWMXR4T1llWjN5X0lVRXY1WWVuNWJMRXBXR1NjLVF1cjZrZllUMVZQdFdBLTZlaUlTYmQ3dHJ1RXYyTTFSTjJiMDcxQV9kQ24ya21oQ2EwMk5LTW0yZ0wwbS1INGJ2d1Iwc19aY3VtSUNCd2xJaldVMnhhVFVxSmRhWG1RemgzREdZZlBaTXFXOFpkaHR3?oc=5",
+  "warning": false
  }
 ]
