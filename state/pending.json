@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-04T21:31:29+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-04T20:41:55+00:00",
+  "reason": "region: kaliningrad, nato, russia · matched “Threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "\"This is complete nonsense\": US Ambassador to NATO Rejects Russia's Claims of a Threat to Kaliningrad 24 Канал",
+  "tier": "news",
+  "title": "\"This is complete nonsense\": US Ambassador to NATO Rejects Russia's Claims of a Threat to Kaliningrad - 24 Канал",
+  "uid": "170e3748da1a1753",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1pVNTFfS2hmc2RYcFBvZVRnekJhMXlVOXV1dkhBb296VW5KMV8wWkRKSC1PM1Rrd1lQanVQdWpSZmRBbXlNeUJqOHRwU2xva0RMTEhCa25ITmV0QUNTX3c1R2duTFdhNV9jX1JOOEVoS0Nwakl3ckxEV0hoakVRVFYwRVpqSDVUeUd4ZGU0R2pscG5KWTNLVUUwdnFKNzZSRnc?oc=5",
+  "warning": false
+ }
+]
