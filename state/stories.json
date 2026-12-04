@@ -51,20 +51,6 @@
  {
   "level": 1,
   "n": 1,
-  "source": "LSM (Latvian public media, EN)",
-  "stems": [
-   "annou",
-   "consc",
-   "incre",
-   "numbe",
-   "signi"
-  ],
-  "title": "Significant increase announced in Latvian conscription numbers",
-  "ts": "2026-12-01T13:01:31+00:00"
- },
- {
-  "level": 1,
-  "n": 1,
   "source": "LRT (Lithuania, EN)",
   "stems": [
    "briga",
@@ -342,7 +328,7 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "close",
@@ -354,11 +340,12 @@
  },
  {
   "level": 2,
-  "n": 10,
+  "n": 11,
   "source": "Google News — Latvia security",
   "stems": [
    "activ",
    "actua",
+   "affec",
    "airsp",
    "alert",
    "anoth",
@@ -366,12 +353,14 @@
    "artic",
    "closu",
    "congr",
+   "counc",
    "depot",
    "detai",
    "deter",
    "drill",
    "drone",
    "easte",
+   "entir",
    "escal",
    "exami",
    "flank",
@@ -383,6 +372,7 @@
    "knows",
    "launc",
    "lines",
+   "meeti",
    "other",
    "parts",
    "recen",
@@ -392,9 +382,7 @@
    "shiel",
    "spotl",
    "strik",
-   "targe",
-   "warfa",
-   "weeke"
+   "targe"
   ],
   "title": "Congress to Examine Drone and Sabotage Threats in Baltic States - Legis1",
   "ts": "2026-12-03T17:01:37+00:00"
@@ -568,5 +556,16 @@
   ],
   "title": "Аналитики смоделировали, как Эстония и НАТО будут отбиваться от Путина в 2029 году. Спойлер — у россиян ни черта не выйдет По итогам симуляц…",
   "ts": "2026-12-04T11:31:18+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "deplo",
+   "halts"
+  ],
+  "title": "Lithuania halts military deployment near Kaliningrad border after Russian threats - RBC-Ukraine",
+  "ts": "2026-12-04T13:01:38+00:00"
  }
 ]
