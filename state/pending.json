@@ -397,5 +397,26 @@
   "uid": "afaadbc44c5bd5c4",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTlhS2ltNDJMNGFsVVo3TFkya2F0aTJjZDFaMGU2amRmbFRmT0h2SURGYmZTeHhKVnA1dUE2T3FEa0xhaXBjS20wUkRJTFFFOFVPZ2NZdFVVZnJ0cm5pSXFnbzNodnBmZjVJOWFtNzk5T0NIYjk4bkRFN3U2UnJPVzlqUzFXcW4ySFRRcmN5QS1rdw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-04T13:31:15+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-04T13:02:00+00:00",
+  "reason": "region: estonia, eastern flank, nato · matched “defense minister” · another report of a story already in the channel",
+  "repeat_of": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO. - Council on Foreign Relations",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Minister of Defense Martin Herem has pledged closer defense cooperation and faster allied readiness with Germany, to bolster NATO's eastern flank.",
+  "tier": "news",
+  "title": "Estonian, German defense ministers pledge closer NATO deterrence",
+  "uid": "c9e7e37ad84e9929",
+  "url": "https://news.err.ee/1610215696/estonian-german-defense-ministers-pledge-closer-nato-deterrence",
+  "warning": false
  }
 ]
