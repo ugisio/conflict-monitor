@@ -401,10 +401,11 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 3,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "close",
+   "event",
    "means"
   ],
   "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO. - Council on Foreign Relations",
@@ -538,5 +539,20 @@
   ],
   "title": "Кремль обвиняет Францию и Великобританию в намерении развязать войну. МИД не видит смысла с ними разговаривать. Первый канал грозит им уничт…",
   "ts": "2026-12-04T08:01:39+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "ERR News (Estonia, EN)",
+  "stems": [
+   "caesa",
+   "crews",
+   "force",
+   "frenc",
+   "howit",
+   "train"
+  ],
+  "title": "Estonian Defense Force training more crews for new French-made CAESAR howitzers",
+  "ts": "2026-12-04T08:31:37+00:00"
  }
 ]
