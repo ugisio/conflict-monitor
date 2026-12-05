@@ -53,30 +53,6 @@
   "n": 1,
   "source": "ERR News (Estonia, EN)",
   "stems": [
-   "airsp",
-   "breac",
-   "drone"
-  ],
-  "title": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
-  "ts": "2026-12-02T07:01:37+00:00"
- },
- {
-  "level": 2,
-  "n": 2,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "fight",
-   "inter",
-   "plane"
-  ],
-  "title": "Polish jets intercept Russian spy plane over the Baltic Sea - Around Prague",
-  "ts": "2026-12-02T07:31:25+00:00"
- },
- {
-  "level": 2,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
    "anoth",
    "attem",
    "syste",
