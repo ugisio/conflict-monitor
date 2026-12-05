@@ -61,5 +61,26 @@
   "uid": "f5b501646b752e1c",
   "url": "https://t.me/rybar/85151",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-05T09:31:45+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-03T19:42:41+00:00",
+  "reason": "official warning about Russia / NATO · matched “defence chief”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Poland defence chief warns Nato of air defence gaps in face of Russian threats Firstpost",
+  "tier": "news",
+  "title": "Poland defence chief warns Nato of air defence gaps in face of Russian threats - Firstpost",
+  "uid": "0b5315468b0a492f",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWZWMTVBQ1M4aEd2TG94ZTZONjRuUzVUMExHM1lBSUpBYTZSUHZPQ2k1RmMyUkprQ2h4ZWN5TWdEVmMwWS1wX29VU0hEYU4zcGs1eFZuWEw4c1JyOHB4QW9qWWRwYktfNHozUHo4VHk5Y2VjWDJSc29YTDlfZlhWS3ZsWmhFTG9tamgyRlZkWUlTS2Y0eUlpWFZRSGVPXzFGeDIwVXFNRHNPQk9MS3E1VEluUnhubmVXS0xlQUhkUm9LQdIBxwFBVV95cUxQbzhfTzhQdjREWm1GZTBJNzhpUjFFOTBZWFc3OW9XWU1KcXpXdnhycEFBa09senhieVgybUtDZHQ2eWtENHhZdXphUHNpV01nSUozMFpiSEl6eThxM1Y5YzNmNWdwYkVFV1NxTHFoVEhHR190bXdqWnllaFp2RG9IOGdjZlIxYURvMm5KMmMxa3RvSXk3TkJnRW1QeFF2UTRFdEhLeTJncTRObFc2VGFQVEl0bXBIdENxdDF0emJUdEw4QkFZd21r?oc=5",
+  "warning": true
  }
 ]
