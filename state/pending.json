@@ -145,5 +145,26 @@
   "uid": "f3a8e1ebd0f99dc6",
   "url": "https://t.me/novaya_europe/70564",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-05T17:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-05T09:51:22+00:00",
+  "reason": "region: estonia, nato, russia · matched “military exercise”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "French-British military exercises in Estonia test NATO's readiness for Russian attack France 24",
+  "tier": "news",
+  "title": "French-British military exercises in Estonia test NATO's readiness for Russian attack - France 24",
+  "uid": "edd7868f02bff89d",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkc1c0cwLXJaYzM2d3QtUW1aRkF3V1kxempKLTlCMGZYeWQtMjhDV2U4T0R2ZWhVWTIzQ3ZqcFBPeWd6LVhpMzFKb282OTlGSk1iSTdOMmVwRVBHZ0laZHh6Y0FfdXBoOFoxQWRmc2FqTGU2ZlRhWm42ZnRJbTd3anZGYVZIb1Y0WEhXSlBpWloybjJYR2ItUzhwcjdlcmlXQ3c0WGFnd2xVZw?oc=5",
+  "warning": false
  }
 ]
