@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-05T06:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-05T06:00:00+00:00",
+  "reason": "region: kaliningrad, russia · planning/hypothetical wording, softened · matched “Attack on Kaliningrad”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "The Fake News About an Attack on Kaliningrad – Russia Is Planning New Provocations 24 Канал",
+  "tier": "news",
+  "title": "The Fake News About an Attack on Kaliningrad – Russia Is Planning New Provocations - 24 Канал",
+  "uid": "cf12a8716956558c",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0g0UzdHOEZGOWVmNlBTc0trUmF2bDl6NU9YdlhnQ2VLTTZuSzBidFpsRWRTUE5FaGJwa2VicXhhOFhyVU93YkNIaU41SFFaVFdkd1ltUTdhaGd1N1B3VVNpM0o2aUZfWUJfQy1xZGJqdnBfRUNJbGY3RVBPQUdKNXZ2b0wzNEF2eE5pbi1hU3hTa0FacE4wS2lmOUNwZFNmWk82TFpB?oc=5",
+  "warning": false
+ }
+]
