@@ -50,28 +50,6 @@
  },
  {
   "level": 2,
-  "n": 3,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "ambas",
-   "closi",
-   "contr",
-   "cross",
-   "devel",
-   "excep",
-   "forme",
-   "lukew",
-   "plans",
-   "recep",
-   "sanct",
-   "tight",
-   "witho"
-  ],
-  "title": "Latvia plans to tighten controls on the border with Russia without closing border crossings - Mezha.net",
-  "ts": "2026-12-02T10:31:24+00:00"
- },
- {
-  "level": 2,
   "n": 7,
   "source": "Novaya Gazeta Europe",
   "stems": [
@@ -475,12 +453,13 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "block",
    "cauti",
    "exerc",
+   "ready",
    "urges"
   ],
   "title": "Estonia threatens Russia with Baltic Sea blockade and urges Ukraine to exercise caution - Головне в Україні",

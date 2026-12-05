@@ -82,5 +82,26 @@
   "uid": "0b5315468b0a492f",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWZWMTVBQ1M4aEd2TG94ZTZONjRuUzVUMExHM1lBSUpBYTZSUHZPQ2k1RmMyUkprQ2h4ZWN5TWdEVmMwWS1wX29VU0hEYU4zcGs1eFZuWEw4c1JyOHB4QW9qWWRwYktfNHozUHo4VHk5Y2VjWDJSc29YTDlfZlhWS3ZsWmhFTG9tamgyRlZkWUlTS2Y0eUlpWFZRSGVPXzFGeDIwVXFNRHNPQk9MS3E1VEluUnhubmVXS0xlQUhkUm9LQdIBxwFBVV95cUxQbzhfTzhQdjREWm1GZTBJNzhpUjFFOTBZWFc3OW9XWU1KcXpXdnhycEFBa09senhieVgybUtDZHQ2eWtENHhZdXphUHNpV01nSUozMFpiSEl6eThxM1Y5YzNmNWdwYkVFV1NxTHFoVEhHR190bXdqWnllaFp2RG9IOGdjZlIxYURvMm5KMmMxa3RvSXk3TkJnRW1QeFF2UTRFdEhLeTJncTRObFc2VGFQVEl0bXBIdENxdDF0emJUdEw4QkFZd21r?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-05T10:31:15+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-05T09:51:22+00:00",
+  "reason": "region: estonia, nato, russia · planning/hypothetical wording, softened · matched “attack on Estonia” · another report of a story already in the channel",
+  "repeat_of": "Estonia threatens Russia with Baltic Sea blockade and urges Ukraine to exercise caution - Головне в Україні",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border France 24",
+  "tier": "news",
+  "title": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border - France 24",
+  "uid": "c85b37309c4ea166",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkc1c0cwLXJaYzM2d3QtUW1aRkF3V1kxempKLTlCMGZYeWQtMjhDV2U4T0R2ZWhVWTIzQ3ZqcFBPeWd6LVhpMzFKb282OTlGSk1iSTdOMmVwRVBHZ0laZHh6Y0FfdXBoOFoxQWRmc2FqTGU2ZlRhWm42ZnRJbTd3anZGYVZIb1Y0WEhXSlBpWloybjJYR2ItUzhwcjdlcmlXQ3c0WGFnd2xVZw?oc=5",
+  "warning": false
  }
 ]
