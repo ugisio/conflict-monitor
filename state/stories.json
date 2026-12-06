@@ -496,8 +496,8 @@
   "ts": "2026-12-06T00:01:32+00:00"
  },
  {
-  "level": 1,
-  "n": 1,
+  "level": 2,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "acros",
@@ -505,10 +505,13 @@
    "artic",
    "group",
    "migra",
-   "pushe"
+   "mobil",
+   "pract",
+   "pushe",
+   "weeke"
   ],
-  "title": "NBS: Migrant group pushed aggressively across Latvian border this week / Article - Latvian Public Media",
-  "ts": "2026-12-06T06:01:26+00:00"
+  "title": "Latvia to practice military mobilization this weekend / Article - Latvian Public Media",
+  "ts": "2026-12-06T15:01:35+00:00"
  },
  {
   "level": 2,
@@ -521,5 +524,24 @@
   ],
   "title": "The Suwałki Gap remains a critical test for NATO. Poland is at the centre - Defence24.com",
   "ts": "2026-12-06T12:31:18+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "ASTRA",
+  "stems": [
+   "авиаб",
+   "балти",
+   "декаб",
+   "истре",
+   "перех",
+   "польс",
+   "разве",
+   "росси",
+   "самол",
+   "четве"
+  ],
+  "title": "Польские истребители в четвертый раз за декабрь перехватили над Балтикой российский самолет-разведчик Пара польских истребителей с авиабазы …",
+  "ts": "2026-12-06T15:01:35+00:00"
  }
 ]
