@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-06T08:45:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-06T08:35:00+00:00",
+  "reason": "region: estonia, russia · matched “fleet” · another report of a story already in the channel",
+  "repeat_of": "French-British military exercises in Estonia test NATO's readiness for Russian attack - France 24",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "France's Minister for Europe and Foreign Affairs, Jean-Noël Barrot, visited Estonia's border city Narva on Saturday and stressed the importance of stopping Russia's shadow fleet.",
+  "tier": "news",
+  "title": "Blocking Russia's shadow fleet stops massacres, says French foreign minister",
+  "uid": "4dbb9f8a442cda0c",
+  "url": "https://news.err.ee/1610216821/blocking-russia-s-shadow-fleet-stops-massacres-says-french-foreign-minister",
+  "warning": false
+ }
+]

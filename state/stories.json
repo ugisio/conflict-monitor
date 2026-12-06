@@ -445,13 +445,19 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
+   "block",
    "briti",
    "exerc",
+   "fleet",
+   "forei",
    "frenc",
-   "readi"
+   "massa",
+   "readi",
+   "shado",
+   "stops"
   ],
   "title": "French-British military exercises in Estonia test NATO's readiness for Russian attack - France 24",
   "ts": "2026-12-05T17:01:35+00:00"
