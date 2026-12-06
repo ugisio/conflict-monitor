@@ -19,5 +19,26 @@
   "uid": "744ba0003005b5e0",
   "url": "https://t.me/astrapress/133137",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-06T00:01:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-05T23:51:14+00:00",
+  "reason": "region: eastern flank, nato · matched “training”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "NATO's eastern flank emerges as training and support hub for Lockheed Martin's F-16 in Europe Defence Industry Europe",
+  "tier": "news",
+  "title": "NATO's eastern flank emerges as training and support hub for Lockheed Martin's F-16 in Europe - Defence Industry Europe",
+  "uid": "30c0adab6adb0185",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdDWjFfY201NkU1UEs1bUc1Mkp4N21EenVHLWdKUXVleWFpRVktcDNra3VHT3d4ZXlORUw2bkt3ek5OQ1FxdFhmWXBrS1V3UjJZdGpITkFLTFZmLUhwa1liNUxWUzk1bHVRbGRCVk05Vm5kWFIwLVhvVHI2V2p2Y2N3bkx1YjlkQnB0TzM0SzEydzBCYTQxVU5wTExBbzRJeDVSQkN4ZzNtMGhicWNwZXFoZmltQy1WMWFwMQ?oc=5",
+  "warning": false
  }
 ]

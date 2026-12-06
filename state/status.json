@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:10+00:00",
-   "last_run": "2026-12-05T23:31:10+00:00",
+   "last_ok": "2026-12-06T00:01:13+00:00",
+   "last_run": "2026-12-06T00:01:13+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 49,
-   "last_ok": "2026-12-05T23:31:19+00:00",
-   "last_run": "2026-12-05T23:31:19+00:00",
+   "last_ok": "2026-12-06T00:01:22+00:00",
+   "last_run": "2026-12-06T00:01:22+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:05+00:00",
-   "last_run": "2026-12-05T23:31:05+00:00",
+   "last_ok": "2026-12-06T00:01:11+00:00",
+   "last_run": "2026-12-06T00:01:11+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:05+00:00",
-   "last_run": "2026-12-05T23:31:05+00:00",
+   "last_ok": "2026-12-06T00:01:11+00:00",
+   "last_run": "2026-12-06T00:01:11+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:05+00:00",
-   "last_run": "2026-12-05T23:31:05+00:00",
+   "last_ok": "2026-12-06T00:01:12+00:00",
+   "last_run": "2026-12-06T00:01:12+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:11+00:00",
-   "last_run": "2026-12-05T23:31:11+00:00",
+   "last_ok": "2026-12-06T00:01:15+00:00",
+   "last_run": "2026-12-06T00:01:15+00:00",
    "ok": true
   },
   "gnews_airspace": {
@@ -58,12 +58,12 @@
    "ok": true
   },
   "gnews_embassy": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(embassy+OR+evacuat+OR+%22leave+now%22+OR+%22ordered+departure%22)+(Latvia+OR+Estonia+OR+Lithuania+OR+Balti",
-   "fail_streak": 1,
-   "items_last": 7,
-   "last_ok": "2026-12-05T22:31:14+00:00",
-   "last_run": "2026-12-05T23:31:20+00:00",
-   "ok": false
+   "error": "",
+   "fail_streak": 0,
+   "items_last": 5,
+   "last_ok": "2026-12-06T00:01:24+00:00",
+   "last_run": "2026-12-06T00:01:24+00:00",
+   "ok": true
   },
   "gnews_flank_warnings": {
    "error": "",
@@ -77,8 +77,8 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 1,
-   "last_ok": "2026-12-05T23:01:20+00:00",
-   "last_run": "2026-12-05T23:01:20+00:00",
+   "last_ok": "2026-12-06T00:01:15+00:00",
+   "last_run": "2026-12-06T00:01:15+00:00",
    "ok": true
   },
   "gnews_israel_region": {
@@ -91,18 +91,18 @@
   },
   "gnews_latvia_security": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(Latvia+OR+Baltic+OR+Kaliningrad)+(Russia+OR+Belarus+OR+NATO+OR+border+OR+military+OR+drone+OR+airspace)&hl",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "items_last": 24,
    "last_ok": "2026-12-05T22:31:13+00:00",
-   "last_run": "2026-12-05T23:31:20+00:00",
+   "last_run": "2026-12-06T00:01:23+00:00",
    "ok": false
   },
   "gnews_nato": {
    "error": "",
    "fail_streak": 0,
    "items_last": 22,
-   "last_ok": "2026-12-05T23:01:28+00:00",
-   "last_run": "2026-12-05T23:01:28+00:00",
+   "last_ok": "2026-12-06T00:01:25+00:00",
+   "last_run": "2026-12-06T00:01:25+00:00",
    "ok": true
   },
   "gnews_official_warnings": {
@@ -117,176 +117,176 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-05T23:31:14+00:00",
-   "last_run": "2026-12-05T23:31:14+00:00",
+   "last_ok": "2026-12-06T00:01:18+00:00",
+   "last_run": "2026-12-06T00:01:18+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-05T23:31:15+00:00",
-   "last_run": "2026-12-05T23:31:15+00:00",
+   "last_ok": "2026-12-06T00:01:19+00:00",
+   "last_run": "2026-12-06T00:01:19+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-05T23:31:13+00:00",
-   "last_run": "2026-12-05T23:31:13+00:00",
+   "last_ok": "2026-12-06T00:01:17+00:00",
+   "last_run": "2026-12-06T00:01:17+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-05T23:31:16+00:00",
-   "last_run": "2026-12-05T23:31:16+00:00",
+   "last_ok": "2026-12-06T00:01:20+00:00",
+   "last_run": "2026-12-06T00:01:20+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-05T23:31:12+00:00",
-   "last_run": "2026-12-05T23:31:12+00:00",
+   "last_ok": "2026-12-06T00:01:16+00:00",
+   "last_run": "2026-12-06T00:01:16+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 18,
-   "last_ok": "2026-12-05T23:31:20+00:00",
-   "last_run": "2026-12-05T23:31:20+00:00",
+   "last_ok": "2026-12-06T00:01:22+00:00",
+   "last_run": "2026-12-06T00:01:22+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 37,
-   "last_ok": "2026-12-05T23:31:18+00:00",
-   "last_run": "2026-12-05T23:31:18+00:00",
+   "last_ok": "2026-12-06T00:01:21+00:00",
+   "last_run": "2026-12-06T00:01:21+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:30+00:00",
-   "last_run": "2026-12-05T23:31:30+00:00",
+   "last_ok": "2026-12-06T00:01:32+00:00",
+   "last_run": "2026-12-06T00:01:32+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 10,
-   "last_ok": "2026-12-05T23:31:25+00:00",
-   "last_run": "2026-12-05T23:31:25+00:00",
+   "last_ok": "2026-12-06T00:01:28+00:00",
+   "last_run": "2026-12-06T00:01:28+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-05T23:31:23+00:00",
-   "last_run": "2026-12-05T23:31:23+00:00",
+   "last_ok": "2026-12-06T00:01:25+00:00",
+   "last_run": "2026-12-06T00:01:25+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-05T23:31:23+00:00",
-   "last_run": "2026-12-05T23:31:23+00:00",
+   "last_ok": "2026-12-06T00:01:26+00:00",
+   "last_run": "2026-12-06T00:01:26+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 14,
-   "last_ok": "2026-12-05T23:31:25+00:00",
-   "last_run": "2026-12-05T23:31:25+00:00",
+   "last_ok": "2026-12-06T00:01:27+00:00",
+   "last_run": "2026-12-06T00:01:27+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-05T23:31:24+00:00",
-   "last_run": "2026-12-05T23:31:24+00:00",
+   "last_ok": "2026-12-06T00:01:27+00:00",
+   "last_run": "2026-12-06T00:01:27+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 15,
-   "last_ok": "2026-12-05T23:31:26+00:00",
-   "last_run": "2026-12-05T23:31:26+00:00",
+   "last_ok": "2026-12-06T00:01:28+00:00",
+   "last_run": "2026-12-06T00:01:28+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-05T23:31:27+00:00",
-   "last_run": "2026-12-05T23:31:27+00:00",
+   "last_ok": "2026-12-06T00:01:29+00:00",
+   "last_run": "2026-12-06T00:01:29+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:17+00:00",
-   "last_run": "2026-12-05T23:31:17+00:00",
+   "last_ok": "2026-12-06T00:01:21+00:00",
+   "last_run": "2026-12-06T00:01:21+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:04+00:00",
-   "last_run": "2026-12-05T23:31:04+00:00",
+   "last_ok": "2026-12-06T00:01:11+00:00",
+   "last_run": "2026-12-06T00:01:11+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:17+00:00",
-   "last_run": "2026-12-05T23:31:17+00:00",
+   "last_ok": "2026-12-06T00:01:20+00:00",
+   "last_run": "2026-12-06T00:01:20+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:17+00:00",
-   "last_run": "2026-12-05T23:31:17+00:00",
+   "last_ok": "2026-12-06T00:01:20+00:00",
+   "last_run": "2026-12-06T00:01:20+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:17+00:00",
-   "last_run": "2026-12-05T23:31:17+00:00",
+   "last_ok": "2026-12-06T00:01:20+00:00",
+   "last_run": "2026-12-06T00:01:20+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:04+00:00",
-   "last_run": "2026-12-05T23:31:04+00:00",
+   "last_ok": "2026-12-06T00:01:10+00:00",
+   "last_run": "2026-12-06T00:01:10+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-05T23:31:04+00:00",
-   "last_run": "2026-12-05T23:31:04+00:00",
+   "last_ok": "2026-12-06T00:01:11+00:00",
+   "last_run": "2026-12-06T00:01:11+00:00",
    "ok": true
   }
  },
@@ -1484,8 +1484,18 @@
    "title_key": "french british military exercises estonia test nato readiness",
    "ts": "2026-12-05T17:01:35+00:00",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkc1c0cwLXJaYzM2d3QtUW1aRkF3V1kxempKLTlCMGZYeWQtMjhDV2U4T0R2ZWhVWTIzQ3ZqcFBPeWd6LVhpMzFKb282OTlGSk1iSTdOMmVwRVBHZ0laZHh6Y0FfdXBoOFoxQWRmc2FqTGU2ZlRhWm42ZnRJbTd3anZGYVZIb1Y0WEhXSlBpWloybjJYR2ItUzhwcjdlcmlXQ3c0WGFnd2xVZw?oc=5"
+  },
+  {
+   "level": 1,
+   "raw_level": 1,
+   "reason": "region: eastern flank, nato · matched “training”",
+   "source": "Google News — NATO & the Baltics",
+   "title": "NATO's eastern flank emerges as training and support hub for Lockheed Martin's F-16 in Europe - Defence Industry Europe",
+   "title_key": "nato eastern flank emerges training support lockheed martin",
+   "ts": "2026-12-06T00:01:32+00:00",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdDWjFfY201NkU1UEs1bUc1Mkp4N21EenVHLWdKUXVleWFpRVktcDNra3VHT3d4ZXlORUw2bkt3ek5OQ1FxdFhmWXBrS1V3UjJZdGpITkFLTFZmLUhwa1liNUxWUzk1bHVRbGRCVk05Vm5kWFIwLVhvVHI2V2p2Y2N3bkx1YjlkQnB0TzM0SzEydzBCYTQxVU5wTExBbzRJeDVSQkN4ZzNtMGhicWNwZXFoZmltQy1WMWFwMQ?oc=5"
   }
  ],
- "runs": 3515,
- "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> ⚡️ Литва остановила переброску войск к границе с Калининградской областью Министр обороны Робертас Каунас сообщил, что дополнительные силы о…\n<a href=\"https://t.me/nexta_live/127627\">NEXTA Live</a> · Fri 04 Dec 08:01\n<b>Why L3:</b> region: литв, калининград, росси · matched “переброску войск” · corroborated by Novaya Gazeta Europe · story escalated from L2 (4 reports so far)\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Sun 06 Dec 01:31 · sources OK 34/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 3516,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> ⚡️ Литва остановила переброску войск к границе с Калининградской областью Министр обороны Робертас Каунас сообщил, что дополнительные силы о…\n<a href=\"https://t.me/nexta_live/127627\">NEXTA Live</a> · Fri 04 Dec 08:01\n<b>Why L3:</b> region: литв, калининград, росси · matched “переброску войск” · corroborated by Novaya Gazeta Europe · story escalated from L2 (4 reports so far)\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Sun 06 Dec 02:01 · sources OK 35/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
