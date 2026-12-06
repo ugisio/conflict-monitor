@@ -61,5 +61,26 @@
   "uid": "179f5aaf74140ad9",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb25RRnBBYi16alZwSF9fOW1qYVEtYTAxbFBtRVFrQ2pkZTBYM3cwRWZfUHVZNFVSQjV0cDlaOUNhQnJOZGtLVTlVT09hTU9OaHNLaS16VkprS0ZSa0owMzdoeTc2aGFLLXh6aTItVVBPb2phNFFkMmNzTDNpczNpMkxHNGRHR2IzY2QzXzZrenV5Z2pqZnJYZEhKblhFRlIySG9IQmwzOUF3dw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-06T13:31:10+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-06T13:05:20+00:00",
+  "reason": "region: эстони · matched “учения” · another report of a story already in the channel",
+  "repeat_of": "📹 «Когда тебе нечего ответить, почему твое двухнедельное СВО идет пять лет, ты говоришь: “А они Калининград хотят”» 🔹 Российские власти обсу…",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "🇪🇪 Эстония призвала резервистов на внезапные военные учения По информации Reuters, дополнительные сборы никак не связаны с последними событиями в регионе. Это — плановая проверка боеготовности резервных подразделений к выполнению оборонительных задач.",
+  "tier": "osint",
+  "title": "🇪🇪 Эстония призвала резервистов на внезапные военные учения По информации Reuters, дополнительные сборы никак не связаны с последними событи…",
+  "uid": "a3db79632504e67e",
+  "url": "https://t.me/nexta_live/127752",
+  "warning": false
  }
 ]
