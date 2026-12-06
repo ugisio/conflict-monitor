@@ -124,5 +124,26 @@
   "uid": "ecc30136b9257dc4",
   "url": "https://t.me/astrapress/133194",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-06T16:31:18+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-05T07:39:35+00:00",
+  "reason": "matched “Demonstration Alert”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_helsinki",
+  "source_name": "US Embassy Helsinki alerts",
+  "summary": "",
+  "text": "Demonstration Alert - Finnish Independence Day U.S. Embassy in Finland (.gov)",
+  "tier": "official",
+  "title": "Demonstration Alert - Finnish Independence Day - U.S. Embassy in Finland (.gov)",
+  "uid": "b0b5751a1a26148c",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzl3dWYzMllkVzN2anRWTXZ5WUJMMEE1R0gwYXhHWklHXzhSdjRBQTZZZVJ0aW92b3NLOFlmOUhfY3JIS3hURGxOeEdUSzl6Ynh5OFExUG9hWERHTnpGZUdZUXM3OUtERGtzakJHUE94czFlN2ZoTG1nRlIxMkYyUHlwZWNIUFU4ZE1YUHpoMEppRkF0QnZTZ1RqcTJfX3o0OG5XUG96alRReFVTdHFvQkE3VkZLZw?oc=5",
+  "warning": false
  }
 ]
