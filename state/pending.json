@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-07T10:31:44+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-07T09:40:00+00:00",
+  "reason": "region: estonia, nato, russia · matched “drone (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Former Estonian ambassador to NATO Jüri Luik said Poland should consider shooting down Russian missiles and drones over Ukrainian territory, though such a move would require coordination with Ukraine and currently lacks consensus within NATO.",
+  "tier": "news",
+  "title": "Security expert: Poland should consider intercepting Russian missiles over Ukraine",
+  "uid": "78fe02cb1dd801ae",
+  "url": "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine",
+  "warning": false
+ }
+]
