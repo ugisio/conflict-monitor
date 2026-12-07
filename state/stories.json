@@ -1,28 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "terri"
-  ],
-  "title": "Russian attack on NATO: Estonia threatened to take the war to Russian territory - Прямий",
-  "ts": "2026-12-04T09:31:24+00:00"
- },
- {
-  "level": 1,
-  "n": 1,
-  "source": "LSM (Latvian public media, EN)",
-  "stems": [
-   "drill",
-   "parts",
-   "weeke"
-  ],
-  "title": "Military drills in parts of Latvia this weekend",
-  "ts": "2026-12-04T09:31:24+00:00"
- },
- {
-  "level": 2,
   "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
