@@ -103,5 +103,26 @@
   "uid": "d998dc88fe9772a0",
   "url": "https://t.me/nexta_live/127803",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-07T13:31:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-06T06:28:58+00:00",
+  "reason": "region: latvia, latvian, baltic · matched “training” · another report of a story already in the channel",
+  "repeat_of": "Latvia to practice military mobilization this weekend / Article - Latvian Public Media",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Baltic and American military divers training off Tallinn / Article Latvian Public Media",
+  "tier": "news",
+  "title": "Baltic and American military divers training off Tallinn / Article - Latvian Public Media",
+  "uid": "2a42e5214da6512e",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUxnUDlwV0tNRE1nUkRpb01NU0JQcElJYkdmZGdnQ2dMblhzOW9fVWtNY0xncUN1Q3ktZ2tCWm1PeW56WmJBQ1Zxa05QZjVkOE0xdUg1TzVQZVJhMFMxY3AwUm9PanRRalJscFo3RlRkUXdHMm42NHpDZGNCSjZnSUlZbVYybDhpdE9RaTRzWDRXZDhJUllQWFpiNTRIUkI2WnVqRmdsS2NYV195N05mWFBLWXBGZ1FQdXlJ?oc=5",
+  "warning": false
  }
 ]
