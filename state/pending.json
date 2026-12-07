@@ -19,5 +19,26 @@
   "uid": "c8cd646345f9a473",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVVJVGtpMlVHVFFXX0k1aHBTcVJkZEctM0t4YVJJZnRadG1TQ2lqc3p0bHFvY0ZGanQ1bENYQ3lZbDZmcWpWV05fVzZQNkp6aFF3NEpSOU5UV1o5WkxiV0RvQmZTQnFKeWdKWVZKS0N4bUI5N2NRY3FpODZYRzFSakVGNTk?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-07T21:31:12+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-07T21:11:56+00:00",
+  "reason": "official warning about Russia / NATO · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Zelensky: If Russia has a chance, it will escalate in NATO countries. I'm 100% sure. For them, now, it's not doable. But of course, if they have a chance, they can move.",
+  "tier": "osint",
+  "title": "Zelensky: If Russia has a chance, it will escalate in NATO countries. I'm 100% sure. For them, now, it's not doable. But of course, if they …",
+  "uid": "8731179e95511146",
+  "url": "https://t.me/ClashReport/109281",
+  "warning": true
  }
 ]
