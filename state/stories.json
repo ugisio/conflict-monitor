@@ -1,21 +1,6 @@
 [
  {
   "level": 2,
-  "n": 2,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "block",
-   "conse",
-   "event",
-   "forei",
-   "possi",
-   "serio"
-  ],
-  "title": "Estonia's Foreign Minister Warns Moscow of ‘Serious Consequences’ Over Possible Attack on NATO - Kyiv Post",
-  "ts": "2026-12-04T11:01:29+00:00"
- },
- {
-  "level": 2,
   "n": 3,
   "source": "NEXTA Live",
   "stems": [
