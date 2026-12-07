@@ -19,5 +19,26 @@
   "uid": "78fe02cb1dd801ae",
   "url": "https://news.err.ee/1610217473/security-expert-poland-should-consider-intercepting-russian-missiles-over-ukraine",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-07T12:01:29+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-07T11:41:00+00:00",
+  "reason": "region: latvia, latvian, estonia, russia · matched “closes border” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "When Estonia closed the country's land border with Russia, politicians hoped Latvia would follow suit. Instead, Latvian Prime Minister Andris Kulbergs directed a series of unusually sharp and sarcastic remarks at Estonia.",
+  "tier": "news",
+  "title": "Traffic from Russia to Latvia spikes after Estonia closes border",
+  "uid": "70ff64bf9cdeb0fd",
+  "url": "https://news.err.ee/1610217604/traffic-from-russia-to-latvia-spikes-after-estonia-closes-border",
+  "warning": false
  }
 ]
