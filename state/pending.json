@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-07T19:03:55+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-07T14:57:54+00:00",
+  "reason": "region: latvia · matched “training” · another report of a story already in the channel",
+  "repeat_of": "Civilians join NATO for Estonia exercises amid Russian threat - France 24",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Military training exercise at CFB Edmonton has new fighting force defending Latvia CBC",
+  "tier": "news",
+  "title": "Military training exercise at CFB Edmonton has new fighting force defending Latvia - CBC",
+  "uid": "c8cd646345f9a473",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVVJVGtpMlVHVFFXX0k1aHBTcVJkZEctM0t4YVJJZnRadG1TQ2lqc3p0bHFvY0ZGanQ1bENYQ3lZbDZmcWpWV05fVzZQNkp6aFF3NEpSOU5UV1o5WkxiV0RvQmZTQnFKeWdKWVZKS0N4bUI5N2NRY3FpODZYRzFSakVGNTk?oc=5",
+  "warning": false
+ }
+]
