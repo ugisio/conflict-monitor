@@ -124,5 +124,26 @@
   "uid": "2a42e5214da6512e",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUxnUDlwV0tNRE1nUkRpb01NU0JQcElJYkdmZGdnQ2dMblhzOW9fVWtNY0xncUN1Q3ktZ2tCWm1PeW56WmJBQ1Zxa05QZjVkOE0xdUg1TzVQZVJhMFMxY3AwUm9PanRRalJscFo3RlRkUXdHMm42NHpDZGNCSjZnSUlZbVYybDhpdE9RaTRzWDRXZDhJUllQWFpiNTRIUkI2WnVqRmdsS2NYV195N05mWFBLWXBGZ1FQdXlJ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-07T14:31:19+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-07T14:11:31+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "UK Prime Minister Andy Burnham: Our support for Ukraine is driven by our values, standing up for the underdog, standing up for a just and lasting peace and not expecting anything in return. But at the same time, there's no doubt it serves our interests. If Russian aggression is not checked at the gates of Europe, it won't be long before we face it more directly ourselves.",
+  "tier": "osint",
+  "title": "UK Prime Minister Andy Burnham: Our support for Ukraine is driven by our values, standing up for the underdog, standing up for a just and la…",
+  "uid": "82aacd06c3039ae8",
+  "url": "https://t.me/ClashReport/109195",
+  "warning": true
  }
 ]
