@@ -145,5 +145,26 @@
   "uid": "5c249af67bc575e5",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUdJblVMQm5pU0ZpX0NkOHRNcVFkdDNQY043N3pMTlg0cFM2M2dWMUlmY05XTnJleWNuek5SZzA4eHhtVjhRakEzMm1YQlVDTVNyTjRIb0t2b2lUTzlzTjVnVjBpc2Q2MWxCVHZiRi0ydkZPYUtWaERpSHhnajlSVDJLWlZDLTktSnlEb3hKQ3gwQ0hGTmJ2ZURqRXVuckdWVEVOVTNIMmd1NFRJdmdjXy03ekNLMnFOX19ncnFjRVVJUW83cThzZVRFV3Q?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T16:01:32+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent Russian media based in Riga",
+  "posted": true,
+  "published": "2026-12-08T15:55:37+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_meduza",
+  "source_name": "Meduza",
+  "summary": "",
+  "text": "Госдума призвала Европарламент расследовать фейковый разговор премьера Великобритании Энди Бернэма и президента Франции Эммануэля Макрона «Всем, кто мечтает победить Россию, депутаты Государственной Думы могут сказать одно: в этот раз нападение на нашу страну будет последним в вашей истории», — говорится в обращении, которое 8 декабря приняла Госдума. О «стенограмме», появившейся в анонимном аккаунте на блог-платформе Medium российские провластные СМИ пишут со 2 декабря. Кремль и МИД России заявляли, что не сомневаются в ее подлинности. По данным «Медузы», фейк со «стенограммой» придумали политтехнологи, работающие на администрацию президента России. @meduzalive",
+  "tier": "osint",
+  "title": "Госдума призвала Европарламент расследовать фейковый разговор премьера Великобритании Энди Бернэма и президента Франции Эммануэля Макрона «В…",
+  "uid": "c539e5aef7c594ce",
+  "url": "https://t.me/meduzalive/151662",
+  "warning": true
  }
 ]
