@@ -61,5 +61,26 @@
   "uid": "719c703e5f0acb6d",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmR0Y3VmZkQ0bGNoTVBXTTdjN1UxVExyc2tkQ3dxOEY2dy1DNm1nWlFMNGVTcUs1RVh5UWFVN1lUckU1RWJUNU5zc3dvV2oybHJweGRZZ3JmYnhBUXM1a05NUEwyUnlOdzRnUzdzWmVkUkcyNGJ0RzQxQjNka0Y5RktQVG84VGRkYklFNTgyWGlTd1psYVlpUGNHNmtkT2RmYThsNkdkOHQwaTdoNmNZZzlTcw?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T09:01:57+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-08T08:46:00+00:00",
+  "reason": "region: lithuania · matched “defence minister” · another report of a story already in the channel",
+  "repeat_of": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuania should not be concerned by US threats to withdraw troops from Europe, as the statements are primarily intended for a domestic audience amid congressional negotiations over government funding, Defence Minister Robertas Kaunas said Tuesday.",
+  "tier": "news",
+  "title": "Lithuanian defence minister plays down Trump administration’s troop withdrawal threats",
+  "uid": "e0768be98a916530",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3138129/lithuanian-defence-minister-plays-down-trump-administration-s-troop-withdrawal-threats",
+  "warning": false
  }
 ]
