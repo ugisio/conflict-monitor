@@ -40,5 +40,26 @@
   "uid": "1ea2af45eb5492f0",
   "url": "https://t.me/ClashReport/109319",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T08:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-07T18:35:09+00:00",
+  "reason": "official warning about Russia / NATO · matched “threaten”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "NATO chief warns AI could threaten encryption systems sooner than expected Anadolu Ajansı",
+  "tier": "news",
+  "title": "NATO chief warns AI could threaten encryption systems sooner than expected - Anadolu Ajansı",
+  "uid": "719c703e5f0acb6d",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmR0Y3VmZkQ0bGNoTVBXTTdjN1UxVExyc2tkQ3dxOEY2dy1DNm1nWlFMNGVTcUs1RVh5UWFVN1lUckU1RWJUNU5zc3dvV2oybHJweGRZZ3JmYnhBUXM1a05NUEwyUnlOdzRnUzdzWmVkUkcyNGJ0RzQxQjNka0Y5RktQVG84VGRkYklFNTgyWGlTd1psYVlpUGNHNmtkT2RmYThsNkdkOHQwaTdoNmNZZzlTcw?oc=5",
+  "warning": true
  }
 ]
