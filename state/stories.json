@@ -305,5 +305,40 @@
   ],
   "title": "Госдума призвала Европарламент расследовать фейковый разговор премьера Великобритании Энди Бернэма и президента Франции Эммануэля Макрона «В…",
   "ts": "2026-12-08T16:01:37+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "fourt",
+   "plane",
+   "since",
+   "spott"
+  ],
+  "title": "NATO Spy Plane Spotted Near Russia's Kaliningrad for Fourth Time since Dec. 1 - Caspian Post",
+  "ts": "2026-12-08T16:31:22+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "allie",
+   "drone",
+   "strik"
+  ],
+  "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea - Bloomberg",
+  "ts": "2026-12-08T16:31:22+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "provo"
+  ],
+  "title": "Lithuania Sees No Military Threat from Kaliningrad but Does Not Rule Out Russian Provocations - Мілітарний",
+  "ts": "2026-12-08T16:31:22+00:00"
  }
 ]
