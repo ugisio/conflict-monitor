@@ -82,5 +82,26 @@
   "uid": "b878ef30fd172231",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekZZSE9Yd2Z3ckhLNjcyWDhqMlk0Zk9HNkJCelFfNVVpcXktNUhZYUIwR29ZWGNCZU13cG5nUkVKZGc4c2FtRjNoZF9MbFBuZmR1TTdjOEN6QjdKUUhvTGRpTHJNNkFoOUlCdG5SVjNRSGFRZDhhbmpDdWRxMEp6Y3VUWThtLXVtNVA2bV9PRlhBU1VMRlZjSjk3OTBIVUJEQnFGb0F3S19Sa2NOQzNtR2RGb1FUdlB0VW4wdURodlJqLUVoWDlqYWlWRGFDeF9jUUlLWUtZalVNa2NaNXpVa2Jn?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T03:31:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-08T02:55:41+00:00",
+  "reason": "region: kaliningrad, nato, russia · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia is reportedly urgently transferring troops to the Kaliningrad Region amid escalating tensions with NATO Українські Національні Новини (УНН)",
+  "tier": "news",
+  "title": "Russia is reportedly urgently transferring troops to the Kaliningrad Region amid escalating tensions with NATO - Українські Національні Новини (УНН)",
+  "uid": "b756157bde35cd81",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdll5azFNc0t1SmxCMFJDakNxQlM1aHFkNkQxUk05MXBHQlBxdEFJX3VqdUhjSU1za1d1Q1NPMDRhX2ZTMkdYOVRWN05ib3BzcDZWc3d6NTZSZGdUZHJBX242SldRODE3RkczQ3VObGoyclhvaGw0MU5lc2NfY0dqQmNMU1ZGaVNkdzI4aVRvRDZFQjdnMHN6ZldjT3dJM1p4dFNKRnRfU191elQ5Y0xNLXNHWVBTbnVfZnQ3X2JCX0RxbjBxQlR1Ty1naTU0d9IBzAFBVV95cUxOMzBSNUpQWGtIanFqdElETjdEejRHaktsYU9nVnUzWVdLNVdleVpnRzFlNXFUZVI5cmdkc2dlMDdCX01GN1BzWEpWLThWd2RfMGFfMXlxMk4zTXNJZXhyQXVFVlB5OThDWm9WbXYwX3hZMmZwaHZZMDJQdkFNa3N0NVZEYVNqVldyNHFpaTJFdmdESk1KdWYzOGpWcFhvdEhtTTdsQ2Q4dFdoTFZ4ZmhsalVQbEJHdU9BZzZhOXFxTnVmS3ZjR2dFemtEWWU?oc=5",
+  "warning": false
  }
 ]
