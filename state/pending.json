@@ -61,5 +61,26 @@
   "uid": "73207f1976f480bd",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlpWeEdzTi1tMjRuV090eV9xaUpMZkxwMTJWZnVZWWs3SEt2Si16M01qal8xU2tueTdQTUQ1WFlMZjdQNzhoN0VldzlYVjBQTFpoOTZkUHZYZzFhSWVjSjVWczFyWk9wWHlQS25WOGFCYTE3UTdjczEtdWZzVzZ1dm4wa0ZEQzhvQVJybVVweVRTd1FNbkViR3prM2lrRnhfQnM4cw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-08T01:01:33+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-07T21:55:44+00:00",
+  "reason": "official warning about Russia / NATO · matched “hybrid attack” · another report of a story already in the channel",
+  "repeat_of": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "‘Russia hates you’: Zelensky warns of hybrid attacks on UK The Australian",
+  "tier": "news",
+  "title": "‘Russia hates you’: Zelensky warns of hybrid attacks on UK - The Australian",
+  "uid": "b878ef30fd172231",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekZZSE9Yd2Z3ckhLNjcyWDhqMlk0Zk9HNkJCelFfNVVpcXktNUhZYUIwR29ZWGNCZU13cG5nUkVKZGc4c2FtRjNoZF9MbFBuZmR1TTdjOEN6QjdKUUhvTGRpTHJNNkFoOUlCdG5SVjNRSGFRZDhhbmpDdWRxMEp6Y3VUWThtLXVtNVA2bV9PRlhBU1VMRlZjSjk3OTBIVUJEQnFGb0F3S19Sa2NOQzNtR2RGb1FUdlB0VW4wdURodlJqLUVoWDlqYWlWRGFDeF9jUUlLWUtZalVNa2NaNXpVa2Jn?oc=5",
+  "warning": true
  }
 ]
