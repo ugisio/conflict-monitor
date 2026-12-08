@@ -1,17 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "LSM (Latvian public media, EN)",
-  "stems": [
-   "canad",
-   "infra",
-   "sport"
-  ],
-  "title": "Latvia and Canada to team up on military sports infrastructure",
-  "ts": "2026-12-05T11:01:39+00:00"
- },
- {
   "level": 2,
   "n": 3,
   "source": "Novaya Gazeta Europe",
@@ -304,7 +292,7 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Novaya Gazeta Europe",
   "stems": [
    "власт",
@@ -312,11 +300,23 @@
    "выдво",
    "гражд",
    "грани",
+   "датск",
    "депор",
+   "закро",
    "закры",
+   "капит",
+   "когда",
    "котор",
+   "красн",
+   "линии",
    "мужчи",
+   "объяс",
+   "перед",
    "после",
+   "пресл",
+   "приве",
+   "проли",
+   "прост",
    "росси",
    "эстон"
   ],
