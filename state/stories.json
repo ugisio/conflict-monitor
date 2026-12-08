@@ -161,25 +161,30 @@
  },
  {
   "level": 2,
-  "n": 6,
+  "n": 7,
   "source": "Google News — eastern flank (PL/FI/NATO)",
   "stems": [
    "admin",
+   "aroun",
    "chanc",
    "china",
    "cours",
    "deter",
+   "diggi",
    "doabl",
    "escal",
+   "futur",
    "hates",
    "hybri",
    "incre",
    "nucle",
    "plann",
    "plays",
+   "retar",
    "stabi",
    "tensi",
    "trans",
+   "trenc",
    "troop",
    "trump",
    "urgen",
@@ -317,5 +322,17 @@
   ],
   "title": "Lithuania Sees No Military Threat from Kaliningrad but Does Not Rule Out Russian Provocations - Мілітарний",
   "ts": "2026-12-08T16:31:22+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "quest",
+   "ready",
+   "wheth"
+  ],
+  "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030 - Yahoo",
+  "ts": "2026-12-08T17:31:27+00:00"
  }
 ]
