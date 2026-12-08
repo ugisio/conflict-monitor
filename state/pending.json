@@ -19,5 +19,26 @@
   "uid": "7b1c8e7e2ec0650c",
   "url": "https://t.me/ClashReport/109319",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T08:01:26+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-08T07:30:27+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "Q: Are we at war with Russia? EU's Kaja Kallas: Well, we're definitely not at peace.",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Q: Are we at war with Russia? EU's Kaja Kallas: Well, we're definitely not at peace. READ MORE",
+  "tier": "osint",
+  "title": "Q: Are we at war with Russia? EU's Kaja Kallas: Well, we're definitely not at peace. READ MORE",
+  "uid": "1ea2af45eb5492f0",
+  "url": "https://t.me/ClashReport/109319",
+  "warning": true
  }
 ]
