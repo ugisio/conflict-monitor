@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-08T19:31:19+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-08T19:11:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “Threatens”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Tusk Warns China Russia Threatens All of Europe Demokratis.co.id",
+  "tier": "news",
+  "title": "Tusk Warns China Russia Threatens All of Europe - Demokratis.co.id",
+  "uid": "b143db234426e8e4",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOS0tMdzMzTDVGWEJidTBnM3BJQm1Nc0EwdW13SlE3aVBNdkhSSWhsZkpMcHMzeHZmbkFFRFpkbjNSZmhETjZTNGZGZHRVRk9NanFvSjBKTU9VSldaQlM4NkpoSWxqZ3Z6V3Q5d040d0J5WFZaUE93?oc=5",
+  "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T19:31:17+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-08T19:07:00+00:00",
+  "reason": "region: estonia · matched “exercise”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Snap exercise Okas 26-1, which called up almost 250 reservists at short notice and tested the readiness of the Estonian Defense Forces, ended on Monday.",
+  "tier": "news",
+  "title": "Snap readiness exercise Okas 26-1 ends",
+  "uid": "05650c3bf6ddf006",
+  "url": "https://news.err.ee/1610219068/snap-readiness-exercise-okas-26-1-ends",
+  "warning": false
+ }
+]
