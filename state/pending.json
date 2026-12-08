@@ -40,5 +40,26 @@
   "uid": "8731179e95511146",
   "url": "https://t.me/ClashReport/109281",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-08T00:31:14+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-06T05:18:02+00:00",
+  "reason": "region: lithuania, kaliningrad · matched “Troop Deployment” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Lithuania Suspends Extra Troop Deployment on Kaliningrad Border The Defense Post",
+  "tier": "news",
+  "title": "Lithuania Suspends Extra Troop Deployment on Kaliningrad Border - The Defense Post",
+  "uid": "73207f1976f480bd",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZlpWeEdzTi1tMjRuV090eV9xaUpMZkxwMTJWZnVZWWs3SEt2Si16M01qal8xU2tueTdQTUQ1WFlMZjdQNzhoN0VldzlYVjBQTFpoOTZkUHZYZzFhSWVjSjVWczFyWk9wWHlQS25WOGFCYTE3UTdjczEtdWZzVzZ1dm4wa0ZEQzhvQVJybVVweVRTd1FNbkViR3prM2lrRnhfQnM4cw?oc=5",
+  "warning": false
  }
 ]
