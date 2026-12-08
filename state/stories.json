@@ -221,14 +221,18 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — eastern flank (PL/FI/NATO)",
   "stems": [
    "chief",
    "encry",
    "expec",
+   "intim",
+   "socie",
    "soone",
-   "syste"
+   "syste",
+   "threo",
+   "wants"
   ],
   "title": "NATO chief warns AI could threaten encryption systems sooner than expected - Anadolu Ajansı",
   "ts": "2026-12-08T08:31:24+00:00"
@@ -355,5 +359,22 @@
   ],
   "title": "Snap readiness exercise Okas 26-1 ends",
   "ts": "2026-12-08T19:31:28+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Clash Report",
+  "stems": [
+   "absol",
+   "artic",
+   "doubt",
+   "gener",
+   "ironc",
+   "rutte",
+   "secre",
+   "think"
+  ],
+  "title": "NATO Secretary General Mark Rutte: Oh, absolutely. There's no doubt. I think Article 5 is ironclad.",
+  "ts": "2026-12-08T22:01:58+00:00"
  }
 ]
