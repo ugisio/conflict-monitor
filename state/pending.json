@@ -124,5 +124,26 @@
   "uid": "52dc875a600e5f28",
   "url": "https://t.me/novaya_europe/70662",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-08T14:31:17+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-08T14:27:22+00:00",
+  "reason": "official warning about Russia / NATO · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Polish PM Tusk: China plays a stabilising role in Ukraine war and deters Russia from nuclear escalation BGNES",
+  "tier": "news",
+  "title": "Polish PM Tusk: China plays a stabilising role in Ukraine war and deters Russia from nuclear escalation - BGNES",
+  "uid": "5c249af67bc575e5",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUdJblVMQm5pU0ZpX0NkOHRNcVFkdDNQY043N3pMTlg0cFM2M2dWMUlmY05XTnJleWNuek5SZzA4eHhtVjhRakEzMm1YQlVDTVNyTjRIb0t2b2lUTzlzTjVnVjBpc2Q2MWxCVHZiRi0ydkZPYUtWaERpSHhnajlSVDJLWlZDLTktSnlEb3hKQ3gwQ0hGTmJ2ZURqRXVuckdWVEVOVTNIMmd1NFRJdmdjXy03ekNLMnFOX19ncnFjRVVJUW83cThzZVRFV3Q?oc=5",
+  "warning": true
  }
 ]
