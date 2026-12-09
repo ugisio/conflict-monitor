@@ -5,88 +5,88 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:18+00:00",
-   "last_run": "2026-12-09T09:01:18+00:00",
+   "last_ok": "2026-12-09T09:31:06+00:00",
+   "last_run": "2026-12-09T09:31:06+00:00",
    "ok": true
   },
   "err_en": {
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://news.err.ee/rss",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 49,
-   "last_ok": "2026-12-09T08:31:18+00:00",
-   "last_run": "2026-12-09T09:01:26+00:00",
-   "ok": false
+   "last_ok": "2026-12-09T09:31:17+00:00",
+   "last_run": "2026-12-09T09:31:17+00:00",
+   "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:16+00:00",
-   "last_run": "2026-12-09T09:01:16+00:00",
+   "last_ok": "2026-12-09T09:31:03+00:00",
+   "last_run": "2026-12-09T09:31:03+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:16+00:00",
-   "last_run": "2026-12-09T09:01:16+00:00",
+   "last_ok": "2026-12-09T09:31:02+00:00",
+   "last_run": "2026-12-09T09:31:02+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:16+00:00",
-   "last_run": "2026-12-09T09:01:16+00:00",
+   "last_ok": "2026-12-09T09:31:03+00:00",
+   "last_run": "2026-12-09T09:31:03+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:19+00:00",
-   "last_run": "2026-12-09T09:01:19+00:00",
+   "last_ok": "2026-12-09T09:31:08+00:00",
+   "last_run": "2026-12-09T09:31:08+00:00",
    "ok": true
   },
   "gnews_airspace": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(airspace+OR+NOTAM+OR+%22no-fly%22)+(closed+OR+closure+OR+restrict+OR+violat)+(Latvia+OR+Estonia+OR+Lithuan",
+   "fail_streak": 1,
    "items_last": 0,
    "last_ok": "2026-12-09T08:31:17+00:00",
-   "last_run": "2026-12-09T08:31:17+00:00",
-   "ok": true
+   "last_run": "2026-12-09T09:31:16+00:00",
+   "ok": false
   },
   "gnews_embassy": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-09T08:31:20+00:00",
-   "last_run": "2026-12-09T08:31:20+00:00",
+   "last_ok": "2026-12-09T09:31:19+00:00",
+   "last_run": "2026-12-09T09:31:19+00:00",
    "ok": true
   },
   "gnews_flank_warnings": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(Poland+OR+Finland+OR+NATO)+(Tusk+OR+Stubb+OR+Rutte+OR+%22defence+minister%22+OR+general)+Russia+(attack+OR",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-09T08:01:33+00:00",
-   "last_run": "2026-12-09T09:01:28+00:00",
-   "ok": false
+   "last_ok": "2026-12-09T09:31:20+00:00",
+   "last_run": "2026-12-09T09:31:20+00:00",
+   "ok": true
   },
   "gnews_israel_nsc": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T08:31:10+00:00",
-   "last_run": "2026-12-09T08:31:10+00:00",
+   "last_ok": "2026-12-09T09:31:08+00:00",
+   "last_run": "2026-12-09T09:31:08+00:00",
    "ok": true
   },
   "gnews_israel_region": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T08:31:15+00:00",
-   "last_run": "2026-12-09T08:31:15+00:00",
+   "last_ok": "2026-12-09T09:31:14+00:00",
+   "last_run": "2026-12-09T09:31:14+00:00",
    "ok": true
   },
   "gnews_latvia_security": {
@@ -109,137 +109,137 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-09T08:31:20+00:00",
-   "last_run": "2026-12-09T08:31:20+00:00",
+   "last_ok": "2026-12-09T09:31:19+00:00",
+   "last_run": "2026-12-09T09:31:19+00:00",
    "ok": true
   },
   "israel_emb_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-09T09:01:22+00:00",
-   "last_run": "2026-12-09T09:01:22+00:00",
+   "last_ok": "2026-12-09T09:31:11+00:00",
+   "last_run": "2026-12-09T09:31:11+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-09T09:01:23+00:00",
-   "last_run": "2026-12-09T09:01:23+00:00",
+   "last_ok": "2026-12-09T09:31:12+00:00",
+   "last_run": "2026-12-09T09:31:12+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-09T09:01:21+00:00",
-   "last_run": "2026-12-09T09:01:21+00:00",
+   "last_ok": "2026-12-09T09:31:10+00:00",
+   "last_run": "2026-12-09T09:31:10+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-09T09:01:24+00:00",
-   "last_run": "2026-12-09T09:01:24+00:00",
+   "last_ok": "2026-12-09T09:31:13+00:00",
+   "last_run": "2026-12-09T09:31:13+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-09T09:01:20+00:00",
-   "last_run": "2026-12-09T09:01:20+00:00",
+   "last_ok": "2026-12-09T09:31:09+00:00",
+   "last_run": "2026-12-09T09:31:09+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 18,
-   "last_ok": "2026-12-09T09:01:27+00:00",
-   "last_run": "2026-12-09T09:01:27+00:00",
+   "items_last": 19,
+   "last_ok": "2026-12-09T09:31:18+00:00",
+   "last_run": "2026-12-09T09:31:18+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 40,
-   "last_ok": "2026-12-09T09:01:25+00:00",
-   "last_run": "2026-12-09T09:01:25+00:00",
+   "last_ok": "2026-12-09T09:31:17+00:00",
+   "last_run": "2026-12-09T09:31:17+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:36+00:00",
-   "last_run": "2026-12-09T09:01:36+00:00",
+   "last_ok": "2026-12-09T09:31:28+00:00",
+   "last_run": "2026-12-09T09:31:28+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 13,
-   "last_ok": "2026-12-09T09:01:31+00:00",
-   "last_run": "2026-12-09T09:01:31+00:00",
+   "items_last": 14,
+   "last_ok": "2026-12-09T09:31:23+00:00",
+   "last_run": "2026-12-09T09:31:23+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-09T09:01:29+00:00",
-   "last_run": "2026-12-09T09:01:29+00:00",
+   "last_ok": "2026-12-09T09:31:21+00:00",
+   "last_run": "2026-12-09T09:31:21+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-09T09:01:29+00:00",
-   "last_run": "2026-12-09T09:01:29+00:00",
+   "last_ok": "2026-12-09T09:31:21+00:00",
+   "last_run": "2026-12-09T09:31:21+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-09T09:01:31+00:00",
-   "last_run": "2026-12-09T09:01:31+00:00",
+   "last_ok": "2026-12-09T09:31:23+00:00",
+   "last_run": "2026-12-09T09:31:23+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-09T09:01:30+00:00",
-   "last_run": "2026-12-09T09:01:30+00:00",
+   "last_ok": "2026-12-09T09:31:22+00:00",
+   "last_run": "2026-12-09T09:31:22+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 16,
-   "last_ok": "2026-12-09T09:01:32+00:00",
-   "last_run": "2026-12-09T09:01:32+00:00",
+   "items_last": 17,
+   "last_ok": "2026-12-09T09:31:24+00:00",
+   "last_run": "2026-12-09T09:31:24+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 15,
-   "last_ok": "2026-12-09T09:01:33+00:00",
-   "last_run": "2026-12-09T09:01:33+00:00",
+   "items_last": 12,
+   "last_ok": "2026-12-09T09:31:25+00:00",
+   "last_run": "2026-12-09T09:31:25+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:fi.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "fail_streak": 1,
    "items_last": 0,
    "last_ok": "2026-12-09T09:01:25+00:00",
-   "last_run": "2026-12-09T09:01:25+00:00",
-   "ok": true
+   "last_run": "2026-12-09T09:31:16+00:00",
+   "ok": false
   },
   "us_embassy_riga": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:lv.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
@@ -253,40 +253,40 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:24+00:00",
-   "last_run": "2026-12-09T09:01:24+00:00",
+   "last_ok": "2026-12-09T09:31:14+00:00",
+   "last_run": "2026-12-09T09:31:14+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:24+00:00",
-   "last_run": "2026-12-09T09:01:24+00:00",
+   "last_ok": "2026-12-09T09:31:15+00:00",
+   "last_run": "2026-12-09T09:31:15+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:25+00:00",
-   "last_run": "2026-12-09T09:01:25+00:00",
+   "last_ok": "2026-12-09T09:31:15+00:00",
+   "last_run": "2026-12-09T09:31:15+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:14+00:00",
-   "last_run": "2026-12-09T09:01:14+00:00",
+   "last_ok": "2026-12-09T09:31:02+00:00",
+   "last_run": "2026-12-09T09:31:02+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-09T09:01:15+00:00",
-   "last_run": "2026-12-09T09:01:15+00:00",
+   "last_ok": "2026-12-09T09:31:02+00:00",
+   "last_run": "2026-12-09T09:31:02+00:00",
    "ok": true
   }
  },
@@ -295,26 +295,6 @@
  "overall_since": "2026-12-07T06:31:19+00:00",
  "pinned_message_id": 374,
  "recent_levels": [
-  {
-   "level": 2,
-   "raw_level": 2,
-   "reason": "region: baltic, nato · matched “submarine”",
-   "source": "Google News — Latvia security",
-   "title": "RAF Poseidons bolster NATO’s submarine-hunting abilities during Baltic drill - ADS Advance",
-   "title_key": "poseidons bolster nato submarine hunting abilities during baltic",
-   "ts": "2026-11-25T09:31:22+00:00",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVThXcV8xSG4xWFZFcldKdlU1dGZDeUJEQS1nNFp2SF85X3FBY3JweUJlVmZKdFNMSnk5aHdiVmJsMkozU29PMER2U1V5cUtHWkdaSXF0YlhBRk1qRVhnM3ZEUTJXZUdHV3FnZU5zZFBxdmYzZUJaOXZrSFl3WXR5b3RLM0dXMW82a3o3TTNKMnRxOXpEM0F6VHd4dE5xdWd6MnlpRXpBQjY?oc=5"
-  },
-  {
-   "level": 2,
-   "raw_level": 2,
-   "reason": "official warning about Russia / NATO · matched “official warning”",
-   "source": "Google News — eastern flank (PL/FI/NATO)",
-   "title": "Mark Rutte urges NATO to prepare the civilian population as well for a potential war with Russia - Informat.ro",
-   "title_key": "mark rutte urges nato prepare civilian population well",
-   "ts": "2026-11-25T09:31:22+00:00",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWJDSXAxRjVkWnhKcm9vdmhQemk4bmgyM0V5WXA2SC0tWlpqaGRWekJYa0w5Sk9pMWFqcWdYeGY0RDdMMndJRWNEYklxajNKUjFQS1lMU0JGOHFiUW81VFBKdzRmZmp0REFoZHh4RXVOZHE4TGxubWNVbW54WHZlejIxTXp1YzBpWmVqUzFiQVR4SldCbENEaDVqdnVQajgyUUwtbDd0QTFlaE5PdUR3cUloVThsZw?oc=5"
-  },
   {
    "level": 1,
    "raw_level": 1,
@@ -1406,6 +1386,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenhWUW1PaVRxclV0YmJSR0NBTUFmMzlkVUxac0FjelRtNTMwYTBmVzZoOHFmdGVZMXUzY2RPbXk0VEw2cGVCOGNZX1N6dTdvMHlfSHJPOVdKYlhSbFhGZTMtaGt3NzJONVlhWWUzZDhaTEJYTlJmb1ZzNWhSUWxZa2c5cTJEb3BuUC02eTFVaWczOERVMmt4MUdVbGQ3NkJFb1Y2VDdhQ1IxeC1VbC16b0VwNUg5bUswQnVmQXhMeEF4angyN1hCVDViM0M3QmpFb29tWm1sMnp0OElZcGU0?oc=5"
   }
  ],
- "runs": 3687,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> NATO Secretary General Mark Rutte: Oh, absolutely. There's no doubt. I think Article 5 is ironclad.\n<a href=\"https://t.me/ClashReport/109433\">Clash Report</a> · Wed 09 Dec 00:01 · at L2 since Sun 06 Dec 14:31 (18 items at this level in 72 h)\n<b>Why L2:</b> region: article 5, nato · official warning · matched “official warning”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Wed 09 Dec 11:01 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 3688,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> NATO Secretary General Mark Rutte: Oh, absolutely. There's no doubt. I think Article 5 is ironclad.\n<a href=\"https://t.me/ClashReport/109433\">Clash Report</a> · Wed 09 Dec 00:01 · at L2 since Sun 06 Dec 14:31 (18 items at this level in 72 h)\n<b>Why L2:</b> region: article 5, nato · official warning · matched “official warning”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Wed 09 Dec 11:31 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
