@@ -279,15 +279,22 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 5,
   "source": "Google News — Latvia security",
   "stems": [
    "allie",
    "barra",
+   "centr",
    "drone",
+   "estab",
+   "follo",
+   "incid",
+   "plans",
+   "sever",
    "ships",
    "strik",
    "stubb",
+   "unifi",
    "withs",
    "zelen"
   ],

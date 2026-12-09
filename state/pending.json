@@ -103,5 +103,26 @@
   "uid": "02895e22f5f4a6d2",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDAyaUJWQjJ1UzhVckphcXVxaVQ4MnQ1Q2RxSm1UNHJVUnJTaVQyaG5ZX3lsUDZwN1BCaDdOT3V6NHN6ZkYxWkxPSjlXN19IZkxSa2lZRXo1ZUNEUmhacW1EbWo0YjI0MkZEcUpVZ21RWXh0aEFlZU1fQzVaSVZCYUZkOFB3Q2ZOMU8tUzlvMnVuM1Z1TDZOa1lOU21hdw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-09T13:01:34+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-09T12:34:28+00:00",
+  "reason": "region: latvia, baltic · matched “drone” · another report of a story already in the channel",
+  "repeat_of": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea - Bloomberg",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia plans to establish unified counter-drone centre following several drone incidents Baltic News Network",
+  "tier": "news",
+  "title": "Latvia plans to establish unified counter-drone centre following several drone incidents - Baltic News Network",
+  "uid": "13a559d267bb02ff",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWNDWkRFeFdPTjNsR3VlZ082cUhKTG85OTZCeFZqNUU2NWxXb0RJYlBBRFhvd05SYmthSGlDVF9lWWRfck9keFg0M2ZtN3RsNG5JTEhzczBPMDZEN2tzNDB0d1A3NUxwMV9aZXdaXzRUczBNZ3BBOHEzdzNfc2YtbmZwWldmZXVDMGtLb3d4aHNCdTZYQll2SzN2THhjN1E3OXB2Q3EwV18tZlV2RTUyUDc1eTJNVUp6eUtQQWc1Nmg4UQ?oc=5",
+  "warning": false
  }
 ]
