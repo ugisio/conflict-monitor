@@ -19,5 +19,26 @@
   "uid": "e2a37302b4b5a554",
   "url": "https://t.me/ClashReport/109592",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-09T19:01:33+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-09T17:44:16+00:00",
+  "reason": "region: estonia, russia · official warning · matched “Defence Minister”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Estonia’s Defence Minister Martin Herem Warns War With Russia Could Come in 2028: 12 outlets compared NewsCord",
+  "tier": "news",
+  "title": "Estonia’s Defence Minister Martin Herem Warns War With Russia Could Come in 2028: 12 outlets compared - NewsCord",
+  "uid": "916aa125385e275b",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZWFKcUhJdjZLd3Q1ajZpRkRoX25FNHVrTFVfU1VnVjFEZk5jWS1WVEJjTlhpdE9kZzdyY0xoc0FubHBWWXRQNmJGSlZvWTFmVzd1UlJWVGZQTEJNdHZONTJvS19QV3lFdWV3WnhVM0o1YXZXei1NLTA3WDdmRjRwWXFHVHd3Z0dXUDNZeEdra01zckZoVWxSUWZOZjhQNEtxMTVHdzd5VnNzdjdGaWhzUkNKdDc3eWE4dlE4UmRZaUJ0VURNbmdmcm9Td2NMZGt4ZENHUm5vTzlDM0czWGVCd1JwVTlkUlNP?oc=5",
+  "warning": true
  }
 ]
