@@ -291,12 +291,14 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "allie",
+   "barra",
    "drone",
-   "strik"
+   "strik",
+   "withs"
   ],
   "title": "NATO Allies at Odds Over Ukraine Drone Strikes in Baltic Sea - Bloomberg",
   "ts": "2026-12-08T16:31:22+00:00"
