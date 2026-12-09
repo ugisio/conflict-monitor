@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-09T18:49:32+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-09T18:41:35+00:00",
+  "reason": "region: baltic, article 5, nato, russia · planning/hypothetical wording, softened · matched “attack against the Baltic”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Q: In the event of a Russian military attack against the Baltic states or Poland, what would you do? Le Pen: We have an organization called NATO. Q: Would you send French soldiers or French aircraft? Le Pen: I have absolutely no intention of going back on our commitment to Article 5 under any circumstances.",
+  "tier": "osint",
+  "title": "Q: In the event of a Russian military attack against the Baltic states or Poland, what would you do? Le Pen: We have an organization called …",
+  "uid": "e2a37302b4b5a554",
+  "url": "https://t.me/ClashReport/109592",
+  "warning": false
+ }
+]
