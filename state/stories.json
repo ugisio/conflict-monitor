@@ -365,12 +365,14 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Rybar",
   "stems": [
    "военн",
    "возмо",
+   "госуд",
    "дейст",
+   "декаб",
    "европ",
    "жител",
    "запре",
@@ -384,21 +386,28 @@
    "оборо",
    "освои",
    "остал",
+   "ответ",
    "отмор",
    "отпуг",
    "покуп",
+   "польз",
    "потер",
    "преду",
+   "привл",
    "принц",
    "рийги",
    "росси",
+   "служб",
    "столк",
    "стран",
+   "супру",
    "такие",
    "такти",
+   "требу",
    "турис",
+   "уголо",
    "хорош",
-   "эстон"
+   "шпион"
   ],
   "title": "📝 Цена принципов 📝 Как в Латвии потеряли российских туристов и отпугнули европейских Никто так хорошо не освоил тактику « назло маме отморож…",
   "ts": "2026-12-09T16:31:29+00:00"
@@ -476,5 +485,20 @@
   ],
   "title": "Estonia’s Defence Minister Martin Herem Warns War With Russia Could Come in 2028: 12 outlets compared - NewsCord",
   "ts": "2026-12-09T19:01:42+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "escal",
+   "immed",
+   "prepa",
+   "reinf",
+   "situa",
+   "vilni"
+  ],
+  "title": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
+  "ts": "2026-12-09T22:01:31+00:00"
  }
 ]
