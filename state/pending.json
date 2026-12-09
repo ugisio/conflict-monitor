@@ -124,5 +124,26 @@
   "uid": "13a559d267bb02ff",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWNDWkRFeFdPTjNsR3VlZ082cUhKTG85OTZCeFZqNUU2NWxXb0RJYlBBRFhvd05SYmthSGlDVF9lWWRfck9keFg0M2ZtN3RsNG5JTEhzczBPMDZEN2tzNDB0d1A3NUxwMV9aZXdaXzRUczBNZ3BBOHEzdzNfc2YtbmZwWldmZXVDMGtLb3d4aHNCdTZYQll2SzN2THhjN1E3OXB2Q3EwV18tZlV2RTUyUDc1eTJNVUp6eUtQQWc1Nmg4UQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-09T13:31:22+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-09T13:10:33+00:00",
+  "reason": "region: latvia, russia · matched “nuclear”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Dr. Justin Massie | International Security Expert | University of Québec & Montréal (UQAM): Would America really defend Latvia with nuclear weapons & put its own continent at risk? When Trump says \"Not our war but Europe's\" how can the guarantee be credible for allies bordering Russia? Nuclear weapons now only deter nuclear use - not conventional war. That's what we're seeing in Ukraine. FULL INTERVIEW",
+  "tier": "osint",
+  "title": "Dr. Justin Massie | International Security Expert | University of Québec & Montréal (UQAM): Would America really defend Latvia with nuclear …",
+  "uid": "9887d064c1a52d8f",
+  "url": "https://t.me/ClashReport/109517",
+  "warning": false
  }
 ]
