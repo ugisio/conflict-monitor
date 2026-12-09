@@ -40,5 +40,26 @@
   "uid": "916aa125385e275b",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZWFKcUhJdjZLd3Q1ajZpRkRoX25FNHVrTFVfU1VnVjFEZk5jWS1WVEJjTlhpdE9kZzdyY0xoc0FubHBWWXRQNmJGSlZvWTFmVzd1UlJWVGZQTEJNdHZONTJvS19QV3lFdWV3WnhVM0o1YXZXei1NLTA3WDdmRjRwWXFHVHd3Z0dXUDNZeEdra01zckZoVWxSUWZOZjhQNEtxMTVHdzd5VnNzdjdGaWhzUkNKdDc3eWE4dlE4UmRZaUJ0VURNbmdmcm9Td2NMZGt4ZENHUm5vTzlDM0czWGVCd1JwVTlkUlNP?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-09T20:31:16+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent Russian media based in Riga",
+  "posted": false,
+  "published": "2026-12-09T20:23:31+00:00",
+  "reason": "region: латви, эстони, литв, беларус · matched “ударства будут использовать расположенную в Эстони (in text)” · another report of a story already in the channel",
+  "repeat_of": "📝 Цена принципов 📝 Как в Латвии потеряли российских туристов и отпугнули европейских Никто так хорошо не освоил тактику « назло маме отморож…",
+  "repeats": 0,
+  "source_id": "tg_meduza",
+  "source_name": "Meduza",
+  "summary": "",
+  "text": "Эстония запретит россиянам без вида на жительство покупать недвижимость в стране. Такие же запреты действуют в Литве и Латвии Рийгикогу (парламент Эстонии) принял поправку к закону, которая запрещает гражданам России и Беларуси, не имеющим вида на жительство, покупать недвижимость в стране. В поддержку этой инициативы проголосовал 71 депутат, против — один. Парламент отмечает, что запрет не имеет обратной силы и не касается граждан России и Беларуси, у которых есть долгосрочный вид на жительство или право на постоянное проживание в Эстонии. Целью закона в парламенте назвали снижение риска того, что «враждебные государства будут использовать расположенную в Эстонии недвижимость для разведывательной деятельности и операций влияния, подготовки саботажа или создания стратегически важных позиций». После одобрения в парламенте закон должен подписать президент. Нововведение вступит в силу 1 января 2027 года. @meduzalive",
+  "tier": "osint",
+  "title": "Эстония запретит россиянам без вида на жительство покупать недвижимость в стране. Такие же запреты действуют в Литве и Латвии Рийгикогу (пар…",
+  "uid": "deaf165bac2f8cb2",
+  "url": "https://t.me/meduzalive/151717",
+  "warning": false
  }
 ]
