@@ -40,5 +40,26 @@
   "uid": "006b4ca78c77e01d",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IeVZzR1lsTE43cWhOYXF3YUVCNXVaMklidUhoZ05ZV0ZobUZjeDd6V3lJNE52bWM3Z0EtVldtVXY2RDY1MkJ6ZzdCcw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-09T11:01:41+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-09T10:25:46+00:00",
+  "reason": "region: latvia, baltic, russia · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "\"We are not panicking\" – Latvia's Defence Minister assesses the threat posed by Russia Baltic News Network",
+  "tier": "news",
+  "title": "\"We are not panicking\" – Latvia's Defence Minister assesses the threat posed by Russia - Baltic News Network",
+  "uid": "4492eb0db96f0e57",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUpzMDBDUk9KWUJYOG1RT202OEpQUmplSlVNd1JSOWZjamFQYmhWMDE0c2h0ZjZhM3BLLTJoTGJIWFdEVUQ5SHJFc1ZhQU1kTGJhcDFXQmRwUkd4WUZoNmtwajBTRkFCMDg5b0VNaWlHTTBqRFYwb3VNUnlvR2c4MEsyRHgzREFBY3luZHBTbm5MWFNKMzFnQWhRODZ1eXpYZk5fQjhMVHU0N1Z6N1ZEZ0FyNUJ1eVNYSFE?oc=5",
+  "warning": false
  }
 ]
