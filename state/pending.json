@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-09T08:01:33+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-09T05:21:28+00:00",
+  "reason": "region: estonia, russia · matched “defense minister”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Europe could withstand Russian air attacks on scale seen in Ukraine for only one week, Estonian defense minister warns The Kyiv Independent",
+  "tier": "news",
+  "title": "Europe could withstand Russian air attacks on scale seen in Ukraine for only one week, Estonian defense minister warns - The Kyiv Independent",
+  "uid": "385ec703ba3ba545",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenhWUW1PaVRxclV0YmJSR0NBTUFmMzlkVUxac0FjelRtNTMwYTBmVzZoOHFmdGVZMXUzY2RPbXk0VEw2cGVCOGNZX1N6dTdvMHlfSHJPOVdKYlhSbFhGZTMtaGt3NzJONVlhWWUzZDhaTEJYTlJmb1ZzNWhSUWxZa2c5cTJEb3BuUC02eTFVaWczOERVMmt4MUdVbGQ3NkJFb1Y2VDdhQ1IxeC1VbC16b0VwNUg5bUswQnVmQXhMeEF4angyN1hCVDViM0M3QmpFb29tWm1sMnp0OElZcGU0?oc=5",
+  "warning": false
+ }
+]
