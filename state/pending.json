@@ -19,5 +19,26 @@
   "uid": "223deb4096731e2a",
   "url": "https://t.me/astrapress/133575",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T21:01:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T17:08:06+00:00",
+  "reason": "region: kaliningrad · matched “Military Buildup” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Putin Announces New Military Buildup in Kaliningrad Envanter Medya",
+  "tier": "news",
+  "title": "Putin Announces New Military Buildup in Kaliningrad - Envanter Medya",
+  "uid": "5a4365149ddcf77f",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SNDdyQVZ1cUdEeFlhamlfWEowaVlQSlp4TWZKdi13bmhrbFhmaGc1Mkd5Q0NFOGExWFBZbU9ab2htUXpfUEZTNGtwTnk5eEgtNUVMNENiV3RKdHM4dWxPNEwtYlNsaUlBT1ViOUdZTzJWSUlleGlBVg?oc=5",
+  "warning": false
  }
 ]

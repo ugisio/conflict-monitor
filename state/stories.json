@@ -392,10 +392,11 @@
  },
  {
   "level": 2,
-  "n": 11,
+  "n": 12,
   "source": "Google News — Latvia security",
   "stems": [
    "aircr",
+   "annou",
    "aviat",
    "began",
    "boost",
@@ -433,8 +434,7 @@
    "situa",
    "stron",
    "terro",
-   "trage",
-   "tryin"
+   "trage"
   ],
   "title": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
   "ts": "2026-12-09T22:01:31+00:00"
