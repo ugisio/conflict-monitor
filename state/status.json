@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:12+00:00",
-   "last_run": "2026-12-10T07:01:12+00:00",
+   "last_ok": "2026-12-10T07:31:19+00:00",
+   "last_run": "2026-12-10T07:31:19+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 49,
-   "last_ok": "2026-12-10T07:01:20+00:00",
-   "last_run": "2026-12-10T07:01:20+00:00",
+   "last_ok": "2026-12-10T07:32:00+00:00",
+   "last_run": "2026-12-10T07:32:00+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:11+00:00",
-   "last_run": "2026-12-10T07:01:11+00:00",
+   "last_ok": "2026-12-10T07:31:15+00:00",
+   "last_run": "2026-12-10T07:31:15+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:11+00:00",
-   "last_run": "2026-12-10T07:01:11+00:00",
+   "last_ok": "2026-12-10T07:31:14+00:00",
+   "last_run": "2026-12-10T07:31:14+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:11+00:00",
-   "last_run": "2026-12-10T07:01:11+00:00",
+   "last_ok": "2026-12-10T07:31:16+00:00",
+   "last_run": "2026-12-10T07:31:16+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:13+00:00",
-   "last_run": "2026-12-10T07:01:13+00:00",
+   "last_ok": "2026-12-10T07:31:21+00:00",
+   "last_run": "2026-12-10T07:31:21+00:00",
    "ok": true
   },
   "gnews_airspace": {
@@ -69,8 +69,8 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 18,
-   "last_ok": "2026-12-10T06:31:15+00:00",
-   "last_run": "2026-12-10T06:31:15+00:00",
+   "last_ok": "2026-12-10T07:32:02+00:00",
+   "last_run": "2026-12-10T07:32:02+00:00",
    "ok": true
   },
   "gnews_israel_nsc": {
@@ -108,185 +108,185 @@
   "gnews_official_warnings": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 3,
-   "last_ok": "2026-12-10T06:31:14+00:00",
-   "last_run": "2026-12-10T06:31:14+00:00",
+   "items_last": 2,
+   "last_ok": "2026-12-10T07:32:01+00:00",
+   "last_run": "2026-12-10T07:32:01+00:00",
    "ok": true
   },
   "israel_emb_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-10T07:01:16+00:00",
-   "last_run": "2026-12-10T07:01:16+00:00",
+   "last_ok": "2026-12-10T07:31:24+00:00",
+   "last_run": "2026-12-10T07:31:24+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-10T07:01:16+00:00",
-   "last_run": "2026-12-10T07:01:16+00:00",
+   "last_ok": "2026-12-10T07:31:27+00:00",
+   "last_run": "2026-12-10T07:31:27+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-10T07:01:15+00:00",
-   "last_run": "2026-12-10T07:01:15+00:00",
+   "last_ok": "2026-12-10T07:31:23+00:00",
+   "last_run": "2026-12-10T07:31:23+00:00",
    "ok": true
   },
   "israel_emb_poland": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /poland/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.il',",
+   "fail_streak": 1,
    "items_last": 3,
    "last_ok": "2026-12-10T07:01:17+00:00",
-   "last_run": "2026-12-10T07:01:17+00:00",
-   "ok": true
+   "last_run": "2026-12-10T07:31:57+00:00",
+   "ok": false
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-10T07:01:14+00:00",
-   "last_run": "2026-12-10T07:01:14+00:00",
+   "last_ok": "2026-12-10T07:31:22+00:00",
+   "last_run": "2026-12-10T07:31:22+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 23,
-   "last_ok": "2026-12-10T07:01:21+00:00",
-   "last_run": "2026-12-10T07:01:21+00:00",
+   "items_last": 24,
+   "last_ok": "2026-12-10T07:32:00+00:00",
+   "last_run": "2026-12-10T07:32:00+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 47,
-   "last_ok": "2026-12-10T07:01:20+00:00",
-   "last_run": "2026-12-10T07:01:20+00:00",
+   "last_ok": "2026-12-10T07:31:59+00:00",
+   "last_run": "2026-12-10T07:31:59+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:27+00:00",
-   "last_run": "2026-12-10T07:01:27+00:00",
+   "last_ok": "2026-12-10T07:32:10+00:00",
+   "last_run": "2026-12-10T07:32:10+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 15,
-   "last_ok": "2026-12-10T07:01:24+00:00",
-   "last_run": "2026-12-10T07:01:24+00:00",
+   "items_last": 13,
+   "last_ok": "2026-12-10T07:32:05+00:00",
+   "last_run": "2026-12-10T07:32:05+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-10T07:01:22+00:00",
-   "last_run": "2026-12-10T07:01:22+00:00",
+   "last_ok": "2026-12-10T07:32:03+00:00",
+   "last_run": "2026-12-10T07:32:03+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-10T07:01:23+00:00",
-   "last_run": "2026-12-10T07:01:23+00:00",
+   "last_ok": "2026-12-10T07:32:03+00:00",
+   "last_run": "2026-12-10T07:32:03+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-10T07:01:23+00:00",
-   "last_run": "2026-12-10T07:01:23+00:00",
+   "last_ok": "2026-12-10T07:32:04+00:00",
+   "last_run": "2026-12-10T07:32:04+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-10T07:01:23+00:00",
-   "last_run": "2026-12-10T07:01:23+00:00",
+   "last_ok": "2026-12-10T07:32:04+00:00",
+   "last_run": "2026-12-10T07:32:04+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 17,
-   "last_ok": "2026-12-10T07:01:24+00:00",
-   "last_run": "2026-12-10T07:01:24+00:00",
+   "items_last": 14,
+   "last_ok": "2026-12-10T07:32:06+00:00",
+   "last_run": "2026-12-10T07:32:06+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 15,
-   "last_ok": "2026-12-10T07:01:25+00:00",
-   "last_run": "2026-12-10T07:01:25+00:00",
+   "items_last": 16,
+   "last_ok": "2026-12-10T07:32:06+00:00",
+   "last_run": "2026-12-10T07:32:06+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:19+00:00",
-   "last_run": "2026-12-10T07:01:19+00:00",
+   "last_ok": "2026-12-10T07:31:59+00:00",
+   "last_run": "2026-12-10T07:31:59+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:11+00:00",
-   "last_run": "2026-12-10T07:01:11+00:00",
+   "last_ok": "2026-12-10T07:31:13+00:00",
+   "last_run": "2026-12-10T07:31:13+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:18+00:00",
-   "last_run": "2026-12-10T07:01:18+00:00",
+   "last_ok": "2026-12-10T07:31:58+00:00",
+   "last_run": "2026-12-10T07:31:58+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:18+00:00",
-   "last_run": "2026-12-10T07:01:18+00:00",
+   "last_ok": "2026-12-10T07:31:58+00:00",
+   "last_run": "2026-12-10T07:31:58+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:19+00:00",
-   "last_run": "2026-12-10T07:01:19+00:00",
+   "last_ok": "2026-12-10T07:31:58+00:00",
+   "last_run": "2026-12-10T07:31:58+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:10+00:00",
-   "last_run": "2026-12-10T07:01:10+00:00",
+   "last_ok": "2026-12-10T07:31:12+00:00",
+   "last_run": "2026-12-10T07:31:12+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-10T07:01:10+00:00",
-   "last_run": "2026-12-10T07:01:10+00:00",
+   "last_ok": "2026-12-10T07:31:13+00:00",
+   "last_run": "2026-12-10T07:31:13+00:00",
    "ok": true
   }
  },
@@ -295,16 +295,6 @@
  "overall_since": "2026-12-07T06:31:19+00:00",
  "pinned_message_id": 374,
  "recent_levels": [
-  {
-   "level": 2,
-   "raw_level": 2,
-   "reason": "region: latvia, russia · matched “threatens”",
-   "source": "Google News — Latvia security",
-   "title": "Russia threatens to cut off military pension payments to retirees in Latvia - RTE.ie",
-   "title_key": "russia threatens military pension payments retirees latvia",
-   "ts": "2026-11-26T07:31:16+00:00",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0FtUjIxUkNpcGxKOVFCdmU1cld1dzk4M1ZUUGw5ZUJVVVZwNjFQWWdPbUtyWm9ZZjR1U3lMLVkzbFFKOEF2UnpLMUxFb2NkMG11NGJubExiemV0QkhXM0RybkdsWHZSR3h4VDY3RFhNcVN6UjJBbnZwV014MEhuYnNrbVo2UQ?oc=5"
-  },
   {
    "level": 2,
    "raw_level": 2,
@@ -1436,6 +1426,6 @@
    "url": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work"
   }
  ],
- "runs": 3732,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?\n<a href=\"https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work\">LRT (Lithuania, EN)</a> · Thu 10 Dec 08:31 · at L2 since Mon 07 Dec 12:31 (27 items at this level in 72 h)\n<b>Why L2:</b> region: baltic, baltics, nato, russia · matched “drone (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Thu 10 Dec 09:01 · sources OK 34/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 3733,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?\n<a href=\"https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work\">LRT (Lithuania, EN)</a> · Thu 10 Dec 08:31 · at L2 since Mon 07 Dec 12:31 (27 items at this level in 72 h)\n<b>Why L2:</b> region: baltic, baltics, nato, russia · matched “drone (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Thu 10 Dec 09:32 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
