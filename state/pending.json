@@ -82,5 +82,26 @@
   "uid": "483ef4fd52e0ef49",
   "url": "https://eng.lsm.lv/article/features/commentary/10.12.2026-the-main-job-is-telling-the-baltic-story-better.a675509/?utm_source=rss&utm_campaign=rss&utm_medium=links",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T09:01:42+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T08:54:00+00:00",
+  "reason": "region: lithuania, russia · matched “attack destroys Lithuania” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "A Russian missile and drone attack overnight December 10 completely destroyed a corrugated cardboard factory owned by Lithuanian paper and packaging group Grigeo Group in northern Ukraine, the company said Thursday.",
+  "tier": "news",
+  "title": "Russian attack destroys Lithuanian-owned cardboard factory in Ukraine",
+  "uid": "10ecb510b5967540",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3140125/russian-attack-destroys-lithuanian-owned-cardboard-factory-in-ukraine",
+  "warning": false
  }
 ]
