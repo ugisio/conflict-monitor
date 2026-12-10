@@ -271,5 +271,26 @@
   "uid": "136f4dd877bda97e",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem5BXzNsN0d6aGZ5STN2YXR1WjJ4YUpQZURiaWFmS0FObUIxeXJoeFRFVktaWHZsZ3N3N2hCS25SUy1FS2ZsT2U5VDFaZEFCZHhaYmdqNy14WVY0MzBsc25RQXJBTGpyakxSeGFQQXdwak9vcjRoQnJ2eldrWk5hbHpsbFFYb2toN25NbF9IcFFacjFZeWxiQU1pSnhMRmZ3ZTBWbTZTb01sRWxzNjl0aTBjZUdnWnZ6cGp6QjV0dXVPZ2ZyMlg2cHpfMVg?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T12:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T11:31:02+00:00",
+  "reason": "region: estonia, nato, russia · planning/hypothetical wording, softened · matched “attack on Estonia”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russia attack on Estonia: what the NATO war game simulation showed Around Prague",
+  "tier": "news",
+  "title": "Russia attack on Estonia: what the NATO war game simulation showed - Around Prague",
+  "uid": "075afddfcc01f0e3",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnpSS0FrMmtvM09kUFVlVDBFYXh3ZllTaEpTQlhnRGxRcUs1dUZSMTZHdmRiYkV0MHlkbmxpNlBFT245aENyVTVocWlaTlJMNnRXTlFCTlp4MTB1WmpZWi1PV1NuWk4yZDFvQ1RuWGRSbndBRUJmdnVRLXdmOUpNT3dQYkxjTXVLUm9QNWVkNjk3LTJOT29Bb2tjVVpYNUZwb3dpOEd5d28xMnlNVHBuWQ?oc=5",
+  "warning": false
  }
 ]
