@@ -187,5 +187,26 @@
   "uid": "5247c1e6db7abfbf",
   "url": "https://t.me/novaya_europe/70751",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T10:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T10:16:25+00:00",
+  "reason": "region: kaliningrad, russia · official warning · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Putin Vows to Militarize Kaliningrad Further and Expand Russia’s Land Corridor to Occupied Crimea UNITED24 Media",
+  "tier": "news",
+  "title": "Putin Vows to Militarize Kaliningrad Further and Expand Russia’s Land Corridor to Occupied Crimea - UNITED24 Media",
+  "uid": "22be7952af5f7cba",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdkFCWjJDSlE5RkU1bHpmTXJ2SWF6cjh5X3JLb3B3YlN4MnZueWtPR3dBczNKbzNlNi1aMmNid1h4SUR6OXpHZHhmaGZsX1FQRFlOc29vY1VzN3RYS19sWE5lNFlXQURwb0VCSTJvQ0o0MEVmSkRaXzBpNXpuQnRpcWZvNW5LMzZEVndHM0stVmNVWHFLaFY2cHM2Nks1OTdiYWpLWi1qRXUtS1NOU3o1YmU1bnFrUXFLNVFxZHRSZzh4OXJJQjVxdFJ3TkI3Smc?oc=5",
+  "warning": true
  }
 ]
