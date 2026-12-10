@@ -1,41 +1,6 @@
 [
  {
   "level": 2,
-  "n": 7,
-  "source": "Google News — eastern flank (PL/FI/NATO)",
-  "stems": [
-   "admin",
-   "aroun",
-   "chanc",
-   "china",
-   "cours",
-   "deter",
-   "diggi",
-   "doabl",
-   "escal",
-   "futur",
-   "hates",
-   "hybri",
-   "incre",
-   "nucle",
-   "plann",
-   "plays",
-   "retar",
-   "stabi",
-   "tensi",
-   "trans",
-   "trenc",
-   "troop",
-   "trump",
-   "urgen",
-   "withd",
-   "zelen"
-  ],
-  "title": "Zelensky Says Russia Is Planning to Increase Hybrid Attacks Against Europe - Time Magazine",
-  "ts": "2026-12-07T18:01:35+00:00"
- },
- {
-  "level": 2,
   "n": 1,
   "source": "Google News — Latvia security",
   "stems": [
@@ -427,7 +392,7 @@
  },
  {
   "level": 2,
-  "n": 10,
+  "n": 11,
   "source": "Google News — Latvia security",
   "stems": [
    "aircr",
@@ -452,6 +417,7 @@
    "immed",
    "infan",
    "intel",
+   "marit",
    "messa",
    "never",
    "oblas",
@@ -463,13 +429,12 @@
    "putin",
    "regim",
    "reinf",
+   "retal",
    "situa",
    "stron",
    "terro",
    "trage",
-   "tryin",
-   "vilni",
-   "weapo"
+   "tryin"
   ],
   "title": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
   "ts": "2026-12-09T22:01:31+00:00"
