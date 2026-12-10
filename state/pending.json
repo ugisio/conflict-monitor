@@ -103,5 +103,26 @@
   "uid": "2f936dda5c5292b2",
   "url": "https://t.me/astrapress/133461",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T01:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-08T17:35:00+00:00",
+  "reason": "region: estonia, nato, russia · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia questions whether NATO is ready to deal with Russian threat by 2030 Gazeta Express",
+  "tier": "news",
+  "title": "Estonia questions whether NATO is ready to deal with Russian threat by 2030 - Gazeta Express",
+  "uid": "c7984fcdcfa217d2",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnlPS2VoWDZvWWdKNnVvWk9DU0dYTDdnNTdqdE5GdVJlTjVFRGlNczk1X2lvQjBleWZyT0pPTlpKQi1MQkwzUjFSMTFSUl9WNDJ4QkdKM1BEU2lSdjRyTnVCS2JXS1NUeW5WWDVTYVRyX2ktdnZQWnN0eGhFaVNZZkFTVXgzcm5xU0VfSDJPdHhKYUJvQ3JkSXpYWlFpTmJFOGFtZ09GRWZsRVY1?oc=5",
+  "warning": false
  }
 ]
