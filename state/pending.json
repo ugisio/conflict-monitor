@@ -397,5 +397,26 @@
   "uid": "bbc2cafe649ba0eb",
   "url": "https://t.me/novaya_europe/70789",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T13:31:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T12:57:00+00:00",
+  "reason": "region: estonia · matched “exercise (in text)” · another report of a story already in the channel",
+  "repeat_of": "Slippery roads in store as sleet and heavy snow hit freezing roads Thursday",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Heavy snowfall, strong winds and slippery roads are expected across Estonia from Thursday afternoon, with drivers urged to exercise caution as conditions deteriorate, particularly on the islands and along the western coast.",
+  "tier": "news",
+  "title": "Slippery conditions in store as sleet and heavy snow hit Thursday",
+  "uid": "093ef6b59727555b",
+  "url": "https://news.err.ee/1610220709/slippery-conditions-in-store-as-sleet-and-heavy-snow-hit-thursday",
+  "warning": false
  }
 ]
