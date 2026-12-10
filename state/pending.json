@@ -439,5 +439,26 @@
   "uid": "f3c1ec805a4d8ad5",
   "url": "https://t.me/novaya_europe/70805",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T15:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T09:53:59+00:00",
+  "reason": "official warning about Russia / NATO · matched “cyber attack” · another report of a story already in the channel",
+  "repeat_of": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Britain must prepare for Russian cyber attacks that could cripple military communications, intelligence chief warns LBC",
+  "tier": "news",
+  "title": "Britain must prepare for Russian cyber attacks that could cripple military communications, intelligence chief warns - LBC",
+  "uid": "4f79492f05e80e10",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWU1QUDkweTQ3ckw0VUZnNkVVUUEtNlNNMlRDR3NNb0RSQnpyOFRIWGZGYWpCaXVISThaUjRMSFpXZFdyQTFrWXRzSEYtUHF2R2NxaVo5Y2NCYThYenY0a3lHRk5BTVY2Yl9hUXlLRWRuZ1U4dkx2T0hZNG81dXE3SnplSEpvc3VmZHR6QTdrUEdFZ3AzVHpr?oc=5",
+  "warning": true
  }
 ]
