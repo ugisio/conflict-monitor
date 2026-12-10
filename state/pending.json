@@ -250,5 +250,26 @@
   "uid": "f51c1b9eba1a119f",
   "url": "https://t.me/rybar/85257",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T12:01:36+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T11:12:11+00:00",
+  "reason": "region: baltic, kaliningrad, russia · matched “attack Europe yet vows new weapons for its Baltic exclave Kaliningrad” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Putin says Russia won't attack Europe yet vows new weapons for its Baltic exclave Kaliningrad Euromaidan Press",
+  "tier": "news",
+  "title": "Putin says Russia won't attack Europe yet vows new weapons for its Baltic exclave Kaliningrad - Euromaidan Press",
+  "uid": "136f4dd877bda97e",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem5BXzNsN0d6aGZ5STN2YXR1WjJ4YUpQZURiaWFmS0FObUIxeXJoeFRFVktaWHZsZ3N3N2hCS25SUy1FS2ZsT2U5VDFaZEFCZHhaYmdqNy14WVY0MzBsc25RQXJBTGpyakxSeGFQQXdwak9vcjRoQnJ2eldrWk5hbHpsbFFYb2toN25NbF9IcFFacjFZeWxiQU1pSnhMRmZ3ZTBWbTZTb01sRWxzNjl0aTBjZUdnWnZ6cGp6QjV0dXVPZ2ZyMlg2cHpfMVg?oc=5",
+  "warning": false
  }
 ]

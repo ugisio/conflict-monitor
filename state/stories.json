@@ -1,18 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "close",
-   "spike",
-   "traff"
-  ],
-  "title": "Traffic from Russia to Latvia spikes after Estonia closes border",
-  "ts": "2026-12-07T12:01:38+00:00"
- },
- {
-  "level": 2,
   "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
@@ -470,13 +458,14 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 5,
   "source": "Google News — Latvia security",
   "stems": [
    "began",
    "corri",
    "crime",
    "escal",
+   "excla",
    "expan",
    "furth",
    "immed",
@@ -491,6 +480,7 @@
    "situa",
    "tryin",
    "vilni",
+   "weapo",
    "zelen"
   ],
   "title": "Vilnius Prepared to Immediately Reinforce Border with Kaliningrad Should Situation Escalate - News.by",
