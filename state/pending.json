@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-10T06:31:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-10T06:00:00+00:00",
+  "reason": "region: baltic, baltics, nato, russia · matched “drone (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "NATO had become accustomed to a new reality of near-constant drone threats. But after three Russian cruise missiles landed in Poland in November, calls had resurfaced for NATO to shoot down missiles over Ukraine. But what would that actually have meant in practice?",
+  "tier": "news",
+  "title": "Baltics and Poland urge NATO to shoot down missiles over Ukraine. Would it work?",
+  "uid": "5b5c24003fb57fd7",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3139159/baltics-and-poland-urge-nato-to-shoot-down-missiles-over-ukraine-would-it-work",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-10T06:31:17+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 1,
+  "note": "RU, independent Russian media based in Riga",
+  "posted": false,
+  "published": "2026-12-10T06:17:01+00:00",
+  "reason": "region: балти, росси · matched “атаковала российские корабли в Балти (in text)” · another report of a story already in the channel",
+  "repeat_of": "📝 Цена принципов 📝 Как в Латвии потеряли российских туристов и отпугнули европейских Никто так хорошо не освоил тактику « назло маме отморож…",
+  "repeats": 0,
+  "source_id": "tg_meduza",
+  "source_name": "Meduza",
+  "summary": "",
+  "text": "Украинские удары по российским кораблям в Ливии и других местах — это нарушение морского права или легитимные действия обороняющейся страны? За последние несколько недель Украина атаковала российские корабли в Балтийском море, у побережья Ливии и Египта. Мы уже разбирали возможный замысел этой кампании. Но у нее есть и юридический аспект. Насколько подобные удары соответствуют морскому праву — ведь некоторые из них наносились в акваториях третьих стран? Могут ли эти третьи страны привлечь Киев к ответственности? И какие аргументы в пользу легитимности охоты на российские суда есть у властей Украины? На эти вопросы «Медуза» попросила ответить Пьера Тевенена, специалиста по международному морскому праву и исследователя в Стокгольмском международном институте исследований проблем мира. Открыть с VPN | без VPN @meduzalive",
+  "tier": "osint",
+  "title": "Украинские удары по российским кораблям в Ливии и других местах — это нарушение морского права или легитимные действия обороняющейся страны?…",
+  "uid": "09242678765b23e1",
+  "url": "https://t.me/meduzalive/151723",
+  "warning": false
+ }
+]
