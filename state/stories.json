@@ -1,27 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "Google News — official warnings",
-  "stems": [
-   "china"
-  ],
-  "title": "Tusk Warns China Russia Threatens All of Europe - Demokratis.co.id",
-  "ts": "2026-12-08T19:31:28+00:00"
- },
- {
-  "level": 1,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "exerc",
-   "readi"
-  ],
-  "title": "Snap readiness exercise Okas 26-1 ends",
-  "ts": "2026-12-08T19:31:28+00:00"
- },
- {
-  "level": 2,
   "n": 2,
   "source": "Clash Report",
   "stems": [
