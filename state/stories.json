@@ -616,5 +616,20 @@
   ],
   "title": "'We Have To Be Ready for War': UK Military Chief Warns of Putin Threat and Pigeon Comeback Amid Cyberattacks - International Business Times UK",
   "ts": "2026-12-11T12:31:25+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "ERR News (Estonia, EN)",
+  "stems": [
+   "crypt",
+   "elect",
+   "exper",
+   "parli",
+   "syste",
+   "vulne"
+  ],
+  "title": "Expert: Estonia's parliamentary elections system not vulnerable to new cryptography threats",
+  "ts": "2026-12-11T13:01:35+00:00"
  }
 ]

@@ -145,5 +145,26 @@
   "uid": "81f76295cb8839c7",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTJGbG5MbXlOMkV1VTg3NW80cDJWRUhHcm0tLV93TXgtTHNLR1dzZ2tZQzJwNkRiM0tIUW1pWVpxMjN5enhLZHhpQ0dVdmlWWU8yMGxaVzRidWUyZm1LV3M4UzN0SmozWWtfRWpldzhZUjFuOG0wa203TFJzS3VWNnE4Qm96TGw1amQ3QnZObnlqQmJSM0s3QkpMMGltM2Qxa2l3YXNn?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-11T13:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-11T12:19:00+00:00",
+  "reason": "region: estonia · matched “voting (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Estonia's online voting system remains secure ahead of next March's elections despite emerging threats to encryption technology, officials said Friday.",
+  "tier": "news",
+  "title": "Expert: Estonia's parliamentary elections system not vulnerable to new cryptography threats",
+  "uid": "f587a9b82682cfd3",
+  "url": "https://news.err.ee/1610222176/expert-estonia-s-parliamentary-elections-system-not-vulnerable-to-new-cryptography-threats",
+  "warning": false
  }
 ]
