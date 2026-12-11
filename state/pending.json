@@ -19,5 +19,26 @@
   "uid": "59879e13f0798123",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzN6QktQR3hBLVVHWjBlSUNHZU1ZZWdRcmhYSHVZZmpJZGtYQVgxaFZnTW82Sm1aeUhuTFEyeEdhTERDTTZ6Si1UbWZ1MVJvR1YxVDVRMEJHRXBtWThFYzdYVFRDUWlKSUg5THRROHVTbFQ2emhWZUFKVm96UnlzRmNoalJoeTM3QVZKZjhYbkVQS090Nm0ya0g3YUx2aTFTUDctVEtXRDk3VVJQWnBvNHh6X1M4QjBoQTN3dXI0clZxUVpnbjNaQ2w5elptUQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-11T20:31:13+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-11T20:30:40+00:00",
+  "reason": "region: балти, росси, кремл · matched “дрон” · another report of a story already in the channel",
+  "repeat_of": "❤️ Здравствуйте! Главное к этому часу 1️⃣ Вы не поверите, но в Ленинградской области снова под ударом порт Усть-Луга. В Великом Новгороде ме…",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Украинские дроны продемонстрировали россиянам последствия путинской движухи Под Питером горит Усть-Луга — крупнейший порт России на Балтийском море. Через него Кремль получает деньги для войны.",
+  "tier": "osint",
+  "title": "Украинские дроны продемонстрировали россиянам последствия путинской движухи Под Питером горит Усть-Луга — крупнейший порт России на Балтийск…",
+  "uid": "69be9b5d8341dc7a",
+  "url": "https://t.me/nexta_live/128023",
+  "warning": false
  }
 ]
