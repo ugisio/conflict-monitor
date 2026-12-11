@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-11T19:31:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-11T19:16:08+00:00",
+  "reason": "region: kaliningrad, russia · matched “nuclear weapons in Kaliningrad” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russian nuclear weapons in Kaliningrad pose ‘real threat’ to Europe, Polish foreign minister says Anadolu Ajansı",
+  "tier": "news",
+  "title": "Russian nuclear weapons in Kaliningrad pose ‘real threat’ to Europe, Polish foreign minister says - Anadolu Ajansı",
+  "uid": "59879e13f0798123",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzN6QktQR3hBLVVHWjBlSUNHZU1ZZWdRcmhYSHVZZmpJZGtYQVgxaFZnTW82Sm1aeUhuTFEyeEdhTERDTTZ6Si1UbWZ1MVJvR1YxVDVRMEJHRXBtWThFYzdYVFRDUWlKSUg5THRROHVTbFQ2emhWZUFKVm96UnlzRmNoalJoeTM3QVZKZjhYbkVQS090Nm0ya0g3YUx2aTFTUDctVEtXRDk3VVJQWnBvNHh6X1M4QjBoQTN3dXI0clZxUVpnbjNaQ2w5elptUQ?oc=5",
+  "warning": false
+ }
+]
