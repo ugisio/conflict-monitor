@@ -516,7 +516,7 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
    "chemi",
@@ -525,7 +525,9 @@
    "overn",
    "plant",
    "shafa",
-   "strik"
+   "strat",
+   "strik",
+   "targe"
   ],
   "title": "Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks - The Kyiv Independent",
   "ts": "2026-12-11T07:31:18+00:00"

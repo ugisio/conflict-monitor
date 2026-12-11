@@ -166,5 +166,26 @@
   "uid": "f587a9b82682cfd3",
   "url": "https://news.err.ee/1610222176/expert-estonia-s-parliamentary-elections-system-not-vulnerable-to-new-cryptography-threats",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-11T13:31:16+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-11T10:36:47+00:00",
+  "reason": "region: baltic, russia · matched “Drone” · another report of a story already in the channel",
+  "repeat_of": "Fires reported at Russian Baltic Sea port, near chemical plant amid overnight drone attacks - The Kyiv Independent",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "482 Drones, 2 Strategic Targets: Fires Reported at Russian Chemical Plant and Baltic Sea Port Kyiv Post",
+  "tier": "news",
+  "title": "482 Drones, 2 Strategic Targets: Fires Reported at Russian Chemical Plant and Baltic Sea Port - Kyiv Post",
+  "uid": "3f1931ff274ef805",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPR0s4NGJIckdDamNsaF92b01pbkMxNjBBRjJuMnNIUGJpNlgzS2pLTHRtNWdJOTJaTEFXcV9jbVNPdXhMbmYyN0ZTRQ?oc=5",
+  "warning": false
  }
 ]
