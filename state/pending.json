@@ -82,5 +82,26 @@
   "uid": "3ae63750e093d9e9",
   "url": "https://t.me/rybar/85302",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-12T12:01:20+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-12T11:24:39+00:00",
+  "reason": "region: estonia, russia · matched “Sabotage” · another report of a story already in the channel",
+  "repeat_of": "Head of Military Intelligence Says Britain Must Prepare for War Amid Russian Sabotage - Wisevoter",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russia’s Sabotage Campaign Is Becoming More Dangerous and Could Cost Lives, Estonia Warns UNITED24 Media",
+  "tier": "news",
+  "title": "Russia’s Sabotage Campaign Is Becoming More Dangerous and Could Cost Lives, Estonia Warns - UNITED24 Media",
+  "uid": "a31ffe9091bc6489",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm5Pb043dkdGTHBmSnRHRHlBRGdkNEtPRzhjWU1oV21LSTA0Wmlpa0NfZVFOanNLR05kTjBaOGxRVFJUR2JIOUNMc2EtdFo4a2VLcEdXZnVNelFuUDR0UVdQTWRZREtURWV5a2JpTGo1dy1RZ3E5MmJBR3pqb3hxZXI0N1pSbzF0SEhRaXNlZEJsLWY1ZUVxaGp1SDBNa181QWhNeHZ3WWhqWUtaLVctOVl3bVVPRnBwSkI1MEREcEFPNTA?oc=5",
+  "warning": false
  }
 ]
