@@ -82,5 +82,26 @@
   "uid": "404b5c7ffbdfbe2a",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjItSnp3TlktXzJTZ2FHLWdLbjJlZ19adHhsZzhMTy1YSk95ZzlvUVhBQjlPZFN5QUtBTER6MV9MT1UweDhzbWdyaS1HRUdtcHQ3WXp3Zkt0blhTU2JXRkJFdm02NVhPcFJpQ19Ra0pESHdjNmEwcGdhdS0xb2tyUHhjcUNneEs3?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-12T00:31:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-11T21:11:00+00:00",
+  "reason": "region: kaliningrad · matched “nuclear” · another report of a story already in the channel",
+  "repeat_of": "'We Have To Be Ready for War': UK Military Chief Warns of Putin Threat and Pigeon Comeback Amid Cyberattacks - International Business Times UK",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Why 'nervous’ Putin is resorting to nuclear rhetoric over Kaliningrad TVP World",
+  "tier": "news",
+  "title": "Why 'nervous’ Putin is resorting to nuclear rhetoric over Kaliningrad - TVP World",
+  "uid": "d3d626f5175bddb9",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVh2NGRQMUpRVEUzcEdZWVVGeFNGWUdMZE9rZW5TcG5nQVJid2RaYTlpVTV1MndPcTZqU2hFeWY3clFtQmoxUlYxUU9IaU5pbUd3d1VWcU5xZE1oWHVObk41aVl3WHAtQ2RsS0FKcTdOTmo2c1dhbUIyOHoySUVjelhmZGJwNWlJdFZ1WWhRZUk5djJHWVl4SW51OHpzaWxsa3VhS3hKU2RmSDJW?oc=5",
+  "warning": false
  }
 ]
