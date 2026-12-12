@@ -103,5 +103,26 @@
   "uid": "a31ffe9091bc6489",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWm5Pb043dkdGTHBmSnRHRHlBRGdkNEtPRzhjWU1oV21LSTA0Wmlpa0NfZVFOanNLR05kTjBaOGxRVFJUR2JIOUNMc2EtdFo4a2VLcEdXZnVNelFuUDR0UVdQTWRZREtURWV5a2JpTGo1dy1RZ3E5MmJBR3pqb3hxZXI0N1pSbzF0SEhRaXNlZEJsLWY1ZUVxaGp1SDBNa181QWhNeHZ3WWhqWUtaLVctOVl3bVVPRnBwSkI1MEREcEFPNTA?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-12T12:31:15+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": true,
+  "published": "2026-12-12T12:10:51+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "⚡️ ️️️️️️ Премьер Британии призвал Путина прийти в себя Энди Бёрнем ужаснулся потерям российской стороны на поле боя и заявил, что в этой войне не выигрывает никто — и Кремлю пора бы уже это признать. Но Европа, конечно, совершенно напрасно надеется на благоразумие Путина. Рассказывая на прямой линии о «победах» россиян, диктатор завысил цифры оккупированных украинских территорий в 100 (!) раз. Это говорит о многом. Маньяк и не думает останавливаться. Он жаждет крови и зрелищ.",
+  "tier": "osint",
+  "title": "⚡️ ️️️️️️ Премьер Британии призвал Путина прийти в себя Энди Бёрнем ужаснулся потерям российской стороны на поле боя и заявил, что в этой во…",
+  "uid": "ad697461d565f2f2",
+  "url": "https://t.me/nexta_live/128056",
+  "warning": true
  }
 ]
