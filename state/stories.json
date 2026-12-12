@@ -495,19 +495,23 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — official warnings",
   "stems": [
    "chief",
    "comeb",
    "cyber",
+   "growi",
    "nervo",
    "nucle",
    "pigeo",
    "putin",
+   "rattl",
    "ready",
    "resor",
-   "rheto"
+   "rheto",
+   "unite",
+   "video"
   ],
   "title": "'We Have To Be Ready for War': UK Military Chief Warns of Putin Threat and Pigeon Comeback Amid Cyberattacks - International Business Times UK",
   "ts": "2026-12-11T12:31:25+00:00"
