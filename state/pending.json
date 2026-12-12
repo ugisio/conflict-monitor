@@ -208,5 +208,26 @@
   "uid": "92775f0c524d6dae",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUms0TjRxVjB0UjZsTzE1dXAzSnRMYlU1bkhTeEY5ampmRlozMzdnd2JBQ3dNejJUcnZwYXN0S1haaUFxM0h4UVc3MGE4ZWFRSUZJMWtpTy02ZDNINk1Ic1RkVTBmbE5GUGRoRE9EVXRTUjNESmUyMFZ5WllDM2lLc09ia2c5djVxeTctcGx0azNqN3dMZVo1TkJXdS1URldNbUhBYWd5QzY?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-12T17:01:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-12T16:15:30+00:00",
+  "reason": "official warning about Russia / NATO · matched “army commander”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Finland’s army commander warns Russia rapidly builds new garrisons near border RBC-Ukraine",
+  "tier": "news",
+  "title": "Finland’s army commander warns Russia rapidly builds new garrisons near border - RBC-Ukraine",
+  "uid": "5adcd291367e8deb",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFhXSEVqRzYxbHJWZGNQSGZ0a1I2YkVjSUI0WDNMTUYwQXJ1YVZXOUk1VnNXVFNyZ2pZd3ljN203MERhRTM3ZFRMZG5KUGlaVTVZZWwteGRnYUZxcEtEeWxCUlBqcmV2UVVENFpSSHE4UVVnYTJIdGs4aHFLY3FVQUFHWHYwX213bF92VS1fak5pa1B4MkNleA?oc=5",
+  "warning": true
  }
 ]

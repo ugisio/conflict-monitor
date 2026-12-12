@@ -2,68 +2,6 @@
  {
   "level": 2,
   "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "easte",
-   "flank",
-   "getti",
-   "resid"
-  ],
-  "title": "Residents of NATO's eastern flank are getting used to the threat from Russia - LIGA.net",
-  "ts": "2026-12-09T16:31:29+00:00"
- },
- {
-  "level": 2,
-  "n": 16,
-  "source": "Rybar",
-  "stems": [
-   "армию",
-   "атака",
-   "атаки",
-   "балти",
-   "берне",
-   "более",
-   "вгтрк",
-   "взять",
-   "влади",
-   "военн",
-   "возмо",
-   "вопро",
-   "всему",
-   "всерь",
-   "герма",
-   "госуд",
-   "готов",
-   "групп",
-   "дальн",
-   "данны",
-   "дейст",
-   "декаб",
-   "десят",
-   "дивер",
-   "други",
-   "европ",
-   "жител",
-   "запре",
-   "заруб",
-   "заяви",
-   "зелен",
-   "инфор",
-   "калин",
-   "колич",
-   "кораб",
-   "корре",
-   "латви",
-   "легит",
-   "ливии",
-   "линии"
-  ],
-  "title": "📝 Цена принципов 📝 Как в Латвии потеряли российских туристов и отпугнули европейских Никто так хорошо не освоил тактику « назло маме отморож…",
-  "ts": "2026-12-09T16:31:29+00:00"
- },
- {
-  "level": 2,
-  "n": 1,
   "source": "ASTRA",
   "stems": [
    "аппар",
@@ -651,5 +589,18 @@
   ],
   "title": "Zelensky: I think Putin is afraid to totally destroy Kyiv because, from the very beginning, he wanted to occupy the capital. Of course, he s…",
   "ts": "2026-12-12T14:01:35+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — eastern flank (PL/FI/NATO)",
+  "stems": [
+   "build",
+   "comma",
+   "garri",
+   "rapid"
+  ],
+  "title": "Finland’s army commander warns Russia rapidly builds new garrisons near border - RBC-Ukraine",
+  "ts": "2026-12-12T17:01:33+00:00"
  }
 ]
