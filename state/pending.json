@@ -187,5 +187,26 @@
   "uid": "f3a5d426e80e2858",
   "url": "https://t.me/nexta_live/128061",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-12T16:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-12T09:08:24+00:00",
+  "reason": "region: kaliningrad · matched “threat” · another report of a story already in the channel",
+  "repeat_of": "Russian nuclear weapons in Kaliningrad pose ‘real threat’ to Europe, Polish foreign minister says - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Kaliningrad nuclear weapons a ‘real threat’ to Europe, Polish FM says | Europe News Yeni Safak English",
+  "tier": "news",
+  "title": "Kaliningrad nuclear weapons a ‘real threat’ to Europe, Polish FM says | Europe News - Yeni Safak English",
+  "uid": "92775f0c524d6dae",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUms0TjRxVjB0UjZsTzE1dXAzSnRMYlU1bkhTeEY5ampmRlozMzdnd2JBQ3dNejJUcnZwYXN0S1haaUFxM0h4UVc3MGE4ZWFRSUZJMWtpTy02ZDNINk1Ic1RkVTBmbE5GUGRoRE9EVXRTUjNESmUyMFZ5WllDM2lLc09ia2c5djVxeTctcGx0azNqN3dMZVo1TkJXdS1URldNbUhBYWd5QzY?oc=5",
+  "warning": false
  }
 ]
