@@ -124,5 +124,26 @@
   "uid": "ad697461d565f2f2",
   "url": "https://t.me/nexta_live/128056",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-12T13:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-12T12:06:39+00:00",
+  "reason": "region: estonia · matched “military exercise”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia has concluded joint military exercises with France and Britain UA.NEWS",
+  "tier": "news",
+  "title": "Estonia has concluded joint military exercises with France and Britain - UA.NEWS",
+  "uid": "bd9b97e946f531ac",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUNSNktGWmw3Zk1EVlBkTnBpM0ZRMFhwYVV0Z3o1Wm5qSUVSdW1Ca0xvd0w4Z3RfdXZ3clpySXNsdHE2SzNmQmEtZkFEZW5aQ3ExazFmMDhRYlU2R1NET1RUdUFibWlTR0ZVb0w0S0RzQXVELXRGajk3dUtzdW9SbUFUSzhMVWtHUGZiTXdYNE9WaGFJU3BlSVVLd0xYVHQ3RlJZ?oc=5",
+  "warning": false
  }
 ]
