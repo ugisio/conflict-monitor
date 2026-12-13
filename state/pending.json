@@ -19,5 +19,26 @@
   "uid": "320d73571d9b8463",
   "url": "https://t.me/nexta_live/128079",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-13T02:31:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-13T01:55:27+00:00",
+  "reason": "region: kaliningrad, russia · matched “nuclear weapons in Kaliningrad” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Zelensky: I think Putin is afraid to totally destroy Kyiv because, from the very beginning, he wanted to occupy the capital. Of course, he s…",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Sikorski called Russia's nuclear weapons in Kaliningrad a threat to European capitals Українські Національні Новини (УНН)",
+  "tier": "news",
+  "title": "Sikorski called Russia's nuclear weapons in Kaliningrad a threat to European capitals - Українські Національні Новини (УНН)",
+  "uid": "41f1b94f88bb3db1",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMGVqWk5VeHJjSk1WZUFaS3JCRTZ1SVVsUm1LbzNkdzEtWG9WazNCdEZ0Uk1nd1U0SXF0dWNUZUlqcENyNXRyVlpBVmRjakN5RmozYkpjZ1ZTNkNUQUNkNkM1aVR6N1QxM29mYXR4U2VQeG4xM0xkMVYwYnc2dWtQSEx1ZnNsakhDWWpCV3ZnaGxQc2Q5cEFkaXV3NjJFZ295ZVd3RDV0bDNQZm_SAaoBQVVfeXFMTTFFSlRoekZiU2p1Wk42aF9wdlJadUxUWkFSdmxZRmJJZGFIM0Y3TzJabWItSGNQcDNqM2RtOVlMdGI1NjExUlJITkt5VEJaTGpIaW96TGNUS1UwZU00dUxrdjc4ZUZLZkFYaGRudHlqVjFUeV9wMVNCY3N0NlpTTHhMUFEwSnJWY1c4cm5BcUQwei16ODlxeEdQOTN0S19RVWpsY3VwQkJJSGc?oc=5",
+  "warning": false
  }
 ]
