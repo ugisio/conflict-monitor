@@ -61,5 +61,26 @@
   "uid": "0471c9c537b13903",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2NJT2hGZ1BGSXpqSXFBemdUQ0lEUjZ4dWZiNjl2VEM0N0tYRzJvdE8wQUZXZm1PRXpqWExjczBocFJHMHlpUWVoSU5XaUN0b1VRLUtlNUxGYzJ5MTA0UFhmRzF6U2RJdEN1LUhSeF9zWEhDR3ZrcGplWV9UVEVKcw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-13T15:31:14+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-13T14:45:00+00:00",
+  "reason": "region: kaliningrad, russia · matched “nuclear”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia deploys nuclear-armed “Iskander” missiles to Kaliningrad – CLAIM TodayPress.tv",
+  "tier": "news",
+  "title": "Russia deploys nuclear-armed “Iskander” missiles to Kaliningrad – CLAIM - TodayPress.tv",
+  "uid": "97c6c28e090c93ad",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWdSMXhick9PQXZOb001VDdnMEQ3N3hWRWNvV21ERUdUM3pwTXI3LUNCc01LNkhUZUVRejZJR0ZoUmZMdTdISmhOcTZUSTVhZzY1MTZVWElKZHlZaGNieEUwcEV2eWFQaUprNTVMcTNJdFRXd3NFWDVrNl9FMV92SVpKUEp4ck9haVJ1QTIxdlhGOG45aWJzVnBKOFJtNVU?oc=5",
+  "warning": false
  }
 ]
