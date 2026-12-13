@@ -40,5 +40,26 @@
   "uid": "2807ed99a400c557",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpCRERVaXZwV1ZXOXU1TEE5aGNtU0dKb09fTHY2WnpQMVhWeVpGZzdjNXZBM215cTFfOWZOdWVNYWpXaHlvTml5bGFEdzVhY05fNGtmd1JFUzk0NHluY0hhM29Oc3JESmxDalJ6eXJPWWExS2I4alc4X0hVZWJsZ09iWk5mS1RxSGdyV2RBeUVCbmVqeFlfR3hlX2U5MUE?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-13T12:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-13T11:59:46+00:00",
+  "reason": "region: kaliningrad, russia · matched “Nuclear weapons in Kaliningrad” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Zelensky: I think Putin is afraid to totally destroy Kyiv because, from the very beginning, he wanted to occupy the capital. Of course, he s…",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Nuclear weapons in Kaliningrad: Russian media report tactical warheads deployed on Iskander systems UkrMedia News",
+  "tier": "news",
+  "title": "Nuclear weapons in Kaliningrad: Russian media report tactical warheads deployed on Iskander systems - UkrMedia News",
+  "uid": "0471c9c537b13903",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2NJT2hGZ1BGSXpqSXFBemdUQ0lEUjZ4dWZiNjl2VEM0N0tYRzJvdE8wQUZXZm1PRXpqWExjczBocFJHMHlpUWVoSU5XaUN0b1VRLUtlNUxGYzJ5MTA0UFhmRzF6U2RJdEN1LUhSeF9zWEhDR3ZrcGplWV9UVEVKcw?oc=5",
+  "warning": false
  }
 ]

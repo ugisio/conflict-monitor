@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:11+00:00",
-   "last_run": "2026-12-13T12:01:11+00:00",
+   "last_ok": "2026-12-13T12:31:10+00:00",
+   "last_run": "2026-12-13T12:31:10+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 47,
-   "last_ok": "2026-12-13T12:01:20+00:00",
-   "last_run": "2026-12-13T12:01:20+00:00",
+   "items_last": 46,
+   "last_ok": "2026-12-13T12:31:17+00:00",
+   "last_run": "2026-12-13T12:31:17+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:08+00:00",
-   "last_run": "2026-12-13T12:01:08+00:00",
+   "last_ok": "2026-12-13T12:31:09+00:00",
+   "last_run": "2026-12-13T12:31:09+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:08+00:00",
-   "last_run": "2026-12-13T12:01:08+00:00",
+   "last_ok": "2026-12-13T12:31:09+00:00",
+   "last_run": "2026-12-13T12:31:09+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:08+00:00",
-   "last_run": "2026-12-13T12:01:08+00:00",
+   "last_ok": "2026-12-13T12:31:09+00:00",
+   "last_run": "2026-12-13T12:31:09+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.auswaertiges-amt.de/.enodia/challenge?redirect=%2Fde%2Fservice%2Flaender%2Flettland-node%2Flettlandsicherheit%2F206932",
-   "fail_streak": 20,
+   "fail_streak": 21,
    "items_last": 0,
    "last_ok": "2026-12-13T02:01:14+00:00",
-   "last_run": "2026-12-13T12:01:12+00:00",
+   "last_run": "2026-12-13T12:31:11+00:00",
    "ok": false
   },
   "gnews_airspace": {
@@ -77,24 +77,24 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T11:31:05+00:00",
-   "last_run": "2026-12-13T11:31:05+00:00",
+   "last_ok": "2026-12-13T12:31:11+00:00",
+   "last_run": "2026-12-13T12:31:11+00:00",
    "ok": true
   },
   "gnews_israel_region": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T11:31:09+00:00",
-   "last_run": "2026-12-13T11:31:09+00:00",
+   "last_ok": "2026-12-13T12:31:15+00:00",
+   "last_run": "2026-12-13T12:31:15+00:00",
    "ok": true
   },
   "gnews_latvia_security": {
    "error": "",
    "fail_streak": 0,
    "items_last": 14,
-   "last_ok": "2026-12-13T11:31:12+00:00",
-   "last_run": "2026-12-13T11:31:12+00:00",
+   "last_ok": "2026-12-13T12:31:18+00:00",
+   "last_run": "2026-12-13T12:31:18+00:00",
    "ok": true
   },
   "gnews_nato": {
@@ -117,176 +117,176 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-13T12:01:14+00:00",
-   "last_run": "2026-12-13T12:01:14+00:00",
+   "last_ok": "2026-12-13T12:31:14+00:00",
+   "last_run": "2026-12-13T12:31:14+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-13T12:01:15+00:00",
-   "last_run": "2026-12-13T12:01:15+00:00",
+   "last_ok": "2026-12-13T12:31:14+00:00",
+   "last_run": "2026-12-13T12:31:14+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-13T12:01:14+00:00",
-   "last_run": "2026-12-13T12:01:14+00:00",
+   "last_ok": "2026-12-13T12:31:13+00:00",
+   "last_run": "2026-12-13T12:31:13+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-13T12:01:16+00:00",
-   "last_run": "2026-12-13T12:01:16+00:00",
+   "last_ok": "2026-12-13T12:31:15+00:00",
+   "last_run": "2026-12-13T12:31:15+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-13T12:01:13+00:00",
-   "last_run": "2026-12-13T12:01:13+00:00",
+   "last_ok": "2026-12-13T12:31:12+00:00",
+   "last_run": "2026-12-13T12:31:12+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 14,
-   "last_ok": "2026-12-13T12:01:20+00:00",
-   "last_run": "2026-12-13T12:01:20+00:00",
+   "items_last": 13,
+   "last_ok": "2026-12-13T12:31:18+00:00",
+   "last_run": "2026-12-13T12:31:18+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 24,
-   "last_ok": "2026-12-13T12:01:19+00:00",
-   "last_run": "2026-12-13T12:01:19+00:00",
+   "last_ok": "2026-12-13T12:31:17+00:00",
+   "last_run": "2026-12-13T12:31:17+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:31+00:00",
-   "last_run": "2026-12-13T12:01:31+00:00",
+   "last_ok": "2026-12-13T12:31:25+00:00",
+   "last_run": "2026-12-13T12:31:25+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 11,
-   "last_ok": "2026-12-13T12:01:26+00:00",
-   "last_run": "2026-12-13T12:01:26+00:00",
+   "last_ok": "2026-12-13T12:31:21+00:00",
+   "last_run": "2026-12-13T12:31:21+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-13T12:01:23+00:00",
-   "last_run": "2026-12-13T12:01:23+00:00",
+   "last_ok": "2026-12-13T12:31:19+00:00",
+   "last_run": "2026-12-13T12:31:19+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 16,
-   "last_ok": "2026-12-13T12:01:24+00:00",
-   "last_run": "2026-12-13T12:01:24+00:00",
+   "last_ok": "2026-12-13T12:31:19+00:00",
+   "last_run": "2026-12-13T12:31:19+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-13T12:01:25+00:00",
-   "last_run": "2026-12-13T12:01:25+00:00",
+   "last_ok": "2026-12-13T12:31:20+00:00",
+   "last_run": "2026-12-13T12:31:20+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 17,
-   "last_ok": "2026-12-13T12:01:24+00:00",
-   "last_run": "2026-12-13T12:01:24+00:00",
+   "items_last": 18,
+   "last_ok": "2026-12-13T12:31:20+00:00",
+   "last_run": "2026-12-13T12:31:20+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 14,
-   "last_ok": "2026-12-13T12:01:26+00:00",
-   "last_run": "2026-12-13T12:01:26+00:00",
+   "last_ok": "2026-12-13T12:31:21+00:00",
+   "last_run": "2026-12-13T12:31:21+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 17,
-   "last_ok": "2026-12-13T12:01:27+00:00",
-   "last_run": "2026-12-13T12:01:27+00:00",
+   "items_last": 18,
+   "last_ok": "2026-12-13T12:31:23+00:00",
+   "last_run": "2026-12-13T12:31:23+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:17+00:00",
-   "last_run": "2026-12-13T12:01:17+00:00",
+   "last_ok": "2026-12-13T12:31:16+00:00",
+   "last_run": "2026-12-13T12:31:16+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:08+00:00",
-   "last_run": "2026-12-13T12:01:08+00:00",
+   "last_ok": "2026-12-13T12:31:09+00:00",
+   "last_run": "2026-12-13T12:31:09+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:16+00:00",
-   "last_run": "2026-12-13T12:01:16+00:00",
+   "last_ok": "2026-12-13T12:31:16+00:00",
+   "last_run": "2026-12-13T12:31:16+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:lt.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T11:31:10+00:00",
-   "last_run": "2026-12-13T12:01:17+00:00",
-   "ok": false
+   "last_ok": "2026-12-13T12:31:16+00:00",
+   "last_run": "2026-12-13T12:31:16+00:00",
+   "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 1,
-   "last_ok": "2026-12-13T12:01:17+00:00",
-   "last_run": "2026-12-13T12:01:17+00:00",
+   "last_ok": "2026-12-13T12:31:16+00:00",
+   "last_run": "2026-12-13T12:31:16+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:07+00:00",
-   "last_run": "2026-12-13T12:01:07+00:00",
+   "last_ok": "2026-12-13T12:31:08+00:00",
+   "last_run": "2026-12-13T12:31:08+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-13T12:01:07+00:00",
-   "last_run": "2026-12-13T12:01:07+00:00",
+   "last_ok": "2026-12-13T12:31:08+00:00",
+   "last_run": "2026-12-13T12:31:08+00:00",
    "ok": true
   }
  },
@@ -1466,6 +1466,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpCRERVaXZwV1ZXOXU1TEE5aGNtU0dKb09fTHY2WnpQMVhWeVpGZzdjNXZBM215cTFfOWZOdWVNYWpXaHlvTml5bGFEdzVhY05fNGtmd1JFUzk0NHluY0hhM29Oc3JESmxDalJ6eXJPWWExS2I4alc4X0hVZWJsZ09iWk5mS1RxSGdyV2RBeUVCbmVqeFlfR3hlX2U5MUE?oc=5"
   }
  ],
- "runs": 3891,
- "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> Security Alert: Embassy Emergency Exercise\n<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9CT1cydkgxaUFTOFE3MzBMclN6NlRjaHdFVlk3RWxlVEFGamVjMWFtWXpoRjk2aVl5SFlPTktJUGxCckNPcElveF90akY0V29qdEhzbTVDYnlOQzBKTUNBTG0zNlF0ZjNQZlIzUlp2SWdINHJJWmc?oc=5\">U.S. Embassy In Poland (.gov) via US Embassy Warsaw alerts</a> · Fri 11 Dec 16:01\n<b>Why L3:</b> matched “Security Alert”\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Sun 13 Dec 14:01 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 3892,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟠 L3 ELEVATED.</b> Security Alert: Embassy Emergency Exercise\n<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9CT1cydkgxaUFTOFE3MzBMclN6NlRjaHdFVlk3RWxlVEFGamVjMWFtWXpoRjk2aVl5SFlPTktJUGxCckNPcElveF90akY0V29qdEhzbTVDYnlOQzBKTUNBTG0zNlF0ZjNQZlIzUlp2SWdINHJJWmc?oc=5\">U.S. Embassy In Poland (.gov) via US Embassy Warsaw alerts</a> · Fri 11 Dec 16:01\n<b>Why L3:</b> matched “Security Alert”\n<b>Suggested action at L3:</b> Review your plan; make sure documents and essentials are in order.\nLevel = highest of the last 72 h · updated Sun 13 Dec 14:31 · sources OK 34/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }

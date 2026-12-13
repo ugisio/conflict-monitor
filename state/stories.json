@@ -1,16 +1,5 @@
 [
  {
-  "level": 2,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "showe",
-   "simul"
-  ],
-  "title": "Russia attack on Estonia: what the NATO war game simulation showed - Around Prague",
-  "ts": "2026-12-10T12:31:25+00:00"
- },
- {
   "level": 1,
   "n": 2,
   "source": "ERR News (Estonia, EN)",
@@ -399,7 +388,7 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Clash Report",
   "stems": [
    "afrai",
@@ -408,14 +397,20 @@
    "calle",
    "capit",
    "cours",
+   "deplo",
    "destr",
+   "iskan",
+   "media",
    "nucle",
    "occup",
    "putin",
    "sikor",
+   "syste",
+   "tacti",
    "think",
    "total",
    "wante",
+   "warhe",
    "weapo",
    "zelen"
   ],
