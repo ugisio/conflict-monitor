@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-13T08:01:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-13T07:35:00+00:00",
+  "reason": "region: latvia, estonia · matched “Town Hall (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "More than 2,000 folk dancers from Estonia and Latvia gathered on Tartu's Town Hall Square on Saturday to celebrate Winter Dance Day together, now in its 17th year.",
+  "tier": "news",
+  "title": "Tartu winter dance party showcases traditions from across Estonia",
+  "uid": "023670a80da76c63",
+  "url": "https://news.err.ee/1610223232/tartu-winter-dance-party-showcases-traditions-from-across-estonia",
+  "warning": false
+ }
+]
