@@ -19,5 +19,26 @@
   "uid": "023670a80da76c63",
   "url": "https://news.err.ee/1610223232/tartu-winter-dance-party-showcases-traditions-from-across-estonia",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-13T12:01:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-13T06:00:00+00:00",
+  "reason": "region: estonia, russia · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "How is Estonia preparing for war with Russia – and how seriously should we take the threat? The Independent",
+  "tier": "news",
+  "title": "How is Estonia preparing for war with Russia – and how seriously should we take the threat? - The Independent",
+  "uid": "2807ed99a400c557",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpCRERVaXZwV1ZXOXU1TEE5aGNtU0dKb09fTHY2WnpQMVhWeVpGZzdjNXZBM215cTFfOWZOdWVNYWpXaHlvTml5bGFEdzVhY05fNGtmd1JFUzk0NHluY0hhM29Oc3JESmxDalJ6eXJPWWExS2I4alc4X0hVZWJsZ09iWk5mS1RxSGdyV2RBeUVCbmVqeFlfR3hlX2U5MUE?oc=5",
+  "warning": false
  }
 ]
