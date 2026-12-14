@@ -355,5 +355,26 @@
   "uid": "dceff27b6b13f221",
   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTWtLOXVVRkExNC1kMmRmZWdRbzJieG9WbFBES185Tzlad3J4SzhZSlJidzlrTFF5am9tUE00UXZOZHNkZmhXai1jTlp5TFlGQXdEdUNJa3J6bTFjend5OA?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T17:01:24+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-14T16:46:59+00:00",
+  "reason": "official warning about Russia / NATO · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Britain’s military chief warns Russia will intensify hybrid warfare attacks on West in 2027 - The Independent",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "UK Prime Minister Andy Burnham: I want to make something very clear: Britain does not seek escalation, nor the strategic defeat of Russia. But I do call on President Putin to do what only he can do and end this war now.",
+  "tier": "osint",
+  "title": "UK Prime Minister Andy Burnham: I want to make something very clear: Britain does not seek escalation, nor the strategic defeat of Russia. B…",
+  "uid": "1d70b27f44de350c",
+  "url": "https://t.me/ClashReport/110313",
+  "warning": true
  }
 ]
