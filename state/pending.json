@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-14T06:31:15+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T06:20:46+00:00",
+  "reason": "region: baltic, nato · matched “Drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States’ Role in NATO Small Wars Journal",
+  "tier": "news",
+  "title": "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States’ Role in NATO - Small Wars Journal",
+  "uid": "85e90e809781a678",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vYlQ1WmhUYlhOb2dOMVRnTVdUQndXNEFLdVBrNDJHMU5OWWpaaGZaYjNTRW96clZlN2ZDWWo2NHNkREpUcG10YTl1bk1QeUJOLXUxWVl3ZDJIQVNIM202SElkSXFMMzJlYmRZSld6VUVhcTZxOURwbA?oc=5",
+  "warning": false
+ }
+]
