@@ -124,5 +124,26 @@
   "uid": "05809c1935012b6e",
   "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-deployments-to-kaliningrad",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T11:01:39+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T10:24:00+00:00",
+  "reason": "region: lithuania, kaliningrad, russia · planning/hypothetical wording, softened · matched “troop buildup” · another report of a story already in the channel",
+  "repeat_of": "Russia deploys nuclear-armed “Iskander” missiles to Kaliningrad – CLAIM - TodayPress.tv",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuania has no intelligence indicating that Russia plans to deploy more than 40,000 additional troops to its Kaliningrad exclave in the near future, President Gitanas Nausėda’s chief national security adviser Deividas Matulionis said Monday.",
+  "tier": "news",
+  "title": "Lithuania rejects Kyiv’s claim of planned Russian troop buildup in Kaliningrad",
+  "uid": "dc813ee85e3abdcf",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3144204/lithuania-rejects-kyiv-s-claim-of-planned-russian-troop-buildup-in-kaliningrad",
+  "warning": false
  }
 ]
