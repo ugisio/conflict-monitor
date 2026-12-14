@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-14T18:31:21+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-14T18:17:23+00:00",
+  "reason": "official warning about Russia / NATO · matched “threat (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Finnish President Alexander Stubb: People need to calm down on this a little bit. I think people get two things mixed up. One is scenarios, and of course one possible scenario that you have to take into account is further Russian aggression in Europe. But the second is threat perception. What is the likelihood? Right now, that likelihood is quite low.",
+  "tier": "osint",
+  "title": "Finnish President Alexander Stubb: People need to calm down on this a little bit. I think people get two things mixed up. One is scenarios, …",
+  "uid": "9c724907dcf8cca5",
+  "url": "https://t.me/ClashReport/110352",
+  "warning": true
+ }
+]
