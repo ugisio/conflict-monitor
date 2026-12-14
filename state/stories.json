@@ -1,18 +1,6 @@
 [
  {
   "level": 2,
-  "n": 2,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "forei",
-   "nucle",
-   "weapo"
-  ],
-  "title": "Russian nuclear weapons in Kaliningrad pose ‘real threat’ to Europe, Polish foreign minister says - Anadolu Ajansı",
-  "ts": "2026-12-11T19:31:18+00:00"
- },
- {
-  "level": 2,
   "n": 1,
   "source": "Google News — NATO & the Baltics",
   "stems": [
@@ -254,18 +242,26 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — official warnings",
   "stems": [
    "brita",
+   "briti",
    "burnh",
+   "capab",
    "chief",
    "clear",
    "defea",
    "escal",
+   "grows",
    "hybri",
    "inten",
+   "lowes",
+   "peace",
+   "point",
+   "price",
    "prime",
+   "risin",
    "secon",
    "somet",
    "stint",

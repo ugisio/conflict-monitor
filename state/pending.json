@@ -19,5 +19,26 @@
   "uid": "9c724907dcf8cca5",
   "url": "https://t.me/ClashReport/110352",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-14T19:31:12+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T18:44:38+00:00",
+  "reason": "official warning about Russia / NATO · matched “threat” · another report of a story already in the channel",
+  "repeat_of": "Britain’s military chief warns Russia will intensify hybrid warfare attacks on West in 2027 - The Independent",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "‘The price of peace is rising’: Defence chief warns British military capabilities will hit ‘lowest point’ as Russian threat grows LBC",
+  "tier": "news",
+  "title": "‘The price of peace is rising’: Defence chief warns British military capabilities will hit ‘lowest point’ as Russian threat grows - LBC",
+  "uid": "129a13abb8513ead",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd0R1RW9tckpRbzAzbkh1M05xRVEtNzdmeTU0TXZndUdTM21UeHl5aE5TeDAtN19tWXdsNzNONURKSkttOTI1QzN5MHcxVTktRV9hZnNObHN2dGZVQm5TeXFHN29Bem9teW9HSnZReWxEWEFRV0NhREJVR1FBbHNWQnA1QnF3QQ?oc=5",
+  "warning": true
  }
 ]
