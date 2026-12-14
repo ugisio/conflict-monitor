@@ -61,5 +61,26 @@
   "uid": "c0e3c18893dc0895",
   "url": "https://t.me/novaya_europe/70927",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T08:31:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T08:16:05+00:00",
+  "reason": "region: latvia, russia · matched “Escalat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia Ready to Close Russian Border if Security Risks Escalate Caspian Post",
+  "tier": "news",
+  "title": "Latvia Ready to Close Russian Border if Security Risks Escalate - Caspian Post",
+  "uid": "3ca0e51d947c9e2a",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXY4SzVoSDJHRU14NmpPbU41MXZ0Z2lwNVVnYmdnZlF1LTVmcDNfak1MSmkxNExkdHVzOVQtdVlWUTZOS2lDQS1tclBqNlFZTTNybEtXX2pyRk40dHI4TlZsb0JjZWFTaHYtQW1OVWhfbmhTWHNhdEhRcEQ4ak9YcW5Ya0NSdklBeXZ5Z24xR1Z2ZS1DUHBPOGNTaw?oc=5",
+  "warning": false
  }
 ]
