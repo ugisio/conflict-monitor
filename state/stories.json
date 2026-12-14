@@ -1,28 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "front",
-   "powde"
-  ],
-  "title": "NATO-Russia Powder Keg on the Front Line: The Suwałki Gap [Park Jong-won’s Then and There] - 파이낸셜뉴스",
-  "ts": "2026-12-11T21:31:18+00:00"
- },
- {
-  "level": 1,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "level",
-   "train"
-  ],
-  "title": "NATO jets to fly low-level training over Estonia - UK Defence Journal",
-  "ts": "2026-12-11T21:31:18+00:00"
- },
- {
-  "level": 2,
   "n": 3,
   "source": "NEXTA Live",
   "stems": [
@@ -273,12 +251,16 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "build",
    "fligh",
+   "incre",
+   "numbe",
+   "sharp",
    "surge",
+   "trans",
    "troop"
   ],
   "title": "Russian Military Flights to Kaliningrad Surge as Ukraine Warns of Troop Buildup - The SOFX Report",
@@ -447,5 +429,23 @@
   ],
   "title": "Finnish President Alexander Stubb: People need to calm down on this a little bit. I think people get two things mixed up. One is scenarios, …",
   "ts": "2026-12-14T18:31:28+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "aroun",
+   "early",
+   "exper",
+   "expla",
+   "needs",
+   "provo",
+   "putin",
+   "sprin",
+   "tensi"
+  ],
+  "title": "Provocations against NATO countries could come as early as spring: expert explains why Putin needs tensions around Kaliningrad - Українські Національні Новини (УНН)",
+  "ts": "2026-12-14T22:01:27+00:00"
  }
 ]
