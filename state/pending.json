@@ -334,5 +334,26 @@
   "uid": "0bffbc8a0e74aa64",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXVHR1ExdkJrb3lGZFNJVDJJN25acXVkWDdDVmxGdmxjWHNlOUJfUG15QzNDQVZtVFpRbTdqTWx5eFo2Tk5EaHJlaVViR21zMmEzSVl4QTBrWF9IMkdyc0pOa3ZRVHk1YVhYNVVkR0pQYWtuMzNXdFpDeFpDV0FNU1BNODdNZGt1djByYjhveEx3VldSXzE0SFEwWXdEaHl3ZXpSd3BqeUU?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T16:31:23+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-14T15:53:04+00:00",
+  "reason": "",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_warsaw",
+  "source_name": "US Embassy Warsaw alerts",
+  "summary": "",
+  "text": "RFQ Bus Transport Service U.S. Embassy In Poland (.gov)",
+  "tier": "official",
+  "title": "RFQ Bus Transport Service - U.S. Embassy In Poland (.gov)",
+  "uid": "dceff27b6b13f221",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTWtLOXVVRkExNC1kMmRmZWdRbzJieG9WbFBES185Tzlad3J4SzhZSlJidzlrTFF5am9tUE00UXZOZHNkZmhXai1jTlp5TFlGQXdEdUNJa3J6bTFjend5OA?oc=5",
+  "warning": false
  }
 ]
