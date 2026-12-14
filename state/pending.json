@@ -82,5 +82,26 @@
   "uid": "3ca0e51d947c9e2a",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXY4SzVoSDJHRU14NmpPbU41MXZ0Z2lwNVVnYmdnZlF1LTVmcDNfak1MSmkxNExkdHVzOVQtdVlWUTZOS2lDQS1tclBqNlFZTTNybEtXX2pyRk40dHI4TlZsb0JjZWFTaHYtQW1OVWhfbmhTWHNhdEhRcEQ4ak9YcW5Ya0NSdklBeXZ5Z24xR1Z2ZS1DUHBPOGNTaw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T10:01:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T09:31:53+00:00",
+  "reason": "official warning about Russia / NATO · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Latvia Ready to Close Russian Border if Security Risks Escalate - Caspian Post",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says ABC News - Breaking News, Latest News and Videos",
+  "tier": "news",
+  "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - ABC News - Breaking News, Latest News and Videos",
+  "uid": "9253e477f855270d",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
+  "warning": true
  }
 ]
