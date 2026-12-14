@@ -82,5 +82,26 @@
   "uid": "180d7a7579028f1d",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpCRERVaXZwV1ZXOXU1TEE5aGNtU0dKb09fTHY2WnpQMVhWeVpGZzdjNXZBM215cTFfOWZOdWVNYWpXaHlvTml5bGFEdzVhY05fNGtmd1JFUzk0NHluY0hhM29Oc3JESmxDalJ6eXJPWWExS2I4alc4X0hVZWJsZ09iWk5mS1RxSGdyV2RBeUVCbmVqeFlfR3hlX2U5MUE?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T02:01:21+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-14T00:01:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “military chief”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Britain’s military chief warns Russia will intensify hybrid warfare attacks on West in 2027 The Independent",
+  "tier": "news",
+  "title": "Britain’s military chief warns Russia will intensify hybrid warfare attacks on West in 2027 - The Independent",
+  "uid": "a094187947a314d9",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWVCZXhDMkliTWp6VjNNck04UVNTLTNKeDIxQUh4Sjgzekp4M1NMdTZqLUFWQktBZVVGZGJQanRyTm1ya0I2ekJEVHhCQTFjTTNpSlNEUmhDdGMtd1U0OU9PWjZyNm1FQ3F0VEZ5ZzlFOXpnUVByaWt1SmNSUTZScDRJZVRZeWhoZHJuQ2xnY1FZaGhzNXo0UGNtNWpkSFBSWF94ckMzbzlsdzNpNVZwNm9HU05NUQ?oc=5",
+  "warning": true
  }
 ]
