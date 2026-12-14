@@ -393,7 +393,7 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 5,
   "source": "Google News — Latvia security",
   "stems": [
    "armed",
@@ -402,9 +402,12 @@
    "deplo",
    "deter",
    "excla",
+   "first",
    "franc",
+   "histo",
    "iskan",
    "missi",
+   "moder",
    "never",
    "nucle",
    "paper",
