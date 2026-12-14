@@ -229,5 +229,26 @@
   "uid": "9cc9388e392ab3ae",
   "url": "https://t.me/astrapress/133904",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T12:01:24+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T11:58:00+00:00",
+  "reason": "region: latvia, latvian · matched “security chief” · another report of a story already in the channel",
+  "repeat_of": "Britain’s military chief warns Russia will intensify hybrid warfare attacks on West in 2027 - The Independent",
+  "repeats": 0,
+  "source_id": "lsm_en",
+  "source_name": "LSM (Latvian public media, EN)",
+  "summary": "",
+  "text": "At its meeting on Monday, the National Security Council heard a report from Zviedris on SAB's activities to date and a report on future operational priorities.",
+  "tier": "news",
+  "title": "Latvian security chief in line for second stint",
+  "uid": "a026d8708ad1fcd1",
+  "url": "https://eng.lsm.lv/article/society/defence/14.12.2026-latvian-security-chief-in-line-for-second-stint.a676083/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "warning": false
  }
 ]
