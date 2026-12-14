@@ -250,5 +250,26 @@
   "uid": "a026d8708ad1fcd1",
   "url": "https://eng.lsm.lv/article/society/defence/14.12.2026-latvian-security-chief-in-line-for-second-stint.a676083/?utm_source=rss&utm_campaign=rss&utm_medium=links",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-14T13:01:28+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-14T12:35:21+00:00",
+  "reason": "region: estonia, russia · matched “threat (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Estonian Foreign Minister Margus Tsahkna on EU entry ban for Russian combatants: This Russian combatants visa ban is now a regime, and it's in the sanctions package. It means that we know by name 650,000 Russian combatants, and they cannot enter Europe anymore. It's a direct threat to European security. The only place for these guys who are fighting in this war of aggression against Ukraine is in The Hague, when we have the tribunal. They can come only there, no other places.",
+  "tier": "osint",
+  "title": "Estonian Foreign Minister Margus Tsahkna on EU entry ban for Russian combatants: This Russian combatants visa ban is now a regime, and it's …",
+  "uid": "d01ae523a601683c",
+  "url": "https://t.me/ClashReport/110273",
+  "warning": false
  }
 ]

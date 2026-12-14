@@ -1,20 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "crypt",
-   "elect",
-   "exper",
-   "parli",
-   "syste",
-   "vulne"
-  ],
-  "title": "Expert: Estonia's parliamentary elections system not vulnerable to new cryptography threats",
-  "ts": "2026-12-11T13:01:35+00:00"
- },
- {
   "level": 2,
   "n": 2,
   "source": "Google News — Latvia security",
@@ -401,5 +386,20 @@
   ],
   "title": "Latvian minister promises plan to make education compulsory until 18",
   "ts": "2026-12-14T11:31:26+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Clash Report",
+  "stems": [
+   "comba",
+   "entry",
+   "forei",
+   "margu",
+   "regim",
+   "tsahk"
+  ],
+  "title": "Estonian Foreign Minister Margus Tsahkna on EU entry ban for Russian combatants: This Russian combatants visa ban is now a regime, and it's …",
+  "ts": "2026-12-14T13:01:35+00:00"
  }
 ]
