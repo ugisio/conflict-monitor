@@ -82,5 +82,26 @@
   "uid": "f16e0f42b87908be",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUtoMGJ4Y0ZReUVqeVRlY2o4Y28zNWtlNEhXTG82ZnJ6SExYYlZFYWlURGZ3ellIbDlHa1dGUWF3OUVwUDZHeFBwY2xpWWJaY19rMzBXaW96RHdueVJLd215T0kyRXlLa0FWaVZnR0VOaXpzdmJ2czJOU2R0WExvTGRLZGE3Y0w0dXBGbGMyajZGNHhfLWRuZ0tWQUtLOGNrUFl4V0NsUXRjeEg3ZTJUaQ?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-15T12:01:36+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-15T11:07:00+00:00",
+  "reason": "region: lithuania, kaliningrad, russia · reassurance, not a warning · matched “troop buildup”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "There are no 40,000 Russian troops stationed in the Kaliningrad region, and such a deployment is unlikely in the near future because of Russia’s war against Ukraine, the Lithuanian military said Monday.",
+  "tier": "news",
+  "title": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
+  "uid": "463899cecbe43ddd",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon",
+  "warning": false
  }
 ]
