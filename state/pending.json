@@ -82,5 +82,26 @@
   "uid": "f06d5a3c087f16bb",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHg0TkFqNkJBcnlMalhsaGFGQmhyWjYySG5XLWZqbjI3RWVqcjRfZUo3MEZrOFEyM2NJOVV4bUlFd1NDNGt2ZTRyVk4zYktyVzZxeW04YUZxbmMzRG9HOGgxQlZ1YmRoSks1TkZZS1NSd3g2X2Z5SGVWMWIzSFFHekN6TkxVSnhQR2hTSVlBN2pGdGVSSEFJcEtjeHRvb01CemdXcUFQUUZ5MzRYeTJWNmhLTmhsWnRNY2pFczVNVFNuU201dWkyQUJHU3dncDJxcU5WZHZrUWp2SFNPNGtvQ3BR0gHgAUFVX3lxTE1tQzlPX1B3bmp4YkgxNHFSRjdkRnU5QzRpeFEySmZiUTFzSHZiTHl5VS1QVFV5ZjlzQ0JHYmJ5MEFFQ09QaUQ4VnlpZXNvcHJ5d0pyWWN5ak1Nc1M4UnBYWFVyQWlvTHF6dG0wZG80SUdkX3RpcUoxa19tNUs3ZEJ5c0RqZlkzdl95Uy1NNkNqemFQXzlzOWZIek5JR080UDBKekNfQ3cwWUFMVnJnMUFUZ0loWkFleXE4YXUxRWprTDhod3NrLWdQNzF0MmRqVkw4R3dHM3c4V2hod3VhcDZh?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-15T02:01:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-14T12:17:14+00:00",
+  "reason": "official warning about Russia / NATO · matched “hybrid attack” · another report of a story already in the channel",
+  "repeat_of": "Russian Military Flights to Kaliningrad Surge as Ukraine Warns of Troop Buildup - The SOFX Report",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says CNN",
+  "tier": "news",
+  "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says - CNN",
+  "uid": "931812c912965ab1",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ?oc=5",
+  "warning": true
  }
 ]
