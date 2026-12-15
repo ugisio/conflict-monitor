@@ -301,18 +301,26 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
+   "aircr",
+   "ameri",
    "aroun",
+   "briti",
    "early",
    "exper",
    "expla",
+   "joins",
+   "missi",
    "needs",
+   "plane",
    "provo",
    "putin",
+   "recon",
    "sprin",
-   "tensi"
+   "tensi",
+   "unusu"
   ],
   "title": "Provocations against NATO countries could come as early as spring: expert explains why Putin needs tensions around Kaliningrad - Українські Національні Новини (УНН)",
   "ts": "2026-12-14T22:01:27+00:00"

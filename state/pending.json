@@ -166,5 +166,26 @@
   "uid": "73c2249a9555b3be",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kLUJJZDhRcTA0QTdqUVc2VENyVWJrTGRaRHhXUVJsSll2SEhLNTFxTXBJWDBBMzRvOW1DS2J0YjA4ckhJa1VXcS1KeU9DOUhWV2FkbWUzM1pzOHhFWElqTnJhazNvdEV0YU8tWkxFbFF1NTVD?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-15T15:31:12+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-15T09:20:23+00:00",
+  "reason": "region: kaliningrad · matched “Spy” · another report of a story already in the channel",
+  "repeat_of": "Provocations against NATO countries could come as early as spring: expert explains why Putin needs tensions around Kaliningrad - Українські Національні Новини (УНН)",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Rare American Spy Plane Joins British Reconnaissance Aircraft in Unusual Mission Around Kaliningrad UNITED24 Media",
+  "tier": "news",
+  "title": "Rare American Spy Plane Joins British Reconnaissance Aircraft in Unusual Mission Around Kaliningrad - UNITED24 Media",
+  "uid": "b10380420b102454",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUjFaMm5kT3JfN1dOanliSGZNOW9CVnFXMXNIQW1Zd2ZhOFFta1FEYW5HWndyMjhkVERjS2lKT1NDd0pzdlg2N3BqTldsakpqV1FhTk11a0Q4RFNKVUJhY2lhak5hTldoRFNmSE16amtfX2dSU0t4UldBb1l5NlU0aEJuTGJRVTNsMU92bTRqeTVKeHVRaXp0QUdkRXR0Q1Y5RVV2Y3BxMDdEZXUzUDllUEZWLXVIY1M5M1lJUkc3YnZyblFrN0xyUkxCN0xzTXl5MGw3OWJBZFpjX2t4N2l3?oc=5",
+  "warning": false
  }
 ]
