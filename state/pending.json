@@ -145,5 +145,26 @@
   "uid": "a720b684afd50ca3",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTUxMjRmUGNmZE5jMU4xVkw0V3RoOEs1WGMyR3U1LWQ3RW5WMkhHRnJrQWE1OHNFXzgxRFpRaVU5UEFtTFplVVFxY3R4cVlsTW1IRHFVZEpiaFBfTEZJWkItN0puTGVzaE1yMnBwb1N5QU1GZUo4TC01dExjcFcyUUoxdGw0azE5U0tZZElxYUtKTVHSAZgBQVVfeXFMTTAzcDV6UGUtN3Q4dHJXR3NlVmFIbzVFLTcybDF1cHBWblBRYXRGWlNwNXBnblhRcDB5T3FOLTgwdmd0dmtnWVoxa2UyUm1Ka01KQXFMQXJmZVBtem12ZXBCUHlPUlZCR2hKTDRsOFlkMGJicGctRkRDcHF0TUJFQks5aVZWT1VaZXg5Z0FJTFlVb0JXMFoteXI?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-15T14:01:58+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-15T10:56:29+00:00",
+  "reason": "region: latvia · matched “will be closed on”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_embassy",
+  "source_name": "Google News — embassies Baltics",
+  "summary": "",
+  "text": "The Embassy of the Republic of Kazakhstan in the Republic of Latvia will be closed on 16 December 2026 GOV.KZ",
+  "tier": "news",
+  "title": "The Embassy of the Republic of Kazakhstan in the Republic of Latvia will be closed on 16 December 2026 - GOV.KZ",
+  "uid": "73c2249a9555b3be",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kLUJJZDhRcTA0QTdqUVc2VENyVWJrTGRaRHhXUVJsSll2SEhLNTFxTXBJWDBBMzRvOW1DS2J0YjA4ckhJa1VXcS1KeU9DOUhWV2FkbWUzM1pzOHhFWElqTnJhazNvdEV0YU8tWkxFbFF1NTVD?oc=5",
+  "warning": false
  }
 ]
