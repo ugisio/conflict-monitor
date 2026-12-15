@@ -19,5 +19,26 @@
   "uid": "2ad501aa430e0527",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSU5Ra2lGcTFjRUpEN2xoSVAxQ2xmU01JdHRaYVI2NnVSSGkwR1V6RjhWM3lvV3pQRmJpZ2tyUHc2R19Ham8yY1ZWUzM2TUFTVmlsamJ0d3FfcndFb2NUbUJYNlB0UmFVSUxJLTRxc2swWFNRYzR1LVhZQVhWQnExMVc1WlDSAYoBQVVfeXFMTVgwWkZfM3RkMzZUQktmM3g5Y1hndWlQdTVKeURUQkc2Q210S3B5bW5RaE9GVHlRUlFIRnJFemk1Y0tqRHUwbmF3U0NYZTdRcEdzYlljMjdqMS16Slh6NVdSUnpZcW1KSU5hN0JzRUMybV85aTlXb2lieUx4aUI5S0VRZUNwM0w4cFVB?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-15T08:01:30+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 1,
+  "note": "RU, independent; incidents inside Russia (Pskov, Leningrad region, Kaliningrad)",
+  "posted": false,
+  "published": "2026-12-15T07:54:26+00:00",
+  "reason": "region: ленинградск · matched “БПЛА”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_astra",
+  "source_name": "ASTRA",
+  "summary": "",
+  "text": "За 2026 год над Ленобластью сбили более 1700 БПЛА, — власти Об этом пишет «Интерфакс» со ссылкой на властей региона. Утверждается, что в Ленинградской области утвердили план усиления обороны, сообщил губернатор Александр Дрозденко. Этот план предусматривает пять эшелонов защиты от БПЛА, 11 военных вышек и 14 насыпных позиций. Также область закупила дополнительные средства радиолокационной разведки и организовала новые посты технического наблюдения.",
+  "tier": "osint",
+  "title": "За 2026 год над Ленобластью сбили более 1700 БПЛА, — власти Об этом пишет «Интерфакс» со ссылкой на властей региона. Утверждается, что в Лен…",
+  "uid": "b9ebda60f2142c5b",
+  "url": "https://t.me/astrapress/133956",
+  "warning": false
  }
 ]
