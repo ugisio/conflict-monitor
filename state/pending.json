@@ -61,5 +61,26 @@
   "uid": "8096999abf34f493",
   "url": "https://t.me/novaya_europe/70978",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-15T10:31:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-15T10:25:01+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "NATO's top general issues horror WW3 warning to prepare for Russian attack - Daily Express",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "German General Christian Nawrat warns that Russia already has the capability to attack a NATO state Informat.ro",
+  "tier": "news",
+  "title": "German General Christian Nawrat warns that Russia already has the capability to attack a NATO state - Informat.ro",
+  "uid": "f16e0f42b87908be",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUtoMGJ4Y0ZReUVqeVRlY2o4Y28zNWtlNEhXTG82ZnJ6SExYYlZFYWlURGZ3ellIbDlHa1dGUWF3OUVwUDZHeFBwY2xpWWJaY19rMzBXaW96RHdueVJLd215T0kyRXlLa0FWaVZnR0VOaXpzdmJ2czJOU2R0WExvTGRLZGE3Y0w0dXBGbGMyajZGNHhfLWRuZ0tWQUtLOGNrUFl4V0NsUXRjeEg3ZTJUaQ?oc=5",
+  "warning": true
  }
 ]
