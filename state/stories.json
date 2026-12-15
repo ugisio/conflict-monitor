@@ -397,18 +397,24 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — eastern flank (PL/FI/NATO)",
   "stems": [
    "alrea",
    "capab",
+   "chief",
    "chris",
+   "destr",
    "gener",
    "germa",
    "horro",
    "issue",
    "nawra",
-   "prepa"
+   "prepa",
+   "terri",
+   "updat",
+   "wants",
+   "whole"
   ],
   "title": "NATO's top general issues horror WW3 warning to prepare for Russian attack - Daily Express",
   "ts": "2026-12-15T06:31:23+00:00"
@@ -442,5 +448,18 @@
   ],
   "title": "Lithuanian military says Russian troop buildup in Kaliningrad unlikely soon",
   "ts": "2026-12-15T12:01:47+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — official warnings",
+  "stems": [
+   "brita",
+   "chief",
+   "ready",
+   "risin"
+  ],
+  "title": "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com",
+  "ts": "2026-12-15T13:31:38+00:00"
  }
 ]
