@@ -19,5 +19,26 @@
   "uid": "4e9b9ed026fa2fbf",
   "url": "https://t.me/novaya_europe/71009",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-15T21:01:26+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-15T19:22:59+00:00",
+  "reason": "",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_tallinn",
+  "source_name": "US Embassy Tallinn alerts",
+  "summary": "",
+  "text": "Picture America Photo Contest U.S. Embassy in Estonia (.gov)",
+  "tier": "official",
+  "title": "Picture America Photo Contest - U.S. Embassy in Estonia (.gov)",
+  "uid": "c993cacfad59e132",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qcExia2lGaE8yX29wWXhPeTlOXzJjNTBWTGdtRS14dkQ5UEItczl2T1FKSXpHVkJvYjd2aTRTRWhRTDNZYTYwYTFKOEE5NEI0R3Jv?oc=5",
+  "warning": false
  }
 ]
