@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-15T06:31:17+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-15T02:46:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "NATO's top general issues horror WW3 warning to prepare for Russian attack Daily Express",
+  "tier": "news",
+  "title": "NATO's top general issues horror WW3 warning to prepare for Russian attack - Daily Express",
+  "uid": "2ad501aa430e0527",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSU5Ra2lGcTFjRUpEN2xoSVAxQ2xmU01JdHRaYVI2NnVSSGkwR1V6RjhWM3lvV3pQRmJpZ2tyUHc2R19Ham8yY1ZWUzM2TUFTVmlsamJ0d3FfcndFb2NUbUJYNlB0UmFVSUxJLTRxc2swWFNRYzR1LVhZQVhWQnExMVc1WlDSAYoBQVVfeXFMTVgwWkZfM3RkMzZUQktmM3g5Y1hndWlQdTVKeURUQkc2Q210S3B5bW5RaE9GVHlRUlFIRnJFemk1Y0tqRHUwbmF3U0NYZTdRcEdzYlljMjdqMS16Slh6NVdSUnpZcW1KSU5hN0JzRUMybV85aTlXb2lieUx4aUI5S0VRZUNwM0w4cFVB?oc=5",
+  "warning": true
+ }
+]
