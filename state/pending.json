@@ -40,5 +40,26 @@
   "uid": "c993cacfad59e132",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qcExia2lGaE8yX29wWXhPeTlOXzJjNTBWTGdtRS14dkQ5UEItczl2T1FKSXpHVkJvYjd2aTRTRWhRTDNZYTYwYTFKOEE5NEI0R3Jv?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-15T23:02:09+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-15T22:45:06+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Q: Zelensky said he would be willing to step down and not seek re-election if it helped end the war with Russia. Should he do it? Trump: Then he should do it.",
+  "tier": "osint",
+  "title": "Q: Zelensky said he would be willing to step down and not seek re-election if it helped end the war with Russia. Should he do it? Trump: The…",
+  "uid": "9166a52bcbff4124",
+  "url": "https://t.me/ClashReport/110670",
+  "warning": true
  }
 ]
