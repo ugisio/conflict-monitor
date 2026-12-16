@@ -481,14 +481,44 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "agenc",
+   "blame",
    "false",
-   "plots"
+   "plann",
+   "plots",
+   "provo"
   ],
   "title": "Latvia’s Spy Agency Warns of Russian False-Flag Plots in Europe - Bloomberg.com",
   "ts": "2026-12-16T12:31:34+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "behin",
+   "helpi",
+   "legol",
+   "netwo",
+   "sabot",
+   "secre"
+  ],
+  "title": "Who’s behind Legoland, the secret European spy network helping Ukraine sabotage Russia? - The Baltic Sentinel",
+  "ts": "2026-12-16T15:01:35+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "chief",
+   "migra",
+   "press"
+  ],
+  "title": "Lithuania’s state security chief: Russia and Belarus use migrants to pressure Latvia - Belsat",
+  "ts": "2026-12-16T15:01:35+00:00"
  }
 ]
