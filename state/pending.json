@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-16T18:31:59+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-16T17:27:25+00:00",
+  "reason": "region: latvia, russia · matched “provocat” · another report of a story already in the channel",
+  "repeat_of": "Latvia’s Spy Agency Warns of Russian False-Flag Plots in Europe - Bloomberg.com",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia states russia is planning provocation in Europe with aim of blaming Ukraine for it Ukranews",
+  "tier": "news",
+  "title": "Latvia states russia is planning provocation in Europe with aim of blaming Ukraine for it - Ukranews",
+  "uid": "3e9a8606a3468b77",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnJfV2F0a0JvVUwySHpjdjdNWmJicnI3QjUtWk84MUpmQVZPUXZ3WV9RTWd6T2plME1Db3o2akU0cnc3RE9lc3NDMFNMdTdVdWRMVVFta1JBUEw3bGpIZFNQcmJHMFZhVTBFc3U0akRaVTM5OXB4dHJaTnNWX0JoM2hkZ0dLQ1NIV1NEWjc0ekZUbW95TFlmRlJqczliUkQwMlpueENuWjBoY1NNdzNlZXQ4Wjl6cEtVckRwWXJkT0ZiWnN2QWdwbjZNUlEtdDDSAdQBQVVfeXFMTTJMbkpqaUJPSnFqZldNd0p3SG5TWHRCYVdLdTFoS1Z1amxHM2x6VldJYUZ3RmNVbU5sSktBaTEyVUdwWDBmVzhuX2ZDMW5pUTFkNElwNUtMVEhON3ZybG1nc2NzRjRieTRzcUdrcUtCRUNkNUFuUDZad1B0TlM0SWN4NkpoS1BvUWt4Vk5ESHVGTGVnV1FRbE5LSkVNOWpxanNxSTY4dWl0UWVNcndMZ0VKeEEzMEFnRFR5SjBtZTdBUkk1bXhDeHRYeXI5ZHhGRXY4NVE?oc=5",
+  "warning": false
+ }
+]
