@@ -352,13 +352,18 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — official warnings",
   "stems": [
    "brita",
    "chief",
+   "hybri",
+   "incre",
+   "numbe",
    "ready",
-   "risin"
+   "risin",
+   "scale",
+   "servi"
   ],
   "title": "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com",
   "ts": "2026-12-15T13:31:38+00:00"
