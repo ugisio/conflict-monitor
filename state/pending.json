@@ -82,5 +82,26 @@
   "uid": "d75e509933fc32fe",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2xnVXNSbXdLcFk4ZVVmbUprRjVlOHZfLVBIVXBPNzE0UU9ZVHRYeF9VODYyRURuWnl4Q3lNNDQzaHE3TnRjbG1DU2ljUWhVSWRYc1B5ZElfNjlkRkJaQUl1QnpTc09FaS1mT3M0SlpSeWF5bURNZGN3amJyVGhWY01fRVl0UlRBd0JCY1FsenV1NVBsUENwVHRkN0g5ZzNkeE5Pc3J3?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-16T12:31:23+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-16T11:04:19+00:00",
+  "reason": "region: latvia, russia · official warning · matched “Spy”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia’s Spy Agency Warns of Russian False-Flag Plots in Europe Bloomberg.com",
+  "tier": "news",
+  "title": "Latvia’s Spy Agency Warns of Russian False-Flag Plots in Europe - Bloomberg.com",
+  "uid": "09e217b997679906",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMDFHTWptNWJ1YW0xUE14cEdMc2VETFRvaGlTLUs3cExVeTBrZXJKbmlPYkwwOVctc3UzMkd2VkoySXl0cEtFc0EwWHh0MHBvME9GRDNIdkttckF4VHlkdE82T0dFNVRTQkpYQlAzRTB4VGQ0cEFtWXp3ZDJhNEtXZVcyMUVFSTh2X3ZDaHk2TTE4SkZYeVUycF9oTzQwRHVwT0JTazcxdm5FMTdPem1rVEU2LVM?oc=5",
+  "warning": true
  }
 ]
