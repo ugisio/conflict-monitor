@@ -19,5 +19,26 @@
   "uid": "7d6a0007d5f1cdd6",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWxCZ05mcGRLUFdaWnREamZzQmgxMzZKM3BkblR5Vi1MX0pWdlZwOUJhZmtNYV9EajBZbDB2eDZSeTZVVmYzcXdpRmZfa2RydFJra1RRSWlZeUVFbVVoVW1xU01TLW1MY0FVZWJVdk1YTlZneWpqaXJobjh0ZVNoRmxCdzRNaXRuQ2E2U1ZTNFdyX09LVjBoOGNwZmk4SVIwdVhQUHpYdVJQTkVDRmNEVnhscmNQZmIzUWJTeW5TamNJRzFrc2FQNFEwUi1CUQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-16T07:31:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-16T06:36:00+00:00",
+  "reason": "region: estonia · matched “military chief (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Defense experts have questioned the transparency and detail of Estonia's newly unveiled updated 10-year defense plan, while a former military chief backs its main priorities.",
+  "tier": "news",
+  "title": "Estonian defense experts split on updated 10-year defense plan",
+  "uid": "013bce3ac0befdde",
+  "url": "https://news.err.ee/1610225005/estonian-defense-experts-split-on-updated-10-year-defense-plan",
+  "warning": false
  }
 ]
