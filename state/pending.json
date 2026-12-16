@@ -187,5 +187,26 @@
   "uid": "088764bcd37dad02",
   "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-16T16:31:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-16T16:21:54+00:00",
+  "reason": "region: latvia, russia · matched “Spy”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia Used a Supermarket Security Guard to Spy on Ukraine Supporters in Latvia UNITED24 Media",
+  "tier": "news",
+  "title": "Russia Used a Supermarket Security Guard to Spy on Ukraine Supporters in Latvia - UNITED24 Media",
+  "uid": "561617ff229c57f0",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZDF1QUJvdlB3dkd0SUVYenRVcWVsTTBiZlNMSkxGdGF4SkJaR2I0NG83Zld2azh3emlDQl9HM3BkRnNRSG4tdGZnWUVzWnljalJURG96YjZySEp3OTBKU3VKRmJNaGtWX2F3U25TN3Y0OEhNOG9mSXd1ZTNMcU9XeG1JQjBJMG15cFhuUFpYQ2lNMUJiVW04NEtER2pudUs2VmZUT2x4R1ZVaEk2dHJyS1ZLSnZRcWRL?oc=5",
+  "warning": false
  }
 ]
