@@ -1,17 +1,6 @@
 [
  {
   "level": 2,
-  "n": 2,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "prepa",
-   "serio"
-  ],
-  "title": "How is Estonia preparing for war with Russia – and how seriously should we take the threat? - The Independent",
-  "ts": "2026-12-13T12:01:31+00:00"
- },
- {
-  "level": 2,
   "n": 9,
   "source": "Google News — Latvia security",
   "stems": [
@@ -384,17 +373,22 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "aggre",
    "agree",
    "armed",
+   "artic",
    "assis",
+   "befor",
    "budap",
    "cease",
    "commi",
    "conve",
+   "deplo",
+   "easte",
+   "flank",
    "force",
    "frien",
    "georg",
@@ -414,7 +408,8 @@
    "sovie",
    "start",
    "tartu",
-   "treat"
+   "treat",
+   "trigg"
   ],
   "title": "An incomplete list of agreements Russia has reneged on: 1920 Treaty of Tartu (Estonia) 1920 Treaty of Riga (Poland) 1920 Treaty of Moscow (Georgia) 1932 Soviet-Polish Non-Aggression Pact 1932 Soviet-F",
   "ts": "2026-12-15T17:31:28+00:00"

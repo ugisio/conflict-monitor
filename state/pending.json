@@ -61,5 +61,26 @@
   "uid": "5179b56135f7d4b1",
   "url": "https://eng.lsm.lv/article/society/defence/16.12.2026-latvian-security-service-chief-the-number-and-scale-of-russias-hybrid-attacks-will-increase.a676427/?utm_source=rss&utm_campaign=rss&utm_medium=links",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-16T12:01:30+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-16T08:36:39+00:00",
+  "reason": "region: article 5, eastern flank, nato · planning/hypothetical wording, softened · matched “Article 5 is triggered” · another report of a story already in the channel",
+  "repeat_of": "An incomplete list of agreements Russia has reneged on: 1920 Treaty of Tartu (Estonia) 1920 Treaty of Riga (Poland) 1920 Treaty of Moscow (Georgia) 1932 Soviet-Polish Non-Aggression Pact 1932 Soviet-F",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Forces could be deployed to NATO's eastern flank before Article 5 is triggered. Vietnam.vn",
+  "tier": "news",
+  "title": "Forces could be deployed to NATO's eastern flank before Article 5 is triggered. - Vietnam.vn",
+  "uid": "d75e509933fc32fe",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2xnVXNSbXdLcFk4ZVVmbUprRjVlOHZfLVBIVXBPNzE0UU9ZVHRYeF9VODYyRURuWnl4Q3lNNDQzaHE3TnRjbG1DU2ljUWhVSWRYc1B5ZElfNjlkRkJaQUl1QnpTc09FaS1mT3M0SlpSeWF5bURNZGN3amJyVGhWY01fRVl0UlRBd0JCY1FsenV1NVBsUENwVHRkN0g5ZzNkeE5Pc3J3?oc=5",
+  "warning": false
  }
 ]
