@@ -1,39 +1,6 @@
 [
  {
   "level": 2,
-  "n": 9,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "armed",
-   "briti",
-   "build",
-   "claim",
-   "deplo",
-   "deter",
-   "excla",
-   "first",
-   "franc",
-   "histo",
-   "iskan",
-   "missi",
-   "moder",
-   "moved",
-   "never",
-   "nucle",
-   "paper",
-   "plann",
-   "pundi",
-   "rejec",
-   "troop",
-   "uncon",
-   "warhe",
-   "weapo"
-  ],
-  "title": "Russia deploys nuclear-armed “Iskander” missiles to Kaliningrad – CLAIM - TodayPress.tv",
-  "ts": "2026-12-13T15:31:30+00:00"
- },
- {
-  "level": 2,
   "n": 4,
   "source": "Google News — official warnings",
   "stems": [
@@ -496,15 +463,20 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "behin",
+   "chief",
+   "growi",
    "helpi",
    "legol",
    "netwo",
+   "recru",
    "sabot",
-   "secre"
+   "secre",
+   "teleg",
+   "throu"
   ],
   "title": "Who’s behind Legoland, the secret European spy network helping Ukraine sabotage Russia? - The Baltic Sentinel",
   "ts": "2026-12-16T15:01:35+00:00"

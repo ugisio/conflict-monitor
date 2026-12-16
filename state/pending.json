@@ -166,5 +166,26 @@
   "uid": "c29d21ccb06014d9",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1dGQmFyZl8xNHd1U29XampIT1htNnFnRFVzaGVYZy1zNUpMVlM3ZWtMOHl6S1dBeXUySU1yTHhPeDRVUTdQbzQzMnlubnJ0UVVOdkY1US0wODM5WWdpeUtneE9uSmtOM0pqdE5Vdjk3TVlOVU1KTkJiSTM5cjBoYjJtaDZlc25nb0s4MmpaLUMwVGFIUWh6M1dFVFVYcXMzRGVtcFFDeG56UExRSDB3a0N3?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-16T15:31:18+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-16T15:24:00+00:00",
+  "reason": "region: lithuania · matched “sabotage” · another report of a story already in the channel",
+  "repeat_of": "Who’s behind Legoland, the secret European spy network helping Ukraine sabotage Russia? - The Baltic Sentinel",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "People in Lithuania are increasingly being recruited through social networks, particularly the Telegram messaging platform, to carry out activities on behalf of hostile intelligence services, State Security Department Director Remigijus Bridikis said Wednesday.",
+  "tier": "news",
+  "title": "Lithuania’s security chief warns of growing recruitment for sabotage through Telegram",
+  "uid": "088764bcd37dad02",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3146367/lithuania-s-security-chief-warns-of-growing-recruitment-for-sabotage-through-telegram",
+  "warning": false
  }
 ]
