@@ -145,5 +145,26 @@
   "uid": "d7295b13ac7c7ff0",
   "url": "https://t.me/ClashReport/110858",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-17T12:02:04+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-17T11:54:00+00:00",
+  "reason": "region: lithuania, kaliningrad, russia · official warning · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuanian Prime Minister Mindaugas Sinkevičius says Russia may transfer some military capabilities from Africa to its Kaliningrad exclave, but he does not expect the move to involve significant numbers of troops or equipment.",
+  "tier": "news",
+  "title": "Lithuania’s PM says Russia may move some forces from Africa to Kaliningrad",
+  "uid": "76c73365a8b56b01",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3147264/lithuania-s-pm-says-russia-may-move-some-forces-from-africa-to-kaliningrad",
+  "warning": true
  }
 ]
