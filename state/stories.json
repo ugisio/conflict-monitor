@@ -1,21 +1,5 @@
 [
  {
-  "level": 2,
-  "n": 3,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "avoid",
-   "close",
-   "escal",
-   "intel",
-   "likel",
-   "ready",
-   "risks"
-  ],
-  "title": "Latvia Ready to Close Russian Border if Security Risks Escalate - Caspian Post",
-  "ts": "2026-12-14T08:31:22+00:00"
- },
- {
   "level": 1,
   "n": 1,
   "source": "LSM (Latvian public media, EN)",
@@ -328,20 +312,25 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
    "behin",
+   "betwe",
    "chief",
+   "danis",
+   "escal",
    "growi",
    "helpi",
+   "intel",
    "legol",
    "netwo",
    "recru",
    "sabot",
    "secre",
    "teleg",
-   "throu"
+   "throu",
+   "warne"
   ],
   "title": "Who’s behind Legoland, the secret European spy network helping Ukraine sabotage Russia? - The Baltic Sentinel",
   "ts": "2026-12-16T15:01:35+00:00"
@@ -372,22 +361,34 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "NEXTA Live",
   "stems": [
    "амери",
+   "атако",
+   "ближа",
    "вероя",
+   "влади",
+   "война",
    "войны",
    "войск",
+   "дипло",
+   "допус",
+   "европ",
    "изуче",
    "инсти",
    "калин",
+   "может",
+   "недел",
    "облас",
    "перед",
+   "проис",
    "путин",
+   "решит",
    "снима",
    "сообщ",
    "усили",
+   "чинов",
    "чтобы",
    "экстр"
   ],
