@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-17T20:01:34+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-17T19:29:31+00:00",
+  "reason": "region: baltic, russia · matched “Sabotage”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues Marine Link",
+  "tier": "news",
+  "title": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues - Marine Link",
+  "uid": "1a7f5f850982f0e1",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JeXhLWDdTbHJRUVhsZC1sMi11dUxFRkNBbUVSU01Oa3dQekUxMkZmY2YxMnZpMjc3bnJibEdOTVE1VG04clQ1Zkdaal9sTEpUVkIzbi1LY095c2JQSnFJVFN0N25QQkQ4VTVUU3JhNU9iNV9MNnRNak1XY0FGQQ?oc=5",
+  "warning": false
+ }
+]
