@@ -124,5 +124,26 @@
   "uid": "a0b8234245899daf",
   "url": "https://t.me/rybar/85413",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-17T11:31:22+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-17T11:27:15+00:00",
+  "reason": "official warning about Russia / NATO · matched “attack on NATO territory (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Britain and the U.S. are seeking to reassure Putin that NATO does not seek Russia’s “strategic defeat” amid fears Moscow could launch a conventional attack on NATO territory within weeks. British intelligence assesses that Putin does not want a war with NATO but fears a miscalculation could trigger one. Some European diplomats, however, believe Moscow is bluffing to weaken Western support for Ukraine. Source: The Telegraph",
+  "tier": "osint",
+  "title": "Britain and the U.S. are seeking to reassure Putin that NATO does not seek Russia’s “strategic defeat” amid fears Moscow could launch a conv…",
+  "uid": "d7295b13ac7c7ff0",
+  "url": "https://t.me/ClashReport/110858",
+  "warning": true
  }
 ]

@@ -1,18 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "LSM (Latvian public media, EN)",
-  "stems": [
-   "compu",
-   "educa",
-   "promi",
-   "until"
-  ],
-  "title": "Latvian minister promises plan to make education compulsory until 18",
-  "ts": "2026-12-14T11:31:26+00:00"
- },
- {
   "level": 2,
   "n": 1,
   "source": "Clash Report",
@@ -423,5 +410,22 @@
   ],
   "title": "🤡️ ️️️ Лукашенко ответил всем, кто не верит, что в Беларуси есть «Орешник» «Они всё пытаются тут кого-то убедить или сами себя: „Да нет этог…",
   "ts": "2026-12-17T09:32:36+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Clash Report",
+  "stems": [
+   "brita",
+   "defea",
+   "fears",
+   "launc",
+   "putin",
+   "reass",
+   "seeki",
+   "strat"
+  ],
+  "title": "Britain and the U.S. are seeking to reassure Putin that NATO does not seek Russia’s “strategic defeat” amid fears Moscow could launch a conv…",
+  "ts": "2026-12-17T11:31:29+00:00"
  }
 ]
