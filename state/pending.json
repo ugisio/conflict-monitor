@@ -271,5 +271,26 @@
   "uid": "dee21a3b65e5d9b2",
   "url": "https://t.me/meduzalive/152111",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-17T17:31:51+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-17T15:25:00+00:00",
+  "reason": "region: baltic, nato, russia · matched “Military Buildup” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "What Russia’s Military Buildup in the Baltic Sea Means for NATO Newsweek",
+  "tier": "news",
+  "title": "What Russia’s Military Buildup in the Baltic Sea Means for NATO - Newsweek",
+  "uid": "699337c4b09ad6b7",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc09YZ1Bpbk1zYWFGbmNlTHJQWXB1S2hrVUgzd0ZKLXVBZ3FpR1Z0eDFBeU1LNTZ4SGNYZHpIME9nY2FlNUlwYk9YSTlDWFkxalg4RXBtakQ1cUxfQnJIVHRWeF8zd0ZzbGRwOFo2UHN1RWVqekg3bC1lZGpOd1QwQ1NmYTU3REs0a18yVUpHcnNxMVhvbDRHNmk3Q2g?oc=5",
+  "warning": false
  }
 ]
