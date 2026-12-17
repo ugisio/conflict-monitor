@@ -19,5 +19,26 @@
   "uid": "1a7f5f850982f0e1",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JeXhLWDdTbHJRUVhsZC1sMi11dUxFRkNBbUVSU01Oa3dQekUxMkZmY2YxMnZpMjc3bnJibEdOTVE1VG04clQ1Zkdaal9sTEpUVkIzbi1LY095c2JQSnFJVFN0N25QQkQ4VTVUU3JhNU9iNV9MNnRNak1XY0FGQQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-17T23:01:37+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-17T07:17:18+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Canada's intelligence chief warns of growing threats from Russia, Iran and China Portal.hr",
+  "tier": "news",
+  "title": "Canada's intelligence chief warns of growing threats from Russia, Iran and China - Portal.hr",
+  "uid": "48443854e98e0343",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekpVUE1ZRkRxcUlKTFg2dWM0N1hpd0JUSlJqaUQ0SHNPSC1jaS1tWDF4eWNlRlFwVmNrUGlzdkNIT193SUZ3alFTY2FwYmpzcnFIaG1JXzl6d01hM2JidVFVS3hDbUQ5NXdXZlZYT1AxeFhGNWZtcVA2Nk1fem5Jc3I1NTdyWjFZNEtQWWdYUFdFNmcyLXJVckdfSVpIb1lqbjlhTWhzZw?oc=5",
+  "warning": true
  }
 ]
