@@ -1,30 +1,6 @@
 [
  {
   "level": 2,
-  "n": 3,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "allie",
-   "build",
-   "fligh",
-   "highl",
-   "hybri",
-   "incre",
-   "intel",
-   "inten",
-   "likel",
-   "numbe",
-   "press",
-   "sharp",
-   "surge",
-   "trans",
-   "troop"
-  ],
-  "title": "Russian Military Flights to Kaliningrad Surge as Ukraine Warns of Troop Buildup - The SOFX Report",
-  "ts": "2026-12-14T04:31:25+00:00"
- },
- {
-  "level": 2,
   "n": 1,
   "source": "Google News — Latvia security",
   "stems": [
