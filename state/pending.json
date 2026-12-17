@@ -208,5 +208,26 @@
   "uid": "dd4f676938e9e412",
   "url": "https://t.me/astrapress/134170",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-17T15:01:39+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-17T14:42:03+00:00",
+  "reason": "region: baltic, kaliningrad, russia · matched “attack them. They had been preparing provocations in the Baltic (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Lukashenko: In Kaliningrad, they are trying to open a second front, accusing us and the Russians of preparing to attack them. They had been preparing provocations in the Baltic for a long time. And not only the Ukrainians. The Ukrainians could not have done anything there by themselves. I will not name the country. I always say very simply: we need to deal with what is happening now. We have no time for an offensive.",
+  "tier": "osint",
+  "title": "Lukashenko: In Kaliningrad, they are trying to open a second front, accusing us and the Russians of preparing to attack them. They had been …",
+  "uid": "41af7b0171582b2b",
+  "url": "https://t.me/ClashReport/110870",
+  "warning": false
  }
 ]
