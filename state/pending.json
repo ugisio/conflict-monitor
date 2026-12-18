@@ -40,5 +40,26 @@
   "uid": "48443854e98e0343",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekpVUE1ZRkRxcUlKTFg2dWM0N1hpd0JUSlJqaUQ0SHNPSC1jaS1tWDF4eWNlRlFwVmNrUGlzdkNIT193SUZ3alFTY2FwYmpzcnFIaG1JXzl6d01hM2JidVFVS3hDbUQ5NXdXZlZYT1AxeFhGNWZtcVA2Nk1fem5Jc3I1NTdyWjFZNEtQWWdYUFdFNmcyLXJVckdfSVpIb1lqbjlhTWhzZw?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-18T00:01:30+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent; incidents inside Russia (Pskov, Leningrad region, Kaliningrad)",
+  "posted": false,
+  "published": "2026-12-17T23:42:34+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning” · another report of a story already in the channel",
+  "repeat_of": "⚡️ Путин экстренно снимает войска с передовой, чтобы усилить Калининградскую область Американский Институт изучения войны сообщает о вероятн…",
+  "repeats": 0,
+  "source_id": "tg_astra",
+  "source_name": "ASTRA",
+  "summary": "",
+  "text": "НАТО готовится к войне с Россией на рубеже 2030-х годов, заявил министр обороны Андрей Белоусов Страны НАТО форсированно готовятся к крупномасштабной войне с Россией, целью которой якобы станет нанесение ей «стратегического поражения» на рубеже 2030-х годов.…",
+  "tier": "osint",
+  "title": "НАТО готовится к войне с Россией на рубеже 2030-х годов, заявил министр обороны Андрей Белоусов Страны НАТО форсированно готовятся к крупном…",
+  "uid": "466ae3e23fbc43d4",
+  "url": "https://t.me/astrapress/134227",
+  "warning": true
  }
 ]
