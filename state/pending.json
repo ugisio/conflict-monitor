@@ -103,5 +103,26 @@
   "uid": "a41f1ef03153b4b7",
   "url": "https://eng.lsm.lv/article/society/defence/18.12.2026-rebaltica-latvian-german-munitions-factory-is-not-going-to-happen.a676814/?utm_source=rss&utm_campaign=rss&utm_medium=links",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-18T11:31:35+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-18T11:21:01+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "2030 NATO War Warning: Putin Says Russia Is Ready to Repel Any Attack | Firstpost Live Firstpost",
+  "tier": "news",
+  "title": "2030 NATO War Warning: Putin Says Russia Is Ready to Repel Any Attack | Firstpost Live - Firstpost",
+  "uid": "fab3d5b8e812005a",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM3RCQjJRTWxVQmZVSGpkdEk0YVFUNTg5ckJnaXpzNTc0QVdzSW8xV0ZrYnRQUWNseEJuZzFFNHRNX0JzZVlpLXNTQWZ3ZC1HVEtzcndzOFlMa01TT05sdEtTdXJFWW5aM1FLT2tjYXFQMldISEIzRlV2UUYzRmJXNHBEOUhSdldRTE02Z0ZYOGtCXzBPT0l6eFAtUzV1dk9Pekc3TERyYTFna1JpazBIUDVybTFfZkJfTjB5eHZUb1lhbzRmOVNSMnNVcHJKWE05UnBFMmYtSEVQM0s5eDFwRUZKWmxnTlXSAecBQVVfeXFMTjN0QkIyUU1sVUJmVUhqZHRJNGFRVDU4OXJCZ2l6czU3NEFXc0lvMVdGa2J0UFFjbHhCbmcxRTR0TV9Cc2VZaS1zU0Fmd2QtR1RLc3J3czhZTGtNU09ObHRLU3VyRVluWjNRS09rY2FxUDJXSEhCM0ZVdlFGM0ZiVzRwRDlIUnZXUUxNNmdGWDhrQl8wT09JenhQLVM1dXZPT3pHN0xEcmExZ2tSaWswSFA1cm0xX2ZCX04weXh2VG9ZYW80ZjlTUjJzVXBySlhNOVJwRTJmLUhFUDNLOXgxcEVGSlpsZ05V?oc=5",
+  "warning": true
  }
 ]
