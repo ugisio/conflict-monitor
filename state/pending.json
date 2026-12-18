@@ -187,5 +187,26 @@
   "uid": "f3f01b3badda2c37",
   "url": "https://t.me/ClashReport/111075",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-18T16:01:29+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-18T15:35:17+00:00",
+  "reason": "matched “Routine Message”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_warsaw",
+  "source_name": "US Embassy Warsaw alerts",
+  "summary": "",
+  "text": "Routine Message: U.S. Mission Poland – Holiday Hours (December 18, 2026) U.S. Embassy In Poland (.gov)",
+  "tier": "official",
+  "title": "Routine Message: U.S. Mission Poland – Holiday Hours (December 18, 2026) - U.S. Embassy In Poland (.gov)",
+  "uid": "bd8cd4481b535038",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmlpNmZzalFYN1ItTGd2eklVNjlWOGwza3pQN2l3dUFoTTBHb1ktZElQOFczaWlrZ1pKTW5ZNm0weEhNOC1HQjNqbDlDcGJZTmdJOU50T0R6WVh3ejM2MENhb3Zwdkg5bDFBSnp1U2JtUndERzFTS1ZHbjNEY0RZekdoeXdPang5MXdnU04wZVdfQ3JzVGc?oc=5",
+  "warning": false
  }
 ]
