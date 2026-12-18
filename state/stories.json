@@ -307,11 +307,14 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "build",
-   "means"
+   "means",
+   "needs",
+   "pinch",
+   "taken"
   ],
   "title": "What Russia’s Military Buildup in the Baltic Sea Means for NATO - Newsweek",
   "ts": "2026-12-17T17:32:09+00:00"
