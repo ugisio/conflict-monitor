@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-18T07:01:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-18T06:35:33+00:00",
+  "reason": "region: latvia, latvian, russia · matched “NBS (in text)” · another report of a story already in the channel",
+  "repeat_of": "European Countries Discuss Slowing Russian Baltic Shipping if Sabotage Continues - Marine Link",
+  "repeats": 0,
+  "source_id": "lsm_en",
+  "source_name": "LSM (Latvian public media, EN)",
+  "summary": "",
+  "text": "The National Armed Forces (NBS) are expecting deliveries of several weapon systems next year in accordance with previously concluded contracts. There is no shortage of plans for the State Border Guard (VRS) either – infrastructure development on the Latvian-Russian border will continue, as will the development of an automated border surveillance system, Latvian Radio reported on December 18.",
+  "tier": "news",
+  "title": "Latvia to continue growing military capabilities next year",
+  "uid": "6f8a71c4c5e48781",
+  "url": "https://eng.lsm.lv/article/society/defence/18.12.2026-latvia-to-continue-growing-military-capabilities-next-year.a676763/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "warning": false
+ }
+]
