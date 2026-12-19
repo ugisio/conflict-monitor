@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-19T05:31:47+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T02:00:03+00:00",
+  "reason": "region: kaliningrad, russia · matched “Threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? TWZ",
+  "tier": "news",
+  "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? - TWZ",
+  "uid": "8574c7fac3b86d37",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdV9zdldMUGFDTUJ0WXkzdlRJY21taS12bzhwa3BuWkNCenREYmt3REw5dFhidkhPWHJNUDlTUVRaR2NLSkVXUFVlNk5aZ2RaZzNkUmU2N1Zla05SQ2NoM3Y2ZC1zVndncFpxSVQyaktsNTMtb3h4cEYzakVlcjFzbGRkVHl2bVFLSWZ6QmVlV0I4LTkxQ0F5SXlB?oc=5",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-19T05:31:48+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T04:00:00+00:00",
+  "reason": "region: estonia, russia · matched “sabotage”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage EL PAÍS English",
+  "tier": "news",
+  "title": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage - EL PAÍS English",
+  "uid": "f975bae662b213f5",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG9vM0xla1RyRmZMelVWa2R5OVA1UlFhcThKdng4SWZnVnhYejdqZjBmYkJnQkxwX0lyaFJfTXozMWwtbURiN2gzODNISXJnSDNkZk1ySVR3akhhMWQ1M3ZvblJPaFFPZDJvZWlDOEhqazVrQmJneE1rOHk1TnVMQndmNHlnSUsyTUU5eUZKQjFCTDJqbnlxaWtPTVByX0ktekFZQmpjOWFYUGlYS0NpbHFhZ002QlNJWjNObkd4di01blRUaDhXSkR4M29YWExWeEQ3LV9KeXRBc3ZBdFQ5Z2JBQXRlLUZnVHZmSENVY3JLZEMwcU5TR2RWNnlfTTVfVzY2Z1hKdznSAZwCQVVfeXFMTlRCc1VNcUt0VExIUC02Z0N0TjZva05HUnhJNWZ6YU5rMzE5cXJPYlhwVTdTNkwzbVI4cXhwZ0c0cmhIQmpyalRoYWRadDhrWVB1XzR6QzFoSnFkVmVOR2doZXFsWW9TYmxmMG1rMG9TWktKTmI4cXlrUFJabVBrRlJ3Rk9nOXI0RWJoWFBHLTdvTmV3eEpzNjZBTDBmc1o0eHljcUQ3VlBYU1pKR20xTE9QZDBLdGhnN0g0NnFMM0ZadUV5dnR5c2dqWDNWTEdlTFpydG5kM1JCTmd6M0FlTXRaeV9MSXhDamE2RUhjd3ZVUHN1aEU5QnhUa0FnY2kwbVdYaTl4ZGJJN2hFS1ZBOVpCeDJuWURObXp5Ylo?oc=5",
+  "warning": false
+ }
+]
