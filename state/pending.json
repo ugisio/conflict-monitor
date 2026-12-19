@@ -61,5 +61,26 @@
   "uid": "05caed720f9a82bf",
   "url": "https://t.me/astrapress/134353",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-19T10:01:47+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T08:52:00+00:00",
+  "reason": "region: latvia, russia · matched “drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Exclusive: Latvia has seen more Ukrainian than Russian drone incursions, president reveals Al Arabiya English",
+  "tier": "news",
+  "title": "Exclusive: Latvia has seen more Ukrainian than Russian drone incursions, president reveals - Al Arabiya English",
+  "uid": "8ba157089c5bffc4",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTnN3Tk5WY25tc2dsVVVHUEVGdWg0dHZETVVsTGFVRXQza0xCM28wRm5PX1RMa1VVVnFBT09pYUQ0a2xYUTd5dFFzZEt4X1BuLVUtZTQ1blIzR01VMkc5NVRTR2phcDc5eE01NE5hcEFkWWdmR0hBOExjNVNlc0xlbUp2RW9paVFBNEczNnBnTFRwaWR6Zm1VQzdFY214YjdfTXhxd3dCUEpsNVlwUVhlRnZ1R3VwRjQxOVRFc3ZtVkgzd2I5aDZzV1VLWDE2TkJXY0dvQTBUQ0tQam54ekJUcWJudFYtcy1uZjI3RU9xOGpEanRY0gH6AUFVX3lxTFBBV045TldvMEhWMjJxWExRV0hxRmxsdU5TZlZjS2Jaa3o0bkluZ0M5YmxuT0VvN0Yzc1hCbGtFMEtNZHFYTU1KeTNpMDMxTkhZd2NmYkNkNDdPUFE5dDZLSVdLc01ad2k2TGNvRkpFSnBHdzk0Zk1xRnNfNTcyOGFxTDRIX0FYR0xWNi16dkIxRjBjaVVNN1ZGZ2NxeW9fSXZCYzB5cVlidm1td096bFp3TG5kcDlJNEFKbW1RMTBSaFk4eWp0dWFQSkxrQjd5RU9mYWQ2UmVSdkEwTFMxMTdVMUU0cTBlaktUbUZxLWo4T3B4VGFNbXBOMmc?oc=5",
+  "warning": false
  }
 ]
