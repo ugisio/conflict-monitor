@@ -19,5 +19,26 @@
   "uid": "800c5a51a74dcdc0",
   "url": "https://t.me/astrapress/134399",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-19T23:31:19+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T23:17:39+00:00",
+  "reason": "region: estonia, nato, russia · official warning · matched “Defence Minister” · another report of a story already in the channel",
+  "repeat_of": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO' - International Business Times",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Estonian Defence Minister Herem: Russia is preparing for war with NATO — The Independent UA.NEWS",
+  "tier": "news",
+  "title": "Estonian Defence Minister Herem: Russia is preparing for war with NATO — The Independent - UA.NEWS",
+  "uid": "4cc5ca200302bb47",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOVZJeTVnYUw0bDFqbFNldTNOWGQ3aEdIZkZnUUhpY2otNnU1cXI4UXc2M2ZDSlo5NkVSbjRzcURKYURSR2VjM0F4X2FxRl9rM1pVYmxJZV9vMUhyeEYwWE5TOUFoOUlObjNIWTlyZm9FdTBxRnNVMFlSWnpIX1pJWGdrOWJNZi01N1Fsdm4tVmFyUkZ3UzZzMUNHVTkxN2ZFYTgtY3JNQ0lGelFfQlhvdFp4TzQ?oc=5",
+  "warning": true
  }
 ]
