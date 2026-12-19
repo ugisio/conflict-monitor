@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-19T08:31:22+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T08:14:00+00:00",
+  "reason": "region: estonia · matched “Defense Minister (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Defense Minister Martin Herem opened Estonia's new Honorary Consulate in Odesa, Ukraine, on Thursday and held talks with senior Ukrainian naval and regional officials.",
+  "tier": "news",
+  "title": "Estonia opens Honorary Consulate in Ukraine's Odesa",
+  "uid": "c6651cdc9505a42b",
+  "url": "https://news.err.ee/1610228959/estonia-opens-honorary-consulate-in-ukraine-s-odesa",
+  "warning": false
+ }
+]
