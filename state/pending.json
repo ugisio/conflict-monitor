@@ -82,5 +82,26 @@
   "uid": "8ba157089c5bffc4",
   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTnN3Tk5WY25tc2dsVVVHUEVGdWg0dHZETVVsTGFVRXQza0xCM28wRm5PX1RMa1VVVnFBT09pYUQ0a2xYUTd5dFFzZEt4X1BuLVUtZTQ1blIzR01VMkc5NVRTR2phcDc5eE01NE5hcEFkWWdmR0hBOExjNVNlc0xlbUp2RW9paVFBNEczNnBnTFRwaWR6Zm1VQzdFY214YjdfTXhxd3dCUEpsNVlwUVhlRnZ1R3VwRjQxOVRFc3ZtVkgzd2I5aDZzV1VLWDE2TkJXY0dvQTBUQ0tQam54ekJUcWJudFYtcy1uZjI3RU9xOGpEanRY0gH6AUFVX3lxTFBBV045TldvMEhWMjJxWExRV0hxRmxsdU5TZlZjS2Jaa3o0bkluZ0M5YmxuT0VvN0Yzc1hCbGtFMEtNZHFYTU1KeTNpMDMxTkhZd2NmYkNkNDdPUFE5dDZLSVdLc01ad2k2TGNvRkpFSnBHdzk0Zk1xRnNfNTcyOGFxTDRIX0FYR0xWNi16dkIxRjBjaVVNN1ZGZ2NxeW9fSXZCYzB5cVlidm1td096bFp3TG5kcDlJNEFKbW1RMTBSaFk4eWp0dWFQSkxrQjd5RU9mYWQ2UmVSdkEwTFMxMTdVMUU0cTBlaktUbUZxLWo4T3B4VGFNbXBOMmc?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-19T14:31:12+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-19T14:12:00+00:00",
+  "reason": "region: estonia, nato, russia · official warning · matched “defence minister” · another report of a story already in the channel",
+  "repeat_of": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO' - International Business Times",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Russia is preparing for war with Nato, Estonian defence minister claims The Independent",
+  "tier": "news",
+  "title": "Russia is preparing for war with Nato, Estonian defence minister claims - The Independent",
+  "uid": "3ed4157583a2c418",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkVVTjFCa3FiQlJjVGJDbFI0Qmx3by0xTzVSSU1IS3NPUVkxUDh0ZDNTM2kySDFQOXdHbTVPVExJbmw0bXRaZ1V0a2NIY2JLaXJPM3FqZ083VENTMndvQklIeG9icno1MFY0eGNTQ1ZHcmt1Zi1SdThHbDJoTU1uR3BhbzktZGVVSFZYU2x5Q0RRd1VBakRaUl8xbUNNVlRXaVNyQg?oc=5",
+  "warning": true
  }
 ]
