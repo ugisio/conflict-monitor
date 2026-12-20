@@ -2,23 +2,6 @@
  {
   "level": 2,
   "n": 1,
-  "source": "Clash Report",
-  "stems": [
-   "brita",
-   "defea",
-   "fears",
-   "launc",
-   "putin",
-   "reass",
-   "seeki",
-   "strat"
-  ],
-  "title": "Britain and the U.S. are seeking to reassure Putin that NATO does not seek Russia’s “strategic defeat” amid fears Moscow could launch a conv…",
-  "ts": "2026-12-17T11:31:29+00:00"
- },
- {
-  "level": 2,
-  "n": 1,
   "source": "LRT (Lithuania, EN)",
   "stems": [
    "afric",
@@ -416,5 +399,19 @@
   ],
   "title": "Former NATO Secretary General Jens Stoltenberg: We don't have any information indicating that there is any immediate risk of any full-scale …",
   "ts": "2026-12-20T10:31:28+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "allie",
+   "fight",
+   "invad",
+   "terri",
+   "wheth"
+  ],
+  "title": "CIA Warns Russia Could Invade NATO Territory to Test Whether Allies Will Fight Back - UNITED24 Media",
+  "ts": "2026-12-20T11:31:56+00:00"
  }
 ]

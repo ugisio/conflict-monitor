@@ -61,5 +61,26 @@
   "uid": "6cde8d3223e1309b",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTZnUEY5dnJFWVZHMlBralotbVBzMF9rWWxnZ2lHYmsxWDNDM2hVVEl1LTlRVHc5cFZ1UThlaGZPN1piY1ZQLXBsbGN2ZlplM3U0UGJUQmJYbkRsbmVyYjltOEc2R0laSnh4bUo4dzcwNVBOUm04LWE1d0RNWDk3SVZEdFhjQkNUNVZQZ2phbWJzMUM4WFZKdnZkMnA1REZ1bk1KOHhEZ0Nmdlh6dTBEb9IBtgFBVV95cUxQSDItSnhxSFkyQ3RrRTVKcVNUMEtFM2lMQmVTekl0eE1SNmVPTGFaeEFvUW1GRkRHMTZLMW9VYmRMbWdIbDJtZm5HakJFZnNuRVdLWnFQdHdOZ2piMkdTbDZsOTZnNDV2anFoSnVTYjhNbW9RbUMtbHc3d3JoREVmQ3NvLVRhelp3RUJETFhvbEVTZWd4eWFMMWtDX1NueDNYaFVyTTAxa1Ixd0h6M3VoWWZqQmVJQQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-20T11:31:47+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-20T10:44:12+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "CIA Warns Russia Could Invade NATO Territory to Test Whether Allies Will Fight Back UNITED24 Media",
+  "tier": "news",
+  "title": "CIA Warns Russia Could Invade NATO Territory to Test Whether Allies Will Fight Back - UNITED24 Media",
+  "uid": "cf3ec6ea6d6cbe9b",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY19xZW01SktDNE1PcHk1TjNOWEZzM3BiZ2J2TFF0Rnh2YTFoUElWU1MxcVVqb1BfbXpEWkc0UXVBN01oYzNaTzR3VFdJT19KV0FhVVNvY1llbjZ6QkphdkZ2dHZrUDR2T0tZZ1NqbENQWDRkSTUwTVpTckxFS3J5SkplRmJKYTJsT0R1d2ZxTlZLSXhuajJ2cC0tek5QMUV3MlZpMF93Y25ZOEpHemJxUkNJV3V5ek5ZZlF6RXdB?oc=5",
+  "warning": true
  }
 ]
