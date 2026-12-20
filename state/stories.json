@@ -1,27 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "Meduza",
-  "stems": [
-   "orlen",
-   "восто",
-   "закры",
-   "инфор",
-   "кибер",
-   "компа",
-   "крупн",
-   "литве",
-   "подве",
-   "польш",
-   "пришл",
-   "энерг"
-  ],
-  "title": "Orlen — крупнейшая энергетическая компания Польши — подверглась кибератаке «с востока». Ей пришлось закрыть все свои АЗС в Литве По информац…",
-  "ts": "2026-12-17T16:31:32+00:00"
- },
- {
-  "level": 2,
   "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
@@ -376,16 +355,35 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "allie",
+   "artic",
    "fight",
+   "insid",
    "invad",
+   "roman",
+   "shift",
+   "strik",
    "terri",
+   "tresh",
+   "trigg",
    "wheth"
   ],
   "title": "CIA Warns Russia Could Invade NATO Territory to Test Whether Allies Will Fight Back - UNITED24 Media",
   "ts": "2026-12-20T11:31:56+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — NATO & the Baltics",
+  "stems": [
+   "brief",
+   "incur",
+   "partn"
+  ],
+  "title": "CIA Briefed European Partners on Russian Incursion Risk to Test NATO - ClashReport",
+  "ts": "2026-12-20T17:01:44+00:00"
  }
 ]
