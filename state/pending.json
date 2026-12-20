@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-20T07:01:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-20T06:04:59+00:00",
+  "reason": "region: baltic, russia · matched “Drone” · another report of a story already in the channel",
+  "repeat_of": "Exclusive: Latvia has seen more Ukrainian than Russian drone incursions, president reveals - Al Arabiya English",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Baltic States Call For Tougher Pressure On Russia After Drone Attacks On Vessels Off Romania Mena FN",
+  "tier": "news",
+  "title": "Baltic States Call For Tougher Pressure On Russia After Drone Attacks On Vessels Off Romania - Mena FN",
+  "uid": "2b0de8883db425bf",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbW02SFYwb3NsaG81bTRvRGFIdUJxU25yc0ItY2JxRmM0QTNQY1lsc2VTUUttTTg1ZTllOWhGM09nZzVhMG9ERmdiaUtaU3BPWjR5T1N6eUgycER0eGhoQVRlRzBvSFlHZWN4WWluZy1vYzdvV1dtWTJFVkhzVERfNlJsVlROSlY4TmJRTjhDRjFoYzNEX2ZKZzZtanFVcEVKcFQyZk9CNXV4OEI0Q3Y5dHNUb2JVRXhHUnJJUVE2bw?oc=5",
+  "warning": false
+ }
+]

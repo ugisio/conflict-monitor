@@ -369,13 +369,17 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "drone",
    "exclu",
    "incur",
-   "revea"
+   "press",
+   "revea",
+   "roman",
+   "tough",
+   "vesse"
   ],
   "title": "Exclusive: Latvia has seen more Ukrainian than Russian drone incursions, president reveals - Al Arabiya English",
   "ts": "2026-12-19T10:02:01+00:00"
