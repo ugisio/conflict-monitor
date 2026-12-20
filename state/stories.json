@@ -388,15 +388,33 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — eastern flank (PL/FI/NATO)",
   "stems": [
    "befor",
+   "immin",
    "intel",
    "trump",
    "warne"
   ],
   "title": "Russia could attack EU countries before Trump's presidency ends — US intelligence warned of the threat - Українські Національні Новини (УНН)",
   "ts": "2026-12-19T18:01:39+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Clash Report",
+  "stems": [
+   "forme",
+   "gener",
+   "immed",
+   "indic",
+   "infor",
+   "scale",
+   "secre",
+   "stolt"
+  ],
+  "title": "Former NATO Secretary General Jens Stoltenberg: We don't have any information indicating that there is any immediate risk of any full-scale …",
+  "ts": "2026-12-20T10:31:28+00:00"
  }
 ]
