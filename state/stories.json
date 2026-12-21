@@ -273,11 +273,15 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "LSM (Latvian public media, EN)",
   "stems": [
+   "alleg",
    "arson",
    "detai",
+   "foils",
+   "linke",
+   "sabot",
    "suspe",
    "wareh"
   ],

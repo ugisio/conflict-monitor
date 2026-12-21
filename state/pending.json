@@ -40,5 +40,26 @@
   "uid": "bdb7d56321b9091c",
   "url": "https://t.me/nexta_live/128513",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-21T20:31:19+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-21T18:24:09+00:00",
+  "reason": "region: latvia, nato, russia · hybrid incident (sabotage/arson/cyber) → WATCH · matched “Attack In Latvia” · another report of a story already in the channel",
+  "repeat_of": "Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Poland Foils Alleged Russian Sabotage Plot On NATO Soil. Two Suspects Are Also Linked To An Attack In Latvia. International Business Times",
+  "tier": "news",
+  "title": "Poland Foils Alleged Russian Sabotage Plot On NATO Soil. Two Suspects Are Also Linked To An Attack In Latvia. - International Business Times",
+  "uid": "a0b44ed5a82643e3",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4dGxjTmRTQ1VaZUpMc1hUMTF4dUFCMjM1WUcxQUtqSUNqV2UyRnZlcWJuUHd2RVFiYVFsNFhneExEOHJUd1A1OHZMa01WTzhfVC1weVZnNEhJT1JMaEg5djhWLW9qbVY2LUc3SzRUQzVaUFBQN3RZcWNvWQ?oc=5",
+  "warning": false
  }
 ]
