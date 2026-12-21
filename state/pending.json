@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-21T18:31:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-21T17:29:54+00:00",
+  "reason": "region: kaliningrad, russia · matched “Nuclear”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia, IAEA Start Interagency Nuclear Talks in Kaliningrad Military.com",
+  "tier": "news",
+  "title": "Russia, IAEA Start Interagency Nuclear Talks in Kaliningrad - Military.com",
+  "uid": "2c0190e57bc6e8e6",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFdPeldUSmJSM0tjd04yTkFocDJPQUJPVjBKanpQNmZCZ20zSUNHNWFsQ3hnYnJxM2RLamhpMU55ZFBuT1Jkc2NVN0hkdVlBalVkNTAyUUtEajFzaVlHSkhCbkRCanVmc1hjellMeWNWSndIS0xQV2JQTDR0WG9ySzgydFZDUGl0Wk5TZTJyR1IzQ0U?oc=5",
+  "warning": false
+ }
+]
