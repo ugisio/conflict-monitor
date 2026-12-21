@@ -1,19 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "LSM (Latvian public media, EN)",
-  "stems": [
-   "facto",
-   "germa",
-   "going",
-   "happe",
-   "munit"
-  ],
-  "title": "Re:Baltica: Latvian-German munitions factory is not going to happen",
-  "ts": "2026-12-18T11:01:32+00:00"
- },
- {
   "level": 2,
   "n": 1,
   "source": "Google News — eastern flank (PL/FI/NATO)",
@@ -325,5 +311,42 @@
   ],
   "title": "Ukrainian aid warehouse arsonists detained in Latvia, Poland",
   "ts": "2026-12-21T08:31:31+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "ERR News (Estonia, EN)",
+  "stems": [
+   "aircr",
+   "booms",
+   "chris",
+   "fligh",
+   "riski",
+   "sonic"
+  ],
+  "title": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
+  "ts": "2026-12-21T11:01:50+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "NEXTA Live",
+  "stems": [
+   "гдань",
+   "готов",
+   "данны",
+   "задер",
+   "поджо",
+   "подоз",
+   "польс",
+   "польш",
+   "работ",
+   "росси",
+   "склад",
+   "спецс",
+   "четыр"
+  ],
+  "title": "В Польше задержали четырёх подозреваемых в работе на российское ГРУ По данным польских спецслужб, двое из них готовили поджог склада в Гдань…",
+  "ts": "2026-12-21T11:01:50+00:00"
  }
 ]
