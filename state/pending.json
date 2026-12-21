@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-21T08:31:21+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-21T08:26:16+00:00",
+  "reason": "region: latvia · matched “arson”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lsm_en",
+  "source_name": "LSM (Latvian public media, EN)",
+  "summary": "",
+  "text": "Three people were arrested in November in connection with a criminal case investigated by the State Security Service (VDD) concerning the arson attack on the building of the Ukrainian aid association “Tavi draugi”, the VDD reported.",
+  "tier": "news",
+  "title": "Ukrainian aid warehouse arsonists detained in Latvia, Poland",
+  "uid": "870e416c77a7b34e",
+  "url": "https://eng.lsm.lv/article/society/crime/21.12.2026-ukrainian-aid-warehouse-arsonists-detained-in-latvia-poland.a677049/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "warning": false
+ }
+]
