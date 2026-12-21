@@ -82,5 +82,26 @@
   "uid": "80f785fe871927ad",
   "url": "https://t.me/nexta_live/128488",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-21T12:31:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-21T12:12:58+00:00",
+  "reason": "region: rīga · matched “Town Hall (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lsm_en",
+  "source_name": "LSM (Latvian public media, EN)",
+  "summary": "",
+  "text": "On 21 December, from 6.00 pm to 8.30 pm, everyone is invited to Bluķa vakars (log-hauling) in Rīga’s Town Hall Square. Several bonfires will be lit in the square, and there will be an opportunity to warm up with herbal tea and take part in group games.",
+  "tier": "news",
+  "title": "Solstice log-hauling event takes place Monday evening in Rīga",
+  "uid": "8be83936988a61ec",
+  "url": "https://eng.lsm.lv/article/culture/culture/21.12.2026-solstice-log-hauling-event-takes-place-monday-evening-in-riga.a677111/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+  "warning": false
  }
 ]
