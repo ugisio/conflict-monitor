@@ -61,5 +61,26 @@
   "uid": "4e9e4c24c9919b3a",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZERINGFfX1F1YjhkYTQ0eXlvbm9NVFpuY09ybWgyRjhiLTU1dmROUTB6VWYtMWljYlBTUVBCQm5IQWcwVzE4LTU3UHJHVDdYWnI2NUM5WXJrUlBHVmJkeWR0eVFWa3htN2F6alJGMU1NNlg1dC1JWDNmdU01SEdTMm12OUdGWXNnQlZGSEFMck9yaVVSNzVMZlZrckRfRnFVOTVWRFNrZlJnNW9GVF9tSHRR?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-22T11:31:31+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-22T11:01:00+00:00",
+  "reason": "region: estonia · matched “conscript”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "The Ministry of Defense has proposed considering lowering the minimum conscription age to 16 and extending military service obligations to women.",
+  "tier": "news",
+  "title": "Estonia's defense ministry mulling lowering age of conscription to 16",
+  "uid": "a5f3d52ed593e3fc",
+  "url": "https://news.err.ee/1610231587/estonia-s-defense-ministry-mulling-lowering-age-of-conscription-to-16",
+  "warning": false
  }
 ]
