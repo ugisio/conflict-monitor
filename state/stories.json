@@ -324,16 +324,24 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Clash Report",
   "stems": [
    "being",
+   "centr",
    "chanc",
+   "commu",
+   "coope",
+   "disin",
+   "excel",
    "fried",
    "germa",
    "hybri",
    "longe",
-   "peace"
+   "peace",
+   "strat",
+   "stren",
+   "visit"
   ],
   "title": "German Chancellor Friedrich Merz on Russian hybrid attacks: We are not at war, but we are also no longer at peace. We are being attacked, no…",
   "ts": "2026-12-22T08:01:50+00:00"
@@ -378,12 +386,14 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "artic",
+   "crash",
    "drone",
-   "easte"
+   "easte",
+   "myste"
   ],
   "title": "Drone shot down by NATO jets in eastern Latvia / Article - Latvian Public Service Media",
   "ts": "2026-12-22T12:01:42+00:00"
@@ -402,5 +412,20 @@
   ],
   "title": "Lithuania’s Seimas approves 2027 budget with 3.9% deficit and record defence spending",
   "ts": "2026-12-22T13:01:50+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "alban",
+   "commi",
+   "contr",
+   "meets",
+   "recog",
+   "troop"
+  ],
+  "title": "Defence Minister Nufi meets Albanian Troops at Ādaži Military Base in Latvia: “Recognising their contribution and commitment to NATO” - Ministria e Mbrojtjes",
+  "ts": "2026-12-22T13:31:33+00:00"
  }
 ]
