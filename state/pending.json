@@ -187,5 +187,26 @@
   "uid": "d2bd8f641d7ae084",
   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQlZkeHJya3RJNTVabEdaZExVVUVLR0hXbTlwOHNSOHpsMHhyOUlKb3ZmRVE4ajZ6X1k4bDl2dnY5dzdwdC02cDd2MnctLTFMWlNybHBTTDNWTGNIQU9LVDJsa1BBLXc0czJyQUNYVmtKdmRCTVo0T3lVcG1QVkhzWDh0ZUNpU3g3NjFtWFRZajU1UU1xS3VldEh4VThJWVI4MDBFdXRYRHkyUGZKbEFlQnA2UEFVTGhzQzk3aXY0dDljRDVFVk9GcGQ5VUhaU19VVGFLbGZMN1R0bE5zamh2MzdXSFlLQjBUd3kxSDRNdHZaUUp6RW0ySFRCVnU3WTl0?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-22T14:01:38+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-22T13:39:00+00:00",
+  "reason": "region: estonia, russia · matched “threaten”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "A dental practice that has operated in Võru town for 30 years faces possible closure after Estonia shut its eastern border crossings, preventing a dentist who had commuted from Russia for 14 years from reaching work.",
+  "tier": "news",
+  "title": "Border closures threaten Võru dental practice as businesses seek more aid",
+  "uid": "5257db495ffe6d34",
+  "url": "https://news.err.ee/1610231638/border-closures-threaten-voru-dental-practice-as-businesses-seek-more-aid",
+  "warning": false
  }
 ]
