@@ -40,5 +40,26 @@
   "uid": "2224b7b4f8ff5dea",
   "url": "https://news.err.ee/1610231395/spanish-programmer-uses-ai-to-put-together-an-estonian-voting-compass",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-22T11:02:03+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-22T10:50:35+00:00",
+  "reason": "official warning about Russia / NATO · matched “Escalat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russian Intelligence Chief Escalates Threats Against NATO and Europe - Oj Odessa Journal",
+  "tier": "news",
+  "title": "Russian Intelligence Chief Escalates Threats Against NATO and Europe - Oj - Odessa Journal",
+  "uid": "4e9e4c24c9919b3a",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZERINGFfX1F1YjhkYTQ0eXlvbm9NVFpuY09ybWgyRjhiLTU1dmROUTB6VWYtMWljYlBTUVBCQm5IQWcwVzE4LTU3UHJHVDdYWnI2NUM5WXJrUlBHVmJkeWR0eVFWa3htN2F6alJGMU1NNlg1dC1JWDNmdU01SEdTMm12OUdGWXNnQlZGSEFMck9yaVVSNzVMZlZrckRfRnFVOTVWRFNrZlJnNW9GVF9tSHRR?oc=5",
+  "warning": true
  }
 ]
