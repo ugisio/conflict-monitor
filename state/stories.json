@@ -273,14 +273,17 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "LSM (Latvian public media, EN)",
   "stems": [
    "alleg",
    "arson",
    "detai",
    "foils",
+   "intel",
    "linke",
+   "links",
+   "organ",
    "sabot",
    "suspe",
    "wareh"
@@ -380,5 +383,17 @@
   ],
   "title": "Russia, IAEA Start Interagency Nuclear Talks in Kaliningrad - Military.com",
   "ts": "2026-12-21T18:31:38+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "along",
+   "minef",
+   "prepa"
+  ],
+  "title": "Threat from Russia: Poland prepares minefields along border with Kaliningrad region - Цензор.НЕТ",
+  "ts": "2026-12-22T03:01:49+00:00"
  }
 ]
