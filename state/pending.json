@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-22T22:31:20+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-22T20:14:32+00:00",
+  "reason": "",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_tallinn",
+  "source_name": "US Embassy Tallinn alerts",
+  "summary": "",
+  "text": "U.S. Ambassador Pipko Visits American Troops at Camp Reedo for the Holidays U.S. Embassy in Estonia (.gov)",
+  "tier": "official",
+  "title": "U.S. Ambassador Pipko Visits American Troops at Camp Reedo for the Holidays - U.S. Embassy in Estonia (.gov)",
+  "uid": "349b3adbbae7b0ee",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmE0TGNGZjcyNDc2X1ZBbGlXVTJrNm1oTDRSRy1JdzVEWGt1TUh6emV0M2E2elZTdzZ6Y2ZkNnFzNWdKXzNrTDZEZWxKaFd6TzBPQmZZWmxEWm9WUmQyQi14SXd3VkU2N2JYaXlZanNVS2NKazd2Q3BaZS1hMWxaV0wzMkpaQWlWWTRMQ3d3SmtTQTlFZFBNTmpiWVU2WTF2QVE?oc=5",
+  "warning": false
+ }
+]
