@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-22T08:01:43+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-22T07:35:23+00:00",
+  "reason": "official warning about Russia / NATO · matched “hybrid attack”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "German Chancellor Friedrich Merz on Russian hybrid attacks: We are not at war, but we are also no longer at peace. We are being attacked, not physically. The massive attacks on our data networks, the massive attacks on our power grids.",
+  "tier": "osint",
+  "title": "German Chancellor Friedrich Merz on Russian hybrid attacks: We are not at war, but we are also no longer at peace. We are being attacked, no…",
+  "uid": "b09374f4e772c955",
+  "url": "https://t.me/ClashReport/111362",
+  "warning": true
+ }
+]
