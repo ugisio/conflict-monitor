@@ -1,34 +1,5 @@
 [
  {
-  "level": 2,
-  "n": 1,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "excla",
-   "logis",
-   "movem"
-  ],
-  "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? - TWZ",
-  "ts": "2026-12-19T05:31:54+00:00"
- },
- {
-  "level": 2,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "escal",
-   "espio",
-   "faces",
-   "front",
-   "growi",
-   "hybri",
-   "sabot",
-   "strat"
-  ],
-  "title": "Estonia faces a growing Russian threat on two fronts: Military escalation and a hybrid strategy of sabotage and espionage - EL PAÍS English",
-  "ts": "2026-12-19T05:31:54+00:00"
- },
- {
   "level": 1,
   "n": 1,
   "source": "ERR News (Estonia, EN)",
