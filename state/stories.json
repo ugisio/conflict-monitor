@@ -1,51 +1,6 @@
 [
  {
   "level": 2,
-  "n": 1,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "alarm",
-   "corri",
-   "manoe",
-   "putin",
-   "raise",
-   "vulne"
-  ],
-  "title": "Putin’s military manoeuvres raise alarm over NATO’s vulnerable Suwałki corridor - London Business News",
-  "ts": "2026-12-19T17:01:36+00:00"
- },
- {
-  "level": 2,
-  "n": 2,
-  "source": "ASTRA",
-  "stems": [
-   "возгл",
-   "войну",
-   "втяну",
-   "демок",
-   "ирано",
-   "итога",
-   "котор",
-   "летне",
-   "пожал",
-   "прекр",
-   "проти",
-   "путин",
-   "рассл",
-   "сенат",
-   "собир",
-   "стран",
-   "студе",
-   "телеф",
-   "трамп",
-   "уголо",
-   "январ"
-  ],
-  "title": "Демократы в Сенате США собираются расследовать, как Трамп втянул страну в войну с Ираном Сенатор-демократ Крис Кунс, который в январе возгла…",
-  "ts": "2026-12-19T17:01:36+00:00"
- },
- {
-  "level": 2,
   "n": 2,
   "source": "Google News — eastern flank (PL/FI/NATO)",
   "stems": [
