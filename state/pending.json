@@ -103,5 +103,26 @@
   "uid": "a59585be5f74354e",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHF6WFpSbDM3TmNRSG16alNsYURwRHQ3a1RPM3ZGMmtTVnNpcGtfRkRjZ1JkaTN5bzBaY2FkSEM5U1NpX1BwZVF1Sm5Cd0lIMmxURUNtMWJodzkyU3dpU2pYTlhHYVJfNlZndDFHbXVSTWwySEdWc0RFRFNEYmdYZEVOQkJyWHRXNllwb2tpRnhHTk5qUVJXNkUtNDQ1djF5QUNfWXdsQ1NzWHhtT1E?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-22T13:01:36+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-22T12:14:00+00:00",
+  "reason": "region: lithuania · matched “defence spending”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuania’s parliament on Tuesday approved the 2027 state budget, providing for defence spending of 5% of gross domestic product while projecting a government deficit above the European Union’s 3% limit and a further increase in public debt.",
+  "tier": "news",
+  "title": "Lithuania’s Seimas approves 2027 budget with 3.9% deficit and record defence spending",
+  "uid": "be68814c8216c80b",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3152299/lithuania-s-seimas-approves-2027-budget-with-3-9-deficit-and-record-defence-spending",
+  "warning": false
  }
 ]
