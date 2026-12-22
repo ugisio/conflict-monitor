@@ -19,5 +19,26 @@
   "uid": "b09374f4e772c955",
   "url": "https://t.me/ClashReport/111362",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-22T08:31:23+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-22T08:10:00+00:00",
+  "reason": "region: estonia · matched “voting”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Estonians have used voting compasses to help choose parties for 15 years. But the first tool for March's Riigikogu elections was created by a Spaniard who speaks no Estonian.",
+  "tier": "news",
+  "title": "Spanish programmer uses AI to put together an Estonian voting compass",
+  "uid": "2224b7b4f8ff5dea",
+  "url": "https://news.err.ee/1610231395/spanish-programmer-uses-ai-to-put-together-an-estonian-voting-compass",
+  "warning": false
  }
 ]

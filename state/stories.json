@@ -1,18 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "consu",
-   "honor",
-   "odesa",
-   "opens"
-  ],
-  "title": "Estonia opens Honorary Consulate in Ukraine's Odesa",
-  "ts": "2026-12-19T08:31:31+00:00"
- },
- {
   "level": 2,
   "n": 3,
   "source": "Google News — NATO & the Baltics",
@@ -382,5 +369,19 @@
   ],
   "title": "German Chancellor Friedrich Merz on Russian hybrid attacks: We are not at war, but we are also no longer at peace. We are being attacked, no…",
   "ts": "2026-12-22T08:01:50+00:00"
+ },
+ {
+  "level": 1,
+  "n": 1,
+  "source": "ERR News (Estonia, EN)",
+  "stems": [
+   "compa",
+   "progr",
+   "spani",
+   "toget",
+   "votin"
+  ],
+  "title": "Spanish programmer uses AI to put together an Estonian voting compass",
+  "ts": "2026-12-22T08:31:31+00:00"
  }
 ]
