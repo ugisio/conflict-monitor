@@ -1,27 +1,6 @@
 [
  {
   "level": 2,
-  "n": 2,
-  "source": "Google News — NATO & the Baltics",
-  "stems": [
-   "allie",
-   "artic",
-   "fight",
-   "insid",
-   "invad",
-   "roman",
-   "shift",
-   "strik",
-   "terri",
-   "tresh",
-   "trigg",
-   "wheth"
-  ],
-  "title": "CIA Warns Russia Could Invade NATO Territory to Test Whether Allies Will Fight Back - UNITED24 Media",
-  "ts": "2026-12-20T11:31:56+00:00"
- },
- {
-  "level": 2,
   "n": 1,
   "source": "Google News — NATO & the Baltics",
   "stems": [
