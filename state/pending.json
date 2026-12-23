@@ -103,5 +103,26 @@
   "uid": "b80ed048dba44ee9",
   "url": "https://t.me/ClashReport/111555",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-23T13:31:29+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-23T13:04:47+00:00",
+  "reason": "official warning about Russia / NATO · matched “provocat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "French Foreign Minister Jean-Noël Barrot: Faced with Russia's repeated provocations, we must above all avoid being drawn into precisely what Vladimir Putin wants: escalation. We must remain calm, demonstrate firmness and, above all, demonstrate European solidarity, because ultimately, what Vladimir Putin is trying to undermine is our unity. Together we are strong. Taken individually, we are somewhat less so.",
+  "tier": "osint",
+  "title": "French Foreign Minister Jean-Noël Barrot: Faced with Russia's repeated provocations, we must above all avoid being drawn into precisely what…",
+  "uid": "887a3fdd7f881a44",
+  "url": "https://t.me/ClashReport/111563",
+  "warning": true
  }
 ]
