@@ -40,5 +40,26 @@
   "uid": "0d10bded2db75558",
   "url": "https://embassies.gov.il/riga/en/announcements/embassy-israel-latvia-pleased-offer-students-opportunity-gain-professional-experience",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-23T11:31:29+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-23T11:13:46+00:00",
+  "reason": "official warning about Russia / NATO · matched “Sabotage”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_official_warnings",
+  "source_name": "Google News — official warnings",
+  "summary": "",
+  "text": "Rutte Warns of Putin’s ‘Trap’ as Russian Sabotage Threatens Europe Kyiv Post",
+  "tier": "news",
+  "title": "Rutte Warns of Putin’s ‘Trap’ as Russian Sabotage Threatens Europe - Kyiv Post",
+  "uid": "93406059e65a9e58",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOejY3NWpjcjJqYjdFSjBydGlqWVBjcUVpdkhrY3NBZmVvRV9KRXJXWGI1bHhvdVhkcDFGTWxoRU5Cc2lTLUJzcjZSZw?oc=5",
+  "warning": true
  }
 ]

@@ -319,5 +319,17 @@
   ],
   "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
   "ts": "2026-12-23T08:01:43+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — official warnings",
+  "stems": [
+   "putin",
+   "rutte",
+   "sabot"
+  ],
+  "title": "Rutte Warns of Putin’s ‘Trap’ as Russian Sabotage Threatens Europe - Kyiv Post",
+  "ts": "2026-12-23T11:31:38+00:00"
  }
 ]
