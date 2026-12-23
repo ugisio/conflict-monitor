@@ -166,5 +166,26 @@
   "uid": "fd83a72b70d894b3",
   "url": "https://t.me/nexta_live/128597",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-23T15:31:29+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-23T15:00:00+00:00",
+  "reason": "region: baltic, kaliningrad, russia · matched “nuclear (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "The flights, warnings and nuclear talk are real, but an army ready to attack Europe is not there, writes Daria Žukauskaitė (Zhukauskaite, a research associate at the Baltic International Security Centre (BISC).",
+  "tier": "news",
+  "title": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
+  "uid": "359be0ad8f84a1d2",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3153177/russia-is-baring-its-teeth-over-kaliningrad-don-t-mistake-that-for-a-bite-opinion",
+  "warning": false
  }
 ]
