@@ -145,5 +145,26 @@
   "uid": "9eb427d522f1063a",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDZTYVV6Q1BCM0VZX1VVSmRaQzBhUnJIV05LYXZ2aERjbmpXTm10dWVRSVdaNkRla19wby0yWXJYNnBiY2Y5Qm1GRHFzOTY3eFY1N1NVV1hESTRVTnpsR1pvdVdudU93dmwwRm5fdWI1OEQzV0s0ODJIeENGVC1VbUd0SE5FRVJpd0YxSGZiWGt1WlFHQkJzUUNzWmFpb1JhNEw4YzJLYjRVdTVzemdRbHVqVzNWTnFrdzRxaTctNEZLWnh3MVE?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-23T14:31:33+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-23T14:03:27+00:00",
+  "reason": "region: балти, росси · matched “ракету по Петербургу запустили с территории Финляндии или стран Балти” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "Z-военкоры намекают, что ракету по Петербургу запустили с территории Финляндии или стран Балтии? «Ракета была зафиксирована и сбита в районе Ладожского озера. Вопрос в студию — откуда противник бил по второй столице России?» — недоумевает военный корреспондент Сладков. Напомним, сегодня впервые с начала войны над Ленобластью была сбита ракета.",
+  "tier": "osint",
+  "title": "Z-военкоры намекают, что ракету по Петербургу запустили с территории Финляндии или стран Балтии? «Ракета была зафиксирована и сбита в районе…",
+  "uid": "fd83a72b70d894b3",
+  "url": "https://t.me/nexta_live/128597",
+  "warning": false
  }
 ]
