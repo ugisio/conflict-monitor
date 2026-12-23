@@ -82,5 +82,26 @@
   "uid": "15ff000be36c6a7f",
   "url": "https://t.me/nexta_live/128590",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-23T13:01:56+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-23T12:39:01+00:00",
+  "reason": "official warning about Russia / NATO · matched “sabotage (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Western intelligence agencies warn that Russia’s hybrid campaign against Europe will intensify in 2027, with the GRU shifting towards more sophisticated sabotage operations and recruiting more capable proxy agents. Moscow is increasingly targeting facilities linked to Ukraine’s defense industry, including drone manufacturers, military supply chains and explosives suppliers. European governments are strengthening their intelligence capabilities to counter the threat while seeking to avoid a wider military confrontation with Russia. Source: WaPo",
+  "tier": "osint",
+  "title": "Western intelligence agencies warn that Russia’s hybrid campaign against Europe will intensify in 2027, with the GRU shifting towards more s…",
+  "uid": "b80ed048dba44ee9",
+  "url": "https://t.me/ClashReport/111555",
+  "warning": true
  }
 ]
