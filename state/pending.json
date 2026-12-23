@@ -61,5 +61,26 @@
   "uid": "f3848435452544ff",
   "url": "https://t.me/ClashReport/111585",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-23T22:31:30+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-23T20:50:00+00:00",
+  "reason": "region: eastern flank, nato, russia · matched “spy”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Poland intercepts Russian spy plane surveying NATO's eastern flank RBC-Ukraine",
+  "tier": "news",
+  "title": "Poland intercepts Russian spy plane surveying NATO's eastern flank - RBC-Ukraine",
+  "uid": "65237ca44934c0eb",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekFNaURzWE1QTU1MTG9iQ0s1aHZPMTlEazlmQlVtNGdrV0xjZ0c4OUFZdTYydXBOVUxVakQ1UVVhNmltTDZiVUZqeUg2aGJoUXJfSzNCZW5MR1N6LXp4c05lYVlKcE41SzhqSzBERUJzaWtkdUNkU2lJbnp0NEdIY0xiems2UlJUaldxSVpMdGNpd3pjS295Rg?oc=5",
+  "warning": false
  }
 ]
