@@ -19,5 +19,26 @@
   "uid": "85ce374bad5e4011",
   "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-23T11:01:28+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-23T00:00:00+00:00",
+  "reason": "",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "israel_emb_riga",
+  "source_name": "Israeli Embassy Riga announcements",
+  "summary": "",
+  "text": "",
+  "tier": "official",
+  "title": "The Embassy of Israel to Latvia is pleased to offer students the opportunity to gain professional experience through our internship program.",
+  "uid": "0d10bded2db75558",
+  "url": "https://embassies.gov.il/riga/en/announcements/embassy-israel-latvia-pleased-offer-students-opportunity-gain-professional-experience",
+  "warning": false
  }
 ]

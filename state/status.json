@@ -5,56 +5,56 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:17+00:00",
-   "last_run": "2026-12-23T10:31:17+00:00",
+   "last_ok": "2026-12-23T11:01:26+00:00",
+   "last_run": "2026-12-23T11:01:26+00:00",
    "ok": true
   },
   "err_en": {
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://news.err.ee/rss",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 50,
-   "last_ok": "2026-12-23T10:01:39+00:00",
-   "last_run": "2026-12-23T10:31:28+00:00",
-   "ok": false
+   "last_ok": "2026-12-23T11:01:35+00:00",
+   "last_run": "2026-12-23T11:01:35+00:00",
+   "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:16+00:00",
-   "last_run": "2026-12-23T10:31:16+00:00",
+   "last_ok": "2026-12-23T11:01:25+00:00",
+   "last_run": "2026-12-23T11:01:25+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:15+00:00",
-   "last_run": "2026-12-23T10:31:15+00:00",
+   "last_ok": "2026-12-23T11:01:25+00:00",
+   "last_run": "2026-12-23T11:01:25+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:16+00:00",
-   "last_run": "2026-12-23T10:31:16+00:00",
+   "last_ok": "2026-12-23T11:01:25+00:00",
+   "last_run": "2026-12-23T11:01:25+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.auswaertiges-amt.de/.enodia/challenge?redirect=%2Fde%2Fservice%2Flaender%2Flettland-node%2Flettlandsicherheit%2F206932",
-   "fail_streak": 95,
+   "fail_streak": 96,
    "items_last": 0,
    "last_ok": "2026-12-21T14:31:18+00:00",
-   "last_run": "2026-12-23T10:31:18+00:00",
+   "last_run": "2026-12-23T11:01:26+00:00",
    "ok": false
   },
   "gnews_airspace": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:01:38+00:00",
-   "last_run": "2026-12-23T10:01:38+00:00",
+   "last_ok": "2026-12-23T11:01:35+00:00",
+   "last_run": "2026-12-23T11:01:35+00:00",
    "ok": true
   },
   "gnews_embassy": {
@@ -74,36 +74,36 @@
    "ok": false
   },
   "gnews_israel_nsc": {
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Israel+%22National+Security+Council%22+(%22travel+warning%22+OR+%22travel+warnings%22+OR+%22threat+level%22",
+   "fail_streak": 1,
+   "items_last": 0,
+   "last_ok": "2026-12-23T10:01:27+00:00",
+   "last_run": "2026-12-23T11:01:27+00:00",
+   "ok": false
+  },
+  "gnews_israel_region": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:01:27+00:00",
-   "last_run": "2026-12-23T10:01:27+00:00",
+   "last_ok": "2026-12-23T11:01:33+00:00",
+   "last_run": "2026-12-23T11:01:33+00:00",
    "ok": true
-  },
-  "gnews_israel_region": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Israeli+embassy%22+OR+%22Israel's+embassy%22+OR+%22embassy+of+Israel%22+OR+%22Israeli+National+Security",
-   "fail_streak": 4,
-   "items_last": 0,
-   "last_ok": "2026-12-23T05:01:32+00:00",
-   "last_run": "2026-12-23T09:01:29+00:00",
-   "ok": false
   },
   "gnews_latvia_security": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 11,
-   "last_ok": "2026-12-23T10:01:41+00:00",
-   "last_run": "2026-12-23T10:01:41+00:00",
+   "items_last": 10,
+   "last_ok": "2026-12-23T11:01:36+00:00",
+   "last_run": "2026-12-23T11:01:36+00:00",
    "ok": true
   },
   "gnews_nato": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NATO+(Baltic+OR+Latvia+OR+Estonia+OR+Lithuania+OR+%22eastern+flank%22+OR+%22Article+4%22+OR+%22Article+5%22",
+   "fail_streak": 1,
    "items_last": 18,
    "last_ok": "2026-12-23T10:01:42+00:00",
-   "last_run": "2026-12-23T10:01:42+00:00",
-   "ok": true
+   "last_run": "2026-12-23T11:01:36+00:00",
+   "ok": false
   },
   "gnews_official_warnings": {
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Russia%20%28%22defence%20chief%22%20OR%20%22chief%20of%20defence%22%20OR%20%22defence%20minister%22%20OR%20",
@@ -117,176 +117,176 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-23T10:31:23+00:00",
-   "last_run": "2026-12-23T10:31:23+00:00",
+   "last_ok": "2026-12-23T11:01:30+00:00",
+   "last_run": "2026-12-23T11:01:30+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-23T10:31:24+00:00",
-   "last_run": "2026-12-23T10:31:24+00:00",
+   "last_ok": "2026-12-23T11:01:31+00:00",
+   "last_run": "2026-12-23T11:01:31+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-23T10:31:21+00:00",
-   "last_run": "2026-12-23T10:31:21+00:00",
+   "last_ok": "2026-12-23T11:01:29+00:00",
+   "last_run": "2026-12-23T11:01:29+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-23T10:31:26+00:00",
-   "last_run": "2026-12-23T10:31:26+00:00",
+   "last_ok": "2026-12-23T11:01:32+00:00",
+   "last_run": "2026-12-23T11:01:32+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 4,
-   "last_ok": "2026-12-23T10:31:20+00:00",
-   "last_run": "2026-12-23T10:31:20+00:00",
+   "items_last": 5,
+   "last_ok": "2026-12-23T11:01:28+00:00",
+   "last_run": "2026-12-23T11:01:28+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 21,
-   "last_ok": "2026-12-23T10:31:29+00:00",
-   "last_run": "2026-12-23T10:31:29+00:00",
+   "last_ok": "2026-12-23T11:01:35+00:00",
+   "last_run": "2026-12-23T11:01:35+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 39,
-   "last_ok": "2026-12-23T10:31:28+00:00",
-   "last_run": "2026-12-23T10:31:28+00:00",
+   "last_ok": "2026-12-23T11:01:35+00:00",
+   "last_run": "2026-12-23T11:01:35+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:38+00:00",
-   "last_run": "2026-12-23T10:31:38+00:00",
+   "last_ok": "2026-12-23T11:01:43+00:00",
+   "last_run": "2026-12-23T11:01:43+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-23T10:31:34+00:00",
-   "last_run": "2026-12-23T10:31:34+00:00",
+   "last_ok": "2026-12-23T11:01:39+00:00",
+   "last_run": "2026-12-23T11:01:39+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-23T10:31:31+00:00",
-   "last_run": "2026-12-23T10:31:31+00:00",
+   "last_ok": "2026-12-23T11:01:37+00:00",
+   "last_run": "2026-12-23T11:01:37+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 6,
-   "last_ok": "2026-12-23T10:31:31+00:00",
-   "last_run": "2026-12-23T10:31:31+00:00",
+   "last_ok": "2026-12-23T11:01:37+00:00",
+   "last_run": "2026-12-23T11:01:37+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 12,
-   "last_ok": "2026-12-23T10:31:33+00:00",
-   "last_run": "2026-12-23T10:31:33+00:00",
+   "last_ok": "2026-12-23T11:01:39+00:00",
+   "last_run": "2026-12-23T11:01:39+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-23T10:31:32+00:00",
-   "last_run": "2026-12-23T10:31:32+00:00",
+   "last_ok": "2026-12-23T11:01:38+00:00",
+   "last_run": "2026-12-23T11:01:38+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 15,
-   "last_ok": "2026-12-23T10:31:35+00:00",
-   "last_run": "2026-12-23T10:31:35+00:00",
+   "items_last": 16,
+   "last_ok": "2026-12-23T11:01:40+00:00",
+   "last_run": "2026-12-23T11:01:40+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 11,
-   "last_ok": "2026-12-23T10:31:36+00:00",
-   "last_run": "2026-12-23T10:31:36+00:00",
+   "last_ok": "2026-12-23T11:01:41+00:00",
+   "last_run": "2026-12-23T11:01:41+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:27+00:00",
-   "last_run": "2026-12-23T10:31:27+00:00",
+   "last_ok": "2026-12-23T11:01:34+00:00",
+   "last_run": "2026-12-23T11:01:34+00:00",
    "ok": true
   },
   "us_embassy_riga": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:lv.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
-   "fail_streak": 1,
-   "items_last": 0,
-   "last_ok": "2026-12-23T10:01:23+00:00",
-   "last_run": "2026-12-23T10:31:14+00:00",
-   "ok": false
-  },
-  "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:26+00:00",
-   "last_run": "2026-12-23T10:31:26+00:00",
+   "last_ok": "2026-12-23T11:01:24+00:00",
+   "last_run": "2026-12-23T11:01:24+00:00",
    "ok": true
+  },
+  "us_embassy_tallinn": {
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:ee.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "fail_streak": 1,
+   "items_last": 0,
+   "last_ok": "2026-12-23T10:31:26+00:00",
+   "last_run": "2026-12-23T11:01:33+00:00",
+   "ok": false
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:26+00:00",
-   "last_run": "2026-12-23T10:31:26+00:00",
+   "last_ok": "2026-12-23T11:01:33+00:00",
+   "last_run": "2026-12-23T11:01:33+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:27+00:00",
-   "last_run": "2026-12-23T10:31:27+00:00",
+   "last_ok": "2026-12-23T11:01:34+00:00",
+   "last_run": "2026-12-23T11:01:34+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:13+00:00",
-   "last_run": "2026-12-23T10:31:13+00:00",
+   "last_ok": "2026-12-23T11:01:24+00:00",
+   "last_run": "2026-12-23T11:01:24+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-23T10:31:14+00:00",
-   "last_run": "2026-12-23T10:31:14+00:00",
+   "last_ok": "2026-12-23T11:01:24+00:00",
+   "last_run": "2026-12-23T11:01:24+00:00",
    "ok": true
   }
  },
@@ -1474,8 +1474,18 @@
    "title_key": "microsoft vulnerability affected lithuanian defence ministry military servers",
    "ts": "2026-12-23T08:01:43+00:00",
    "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers"
+  },
+  {
+   "level": 1,
+   "raw_level": 1,
+   "reason": "",
+   "source": "Israeli Embassy Riga announcements",
+   "title": "The Embassy of Israel to Latvia is pleased to offer students the opportunity to gain professional experience through our internship program.",
+   "title_key": "embassy israel latvia pleased offer students opportunity gain",
+   "ts": "2026-12-23T11:01:43+00:00",
+   "url": "https://embassies.gov.il/riga/en/announcements/embassy-israel-latvia-pleased-offer-students-opportunity-gain-professional-experience"
   }
  ],
- "runs": 4402,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Border closures threaten Võru dental practice as businesses seek more aid\n<a href=\"https://news.err.ee/1610231638/border-closures-threaten-voru-dental-practice-as-businesses-seek-more-aid\">ERR News (Estonia, EN)</a> · Tue 22 Dec 16:01 · at L2 since Sun 20 Dec 13:31 (12 items at this level in 72 h)\n<b>Why L2:</b> region: estonia, russia · matched “threaten”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Wed 23 Dec 12:31 · sources OK 30/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 4403,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Border closures threaten Võru dental practice as businesses seek more aid\n<a href=\"https://news.err.ee/1610231638/border-closures-threaten-voru-dental-practice-as-businesses-seek-more-aid\">ERR News (Estonia, EN)</a> · Tue 22 Dec 16:01 · at L2 since Sun 20 Dec 13:31 (12 items at this level in 72 h)\n<b>Why L2:</b> region: estonia, russia · matched “threaten”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Wed 23 Dec 13:01 · sources OK 30/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
