@@ -301,12 +301,19 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — official warnings",
   "stems": [
+   "artic",
+   "black",
+   "exper",
+   "front",
+   "group",
+   "proba",
    "putin",
    "rutte",
-   "sabot"
+   "sabot",
+   "sugge"
   ],
   "title": "Rutte Warns of Putin’s ‘Trap’ as Russian Sabotage Threatens Europe - Kyiv Post",
   "ts": "2026-12-23T11:31:38+00:00"
