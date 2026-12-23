@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-23T08:01:36+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-23T07:25:00+00:00",
+  "reason": "region: lithuania · matched “Defence Ministry”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuania’s Defence Ministry and military servers, including those handling employees’ email accounts, were affected by cyber incidents linked to a global Microsoft vulnerability last week, Defence Minister Robertas Kaunas confirmed Tuesday.",
+  "tier": "news",
+  "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
+  "uid": "85ce374bad5e4011",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3153075/microsoft-vulnerability-affected-lithuanian-defence-ministry-and-military-servers",
+  "warning": false
+ }
+]
