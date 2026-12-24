@@ -1,20 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "aircr",
-   "booms",
-   "chris",
-   "fligh",
-   "riski",
-   "sonic"
-  ],
-  "title": "NATO aircrews plan Christmas week flights in Estonia, risking sonic booms",
-  "ts": "2026-12-21T11:01:50+00:00"
- },
- {
   "level": 2,
   "n": 6,
   "source": "NEXTA Live",
