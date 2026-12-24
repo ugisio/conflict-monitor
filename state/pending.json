@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-24T12:01:45+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-24T10:31:11+00:00",
+  "reason": "region: baltic · matched “sabotage”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot Nacionale",
+  "tier": "news",
+  "title": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot - Nacionale",
+  "uid": "4a46bdc9ddae2972",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmc2eGR4bmN6WXpKR1Bsb0R4Q2dEVmRlTElsbFRrUnRCVTVmZlJidVBQMGt5ZTlLaFU2Y0hRbG9Rd2ZERzI2YXhCNkdQMElqbWtOdXJzU1FzS0w4aXoyYTZOOElfRzNEOUtMTnk0RnR1ODMxRVlWRHUyQUd0cDBld0VCXzl0RFh5THRtWWlvQmg2ZHhNcWJzRlBwWkEtRFBRSU80c184emNWT1R2?oc=5",
+  "warning": false
+ }
+]
