@@ -418,13 +418,17 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — Latvia security",
   "stems": [
    "cable",
+   "fleet",
    "foile",
    "sabot",
-   "tanke"
+   "shado",
+   "suspe",
+   "tanke",
+   "thwar"
   ],
   "title": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot - Nacionale",
   "ts": "2026-12-24T12:01:55+00:00"
