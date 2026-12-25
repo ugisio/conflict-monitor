@@ -1,17 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "ERR News (Estonia, EN)",
-  "stems": [
-   "consc",
-   "lower",
-   "mulli"
-  ],
-  "title": "Estonia's defense ministry mulling lowering age of conscription to 16",
-  "ts": "2026-12-22T11:31:44+00:00"
- },
- {
   "level": 2,
   "n": 2,
   "source": "Google News — NATO & the Baltics",
@@ -311,15 +299,19 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "admir",
    "artic",
    "asses",
    "condi",
+   "drone",
    "expla",
+   "fight",
    "invok",
+   "north",
+   "shoot",
    "under"
   ],
   "title": "NATO admiral assesses threat of russian attack and explains under what conditions Article 5 could be invoked - Ukranews",
