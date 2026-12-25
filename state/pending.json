@@ -82,5 +82,26 @@
   "uid": "d752bc0395575ea2",
   "url": "https://t.me/meduzalive/152432",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-25T17:01:32+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-25T16:48:00+00:00",
+  "reason": "region: latvia · matched “drone” · another report of a story already in the channel",
+  "repeat_of": "NATO admiral assesses threat of russian attack and explains under what conditions Article 5 could be invoked - Ukranews",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia to expand military drone fleet with Ukrainian expertise Цензор.НЕТ",
+  "tier": "news",
+  "title": "Latvia to expand military drone fleet with Ukrainian expertise - Цензор.НЕТ",
+  "uid": "1495e57c6b92117d",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHlmSG1uLW9ObHA4al9qdGQ4eWdNdnJIOWs5VGMwMFJxSWFCNUl5clNKcVJ4NFF5YkxvU2JTeVlVWHlFUXFvZGNkRWN3REpWbTRWN3pCQ01HZnFpeDNNcTlqcmUxTVJ0MXIxcVQyb2o3dkNaek9NRXZaM0thVmM2b0VpaFJhSktNM0dYZ2g4c3cwcGRkUFhJREZBQ3N5OWpjaUI3UFRkLVNlLWR4WWcwQnZQallDSnUtSDhTeTU1S3lSSnB4d19j?oc=5",
+  "warning": false
  }
 ]
