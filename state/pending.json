@@ -61,5 +61,26 @@
   "uid": "b286d61308e6e87f",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa29TZTdWQTgycTNFVnZMXzAzVTFEZHc0cDNTcVVScHpCTC1MM1ZESjBORHItR09TWHBOUlpuTzg3YUFWU29sZXBrTWw1cHNocEVnYjVEdE9JZ1p4Z0hfaEFCVWVCWmpKd0FvUjRKSGZBckthR0d5Z0RrVUJnZlVOVEhBYUpqTC0ycE5HRnBpNTgxZF8zUmV2YjhGMXF6WU1NWWJnbGd1REZybThoTXNmVGxWQXpMZw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-25T16:31:25+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent Russian media based in Riga",
+  "posted": true,
+  "published": "2026-12-25T16:23:05+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_meduza",
+  "source_name": "Meduza",
+  "summary": "",
+  "text": "В ВВС Финляндии заявили, что впервые со времен Второй мировой войны сбили вражеский объект. Это оказалась российская ракета Президент Финляндии Александр Стубб заявил, что объект, сбитый над территорией страны 23 декабря, с высокой долей вероятностью был…",
+  "tier": "osint",
+  "title": "В ВВС Финляндии заявили, что впервые со времен Второй мировой войны сбили вражеский объект. Это оказалась российская ракета Президент Финлян…",
+  "uid": "d752bc0395575ea2",
+  "url": "https://t.me/meduzalive/152432",
+  "warning": true
  }
 ]
