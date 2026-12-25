@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-25T19:01:31+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-24T16:33:50+00:00",
+  "reason": "region: latvia, latvian · planning/hypothetical wording, softened · matched “state of emergency” · another report of a story already in the channel",
+  "repeat_of": "NATO admiral assesses threat of russian attack and explains under what conditions Article 5 could be invoked - Ukranews",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Proposal to declare state of emergency in Latvia's border area / Article Latvian Public Service Media",
+  "tier": "news",
+  "title": "Proposal to declare state of emergency in Latvia's border area / Article - Latvian Public Service Media",
+  "uid": "fc4c8393577d19e7",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVRVV1RIRDZhYmtSRm9Od0U2eVc0TkNUUlg3elhFS1J1M1lBcDlpcm1XREYwVDhvclFhS0hBQlIySUZTdlN0MzJiLUhOUFJxaWo3SUlNTmJuRVRnRTJjRTlLNDRmdnlQSVdrQmVuV1FURzFXODYxZmJGRFdtblEzUkhpbkFBQkxNNFhiaU1rYnh6VXkyci1jTUFUUVUyQ2MxOUYxaXU5TjBnbWxLRU9IOGNvdzF2Nk5uSmtkZk84d016Zw?oc=5",
+  "warning": false
+ }
+]

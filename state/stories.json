@@ -242,7 +242,7 @@
  },
  {
   "level": 2,
-  "n": 6,
+  "n": 7,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "activ",
@@ -252,8 +252,10 @@
    "beyon",
    "condi",
    "conve",
+   "decla",
    "downs",
    "drone",
+   "emerg",
    "ender",
    "expan",
    "exper",
@@ -266,6 +268,7 @@
    "invok",
    "missi",
    "north",
+   "propo",
    "serio",
    "shoot",
    "situa",
