@@ -282,15 +282,20 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
    "agenc",
+   "airsp",
    "anado",
    "decis",
+   "leade",
+   "nordi",
    "respo",
    "restr",
-   "trans"
+   "suppo",
+   "trans",
+   "viola"
   ],
   "title": "Russia threatens Lithuania with response over restrictions on transit to Kaliningrad — Anadolu Agency - UA.NEWS",
   "ts": "2026-12-25T03:31:28+00:00"
