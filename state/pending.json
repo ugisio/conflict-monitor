@@ -40,5 +40,26 @@
   "uid": "b610232af1d1fea9",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTXJ1eWxEVFJEMzF2MEpiQ3NYeGMtM3BIVW1FTjRCQTVmY2s0VHNWcHcwdmFlRVhmcThodzAta0YwcC12c2pjUXk0UjltV1JWYXBpbGUzWGdsdTBrdlV3c0JkR1dpQ0M4cC10eFJCNnRtcVBFYkNRZjBld1YwWUhfczFGd3Z0MUVENUJtZGpNUGp0OG1kbmk1VHdFQk1DMlpkUkRWY2ZaanpVTmxyTTJCckk5aDQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-25T13:31:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-25T13:07:51+00:00",
+  "reason": "region: baltic · matched “airspace violation” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ Anadolu Ajansı",
+  "tier": "news",
+  "title": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ - Anadolu Ajansı",
+  "uid": "b286d61308e6e87f",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa29TZTdWQTgycTNFVnZMXzAzVTFEZHc0cDNTcVVScHpCTC1MM1ZESjBORHItR09TWHBOUlpuTzg3YUFWU29sZXBrTWw1cHNocEVnYjVEdE9JZ1p4Z0hfaEFCVWVCWmpKd0FvUjRKSGZBckthR0d5Z0RrVUJnZlVOVEhBYUpqTC0ycE5HRnBpNTgxZF8zUmV2YjhGMXF6WU1NWWJnbGd1REZybThoTXNmVGxWQXpMZw?oc=5",
+  "warning": false
  }
 ]
