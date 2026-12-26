@@ -145,5 +145,26 @@
   "uid": "8fd108ea13641483",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjhqczY1WWk0ckcza01uaVZuQzgyQmpCNHR0eDNIWlBMRW40N0NFVTVvR050UlpEZm1Zd2poT29fV0dnZ1IxbGdqaXFWRTBEa2ZjeHRkdk1CaFhzWjBkZEctTEh6SjhFOVZaWXk1MktSQXk5YlhRLWcwNkt2Zlg5b2cybk56SkVFQmdhOEl2NW1CUHNxZGhpY3daRmpPcVQ4VmlIeTY3ZW43R0pwZF9TYU9LTU5pTkZKamxfNWhIWXEyZ0FldmFfX3pxMEk?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-26T13:01:34+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 1,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-26T12:45:34+00:00",
+  "reason": "region: baltic, russia · matched “escalat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Russian nationalist ideologue Alexander Dugin has cast the escalating standoff over Cuba as a contest between two great powers, raising the prospect of a Russian response in Europe. “You take Cuba, we take Baltic States or something else,” he wrote. READ MORE",
+  "tier": "osint",
+  "title": "Russian nationalist ideologue Alexander Dugin has cast the escalating standoff over Cuba as a contest between two great powers, raising the …",
+  "uid": "e551a5082e638637",
+  "url": "https://t.me/ClashReport/111890",
+  "warning": false
  }
 ]
