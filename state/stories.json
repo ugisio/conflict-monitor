@@ -1,18 +1,5 @@
 [
  {
-  "level": 1,
-  "n": 1,
-  "source": "LRT (Lithuania, EN)",
-  "stems": [
-   "affec",
-   "micro",
-   "serve",
-   "vulne"
-  ],
-  "title": "Microsoft vulnerability affected Lithuanian Defence Ministry and military servers",
-  "ts": "2026-12-23T08:01:43+00:00"
- },
- {
   "level": 2,
   "n": 4,
   "source": "Google News — official warnings",
