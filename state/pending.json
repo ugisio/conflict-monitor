@@ -208,5 +208,26 @@
   "uid": "0b71574e687b6199",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3ZwTzlUUGxLaFlsZTU5SVBXTXM2VWYzMjluS2xERlY0YXl3MHo2dkxLY1E0UjZSdllIUTZZT3ljUXNPb2ZWZkZBY19Jb3dJTjFaWGk2eFV0dGxpR1k4UTc0S0RYdDJBVUVNeHlMc0d6cUlfSHJJMnVHaEMxMTRnb1hSOHBFQUpqcHFJOWIyTHFKVjFBd3M5dXh2TU9BUHU0elZqalVyemNRNmpzSXRXd1U2U3p4VFBWLThIWA?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-26T15:31:26+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, Belarus opposition media — best coverage of Belarus border/military",
+  "posted": false,
+  "published": "2026-12-26T15:19:01+00:00",
+  "reason": "region: балти, росси · official warning · matched “провокац” · another report of a story already in the channel",
+  "repeat_of": "В ВВС Финляндии заявили, что впервые со времен Второй мировой войны сбили вражеский объект. Это оказалась российская ракета Президент Финлян…",
+  "repeats": 0,
+  "source_id": "tg_nexta",
+  "source_name": "NEXTA Live",
+  "summary": "",
+  "text": "🇵🇱 Очередная провокация над Балтикой: Польша перехватила российский самолёт-разведчик Сегодня утром два истребителя с авиабазы в Мальборке поднялись в воздух из-за Ил-20, который летел с выключенным транспондером и без заявленного плана полёта. Нарушения воздушного пространства страны не зафиксировано. «Россияне в очередной раз провоцируют нашу противовоздушную оборону», — заявил министр обороны Владислав Косиняк-Камыш.",
+  "tier": "osint",
+  "title": "🇵🇱 Очередная провокация над Балтикой: Польша перехватила российский самолёт-разведчик Сегодня утром два истребителя с авиабазы в Мальборке п…",
+  "uid": "c8f2d049763e2464",
+  "url": "https://t.me/nexta_live/128754",
+  "warning": true
  }
 ]
