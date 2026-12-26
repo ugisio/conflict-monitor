@@ -40,5 +40,26 @@
   "uid": "8d5f720d5d9a6170",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXd4bTgwakVMNlNXcDh5X2NwODR3RGF0ZzVEN09RcFlFX3psaEVwLWM0ajFnOWZaNVZLbjc5OW9JcnAzWjgyWThqM2JJN05iN3BPMFBCM1BMX0JJNUhIOTdOYzNUUHVId09iRnNUTGc5VV9CeHRmSThWNVhLTGxOUHJ6XzhRR1ZRZHppUzM4TmYyUEo0Tm9SbDc2c3YwVlNfLWRZOXRPLUlORDVrclIwdXZ3MFlDbGc?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-26T09:01:32+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-26T08:21:00+00:00",
+  "reason": "region: estonia, russia · matched “entered Finnish airspace (in text)” · another report of a story already in the channel",
+  "repeat_of": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Estonian leaders have voiced solidarity with Finland after its air force shot down a suspected Russian cruise missile that entered Finnish airspace on December 23.",
+  "tier": "news",
+  "title": "Estonian leaders support Finland after suspected Russian missile shot down",
+  "uid": "868cef26d481521f",
+  "url": "https://news.err.ee/1610233942/estonian-leaders-support-finland-after-suspected-russian-missile-shot-down",
+  "warning": false
  }
 ]

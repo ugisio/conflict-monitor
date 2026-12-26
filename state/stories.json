@@ -289,7 +289,7 @@
  },
  {
   "level": 2,
-  "n": 4,
+  "n": 5,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "activ",
@@ -305,12 +305,15 @@
    "gener",
    "issue",
    "leade",
+   "missi",
    "mobil",
    "nordi",
    "pract",
    "secre",
    "solid",
    "stren",
+   "suppo",
+   "suspe",
    "viola",
    "weeke"
   ],
