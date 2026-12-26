@@ -261,12 +261,15 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "artic",
+   "balto",
    "detai",
+   "drill",
    "drone",
+   "happe",
    "incid",
    "recen",
    "relea"
@@ -292,5 +295,16 @@
   ],
   "title": "Russian nationalist ideologue Alexander Dugin has cast the escalating standoff over Cuba as a contest between two great powers, raising the …",
   "ts": "2026-12-26T13:01:41+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "inter",
+   "plane"
+  ],
+  "title": "Poland Says Its Jets Intercepted Russian Il-20 Spy Plane Over Baltic Sea - The Defense Post",
+  "ts": "2026-12-26T15:01:36+00:00"
  }
 ]
