@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-26T19:31:22+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 1,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-26T19:28:16+00:00",
+  "reason": "region: baltic, russia · matched “threat” · another report of a story already in the channel",
+  "repeat_of": "Russian nationalist ideologue Alexander Dugin has cast the escalating standoff over Cuba as a contest between two great powers, raising the …",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Finnish President Alexander Stubb: Finland has 1,340 kilometers of border with Russia. Russia is our number one security threat. Denmark has a border with Germany and with Sweden. It is in a much more comfortable place. My job is to protect the other Nordic countries and the Baltic countries.",
+  "tier": "osint",
+  "title": "Finnish President Alexander Stubb: Finland has 1,340 kilometers of border with Russia. Russia is our number one security threat. Denmark has…",
+  "uid": "abfa35870b36a20d",
+  "url": "https://t.me/ClashReport/111920",
+  "warning": false
+ }
+]
