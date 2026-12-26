@@ -289,21 +289,30 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
+   "activ",
    "airsp",
+   "alert",
+   "anoth",
+   "artic",
+   "drone",
    "easte",
    "expre",
    "flank",
    "follo",
    "gener",
+   "issue",
    "leade",
+   "mobil",
    "nordi",
+   "pract",
    "secre",
    "solid",
    "stren",
-   "viola"
+   "viola",
+   "weeke"
   ],
   "title": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ - Anadolu Ajansı",
   "ts": "2026-12-25T13:31:34+00:00"

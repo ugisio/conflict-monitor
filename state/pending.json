@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-26T08:31:37+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-25T06:11:54+00:00",
+  "reason": "region: latvia, latvian · matched “drone” · another report of a story already in the channel",
+  "repeat_of": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Another airspace alert issued in eastern Latvia over drone activity / Article Latvian Public Service Media",
+  "tier": "news",
+  "title": "Another airspace alert issued in eastern Latvia over drone activity / Article - Latvian Public Service Media",
+  "uid": "51743608c004c2e4",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWlhekh4ajA0clBoSW9JcGhFUE1tdGliSVFxSkZUOHN5RzMwZjlhODJscmtlSm5jWGR3eGRWMXR4T1llWjN5X0lVRXY1WWVuNWJMRXBXR1NjLVF1cjZrZllUMVZQdFdBLTZlaUlTYmQ3dHJ1RXYyTTFSTjJiMDcxQV9kQ24ya21oQ2EwMk5LTW0yZ0wwbS1INGJ2d1Iwc19aY3VtSUNCd2xJaldVMnhhVFVxSmRhWG1RemgzREdZZlBaTXFXOFpkaHR3?oc=5",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-26T08:31:37+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-25T05:02:40+00:00",
+  "reason": "region: latvia, latvian · matched “mobilization” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Nordic, Baltic leaders express solidarity with Finland after 'airspace violation’ - Anadolu Ajansı",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Latvia to practice military mobilization this weekend / Article Latvian Public Service Media",
+  "tier": "news",
+  "title": "Latvia to practice military mobilization this weekend / Article - Latvian Public Service Media",
+  "uid": "8d5f720d5d9a6170",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXd4bTgwakVMNlNXcDh5X2NwODR3RGF0ZzVEN09RcFlFX3psaEVwLWM0ajFnOWZaNVZLbjc5OW9JcnAzWjgyWThqM2JJN05iN3BPMFBCM1BMX0JJNUhIOTdOYzNUUHVId09iRnNUTGc5VV9CeHRmSThWNVhLTGxOUHJ6XzhRR1ZRZHppUzM4TmYyUEo0Tm9SbDc2c3YwVlNfLWRZOXRPLUlORDVrclIwdXZ3MFlDbGc?oc=5",
+  "warning": false
+ }
+]
