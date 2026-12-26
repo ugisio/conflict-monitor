@@ -2,18 +2,6 @@
  {
   "level": 2,
   "n": 1,
-  "source": "LRT (Lithuania, EN)",
-  "stems": [
-   "barin",
-   "mista",
-   "teeth"
-  ],
-  "title": "Russia is baring its teeth over Kaliningrad. Don’t mistake that for a bite – opinion",
-  "ts": "2026-12-23T15:31:35+00:00"
- },
- {
-  "level": 2,
-  "n": 1,
   "source": "Rybar",
   "stems": [
    "арест",
@@ -189,11 +177,12 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Meduza",
   "stems": [
    "авиаб",
    "балти",
+   "вновь",
    "войны",
    "вперв",
    "враже",
@@ -202,7 +191,9 @@
    "заяви",
    "истре",
    "мальб",
+   "миноб",
    "миров",
+   "морем",
    "объек",
    "оказа",
    "очере",
@@ -216,6 +207,7 @@
    "самол",
    "сбили",
    "сегод",
+   "сторо",
    "утром",
    "финля"
   ],
