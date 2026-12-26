@@ -194,18 +194,23 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "artic",
    "balto",
    "detai",
+   "downi",
    "drill",
    "drone",
    "happe",
    "incid",
    "recen",
-   "relea"
+   "relea",
+   "senio",
+   "shows",
+   "soldi",
+   "willi"
   ],
   "title": "More details released about recent drone incidents in Latvia / Article - Latvian Public Service Media",
   "ts": "2026-12-26T06:01:37+00:00"
