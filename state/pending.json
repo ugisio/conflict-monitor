@@ -103,5 +103,26 @@
   "uid": "a64181c11603cbf9",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeHh0Tk11UzVFMEdPN3lpb09hdkNFQjdob0x3U2R2blJJOWN4aHZWMEwtb3RZcGlUR281dkdfWEltTWd1clN6WF8zNjB1ekNNYmxYeFdWU1NRRktNajNSSTRReWMySXZveVB4YlgtT1BmR09XSW9PZHRsVWdqVW8ySDZHdjF2MnfSAYwBQVVfeXFMTzg4RV9JRk9xLVJPbTIxVU0zNXZ4RE42c24ybnNVUllOQ3pIVGVDVHdEYllmUkxtSG1LOVM4dEdRT0FOcWVsa0hTT0VjbWxGT1ltdVIwRERqUjdkODVwZjdvQk9iNklLU3U2c0xTOHAxVXRVX25BeXNMWEc5UWxhTzRDMzJnNEp5Z1I0UUg?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-27T12:02:06+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, pro-Kremlin military blogger — adversary-side signal, treat claims with care",
+  "posted": true,
+  "published": "2026-12-27T11:44:45+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_rybar",
+  "source_name": "Rybar",
+  "summary": "",
+  "text": "📝 Поближе к Кубе 📝 авиация готовится к войне Шумиха вокруг Кубы не осталась незамеченной для политиков в США. Американские законодатели предупредили президента США Дональда Трампа о невозможности проведения военной операции против Кубы без одобрения Конгресса. Заявления сенаторов да конгрессменов, конечно, звучат неплохо, но вспоминаем, что было в декабре прошлого года перед операцией в Венесуэле. Тогда тоже были попытки ограничить возможности Белого дома в атаках по судам в Карибском море . Не вышло. Почему же должно получится сейчас, когда новый состав Конгресса еще даже не приступил к работе. По состоянию на вечер прошлых суток, Пентагон перебросил во Флориду уже 22 заправщика, 3 спецборта оказания помощи HC-130J и 4 С-17А. ❗️ И если смотреть чисто на приготовления, то уже признаков в пользу того, что американцы действительно могут попытаться провести свою операцию, учитывая и размещение плавбазы, и плавучего госпиталя у кубинских берегов, становится все больше. #Куба #США 🔪 @rybar_latam — пульс Нового света 💸 Поддержать нас",
+  "tier": "osint",
+  "title": "📝 Поближе к Кубе 📝 авиация готовится к войне Шумиха вокруг Кубы не осталась незамеченной для политиков в США. Американские законодатели пред…",
+  "uid": "8bcd3db371642895",
+  "url": "https://t.me/rybar/85642",
+  "warning": true
  }
 ]

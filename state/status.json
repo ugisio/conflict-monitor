@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:13+00:00",
-   "last_run": "2026-12-27T11:31:13+00:00",
+   "last_ok": "2026-12-27T12:01:51+00:00",
+   "last_run": "2026-12-27T12:01:51+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 21,
-   "last_ok": "2026-12-27T11:33:48+00:00",
-   "last_run": "2026-12-27T11:33:48+00:00",
+   "last_ok": "2026-12-27T12:02:01+00:00",
+   "last_run": "2026-12-27T12:02:01+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:11+00:00",
-   "last_run": "2026-12-27T11:31:11+00:00",
+   "last_ok": "2026-12-27T12:01:49+00:00",
+   "last_run": "2026-12-27T12:01:49+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:11+00:00",
-   "last_run": "2026-12-27T11:31:11+00:00",
+   "last_ok": "2026-12-27T12:01:49+00:00",
+   "last_run": "2026-12-27T12:01:49+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:11+00:00",
-   "last_run": "2026-12-27T11:31:11+00:00",
+   "last_ok": "2026-12-27T12:01:49+00:00",
+   "last_run": "2026-12-27T12:01:49+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "HTTPError: 400 Client Error: Bad Request for url: https://www.auswaertiges-amt.de/.enodia/challenge?redirect=%2Fde%2Fservice%2Flaender%2Flettland-node%2Flettlandsicherheit%2F206932",
-   "fail_streak": 306,
+   "fail_streak": 307,
    "items_last": 0,
    "last_ok": "2026-12-21T14:31:18+00:00",
-   "last_run": "2026-12-27T11:31:14+00:00",
+   "last_run": "2026-12-27T12:01:51+00:00",
    "ok": false
   },
   "gnews_airspace": {
@@ -92,9 +92,9 @@
   "gnews_latvia_security": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 20,
-   "last_ok": "2026-12-27T11:01:37+00:00",
-   "last_run": "2026-12-27T11:01:37+00:00",
+   "items_last": 19,
+   "last_ok": "2026-12-27T12:02:02+00:00",
+   "last_run": "2026-12-27T12:02:02+00:00",
    "ok": true
   },
   "gnews_nato": {
@@ -114,179 +114,179 @@
    "ok": false
   },
   "israel_emb_estonia": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /estonia/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.il'",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-27T11:01:30+00:00",
-   "last_run": "2026-12-27T11:32:44+00:00",
-   "ok": false
+   "last_ok": "2026-12-27T12:01:56+00:00",
+   "last_run": "2026-12-27T12:01:56+00:00",
+   "ok": true
   },
   "israel_emb_finland": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /finland/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.il'",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-27T11:01:32+00:00",
-   "last_run": "2026-12-27T11:33:14+00:00",
-   "ok": false
+   "last_ok": "2026-12-27T12:01:57+00:00",
+   "last_run": "2026-12-27T12:01:57+00:00",
+   "ok": true
   },
   "israel_emb_lithuania": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /lithuania/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.i",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-27T11:01:29+00:00",
-   "last_run": "2026-12-27T11:32:14+00:00",
-   "ok": false
+   "last_ok": "2026-12-27T12:01:55+00:00",
+   "last_run": "2026-12-27T12:01:55+00:00",
+   "ok": true
   },
   "israel_emb_poland": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /poland/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.il',",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-27T11:01:33+00:00",
-   "last_run": "2026-12-27T11:33:45+00:00",
-   "ok": false
+   "last_ok": "2026-12-27T12:01:59+00:00",
+   "last_run": "2026-12-27T12:01:59+00:00",
+   "ok": true
   },
   "israel_emb_riga": {
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='embassies.gov.il', port=443): Max retries exceeded with url: /riga/en/announcements (Caused by ConnectTimeoutError(<HTTPSConnection(host='embassies.gov.il', p",
-   "fail_streak": 1,
+   "error": "",
+   "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-27T11:01:28+00:00",
-   "last_run": "2026-12-27T11:31:44+00:00",
-   "ok": false
+   "last_ok": "2026-12-27T12:01:53+00:00",
+   "last_run": "2026-12-27T12:01:53+00:00",
+   "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 6,
-   "last_ok": "2026-12-27T11:33:48+00:00",
-   "last_run": "2026-12-27T11:33:48+00:00",
+   "last_ok": "2026-12-27T12:02:02+00:00",
+   "last_run": "2026-12-27T12:02:02+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 1,
-   "last_ok": "2026-12-27T11:33:48+00:00",
-   "last_run": "2026-12-27T11:33:48+00:00",
+   "last_ok": "2026-12-27T12:02:01+00:00",
+   "last_run": "2026-12-27T12:02:01+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:33:59+00:00",
-   "last_run": "2026-12-27T11:33:59+00:00",
+   "last_ok": "2026-12-27T12:02:08+00:00",
+   "last_run": "2026-12-27T12:02:08+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 15,
-   "last_ok": "2026-12-27T11:33:54+00:00",
-   "last_run": "2026-12-27T11:33:54+00:00",
+   "items_last": 16,
+   "last_ok": "2026-12-27T12:02:05+00:00",
+   "last_run": "2026-12-27T12:02:05+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-27T11:33:52+00:00",
-   "last_run": "2026-12-27T11:33:52+00:00",
+   "last_ok": "2026-12-27T12:02:03+00:00",
+   "last_run": "2026-12-27T12:02:03+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-27T11:33:52+00:00",
-   "last_run": "2026-12-27T11:33:52+00:00",
+   "last_ok": "2026-12-27T12:02:03+00:00",
+   "last_run": "2026-12-27T12:02:03+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-27T11:33:54+00:00",
-   "last_run": "2026-12-27T11:33:54+00:00",
+   "last_ok": "2026-12-27T12:02:04+00:00",
+   "last_run": "2026-12-27T12:02:04+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-27T11:33:53+00:00",
-   "last_run": "2026-12-27T11:33:53+00:00",
+   "last_ok": "2026-12-27T12:02:04+00:00",
+   "last_run": "2026-12-27T12:02:04+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 14,
-   "last_ok": "2026-12-27T11:33:55+00:00",
-   "last_run": "2026-12-27T11:33:55+00:00",
+   "last_ok": "2026-12-27T12:02:05+00:00",
+   "last_run": "2026-12-27T12:02:05+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 11,
-   "last_ok": "2026-12-27T11:33:56+00:00",
-   "last_run": "2026-12-27T11:33:56+00:00",
+   "last_ok": "2026-12-27T12:02:06+00:00",
+   "last_run": "2026-12-27T12:02:06+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:33:46+00:00",
-   "last_run": "2026-12-27T11:33:46+00:00",
+   "last_ok": "2026-12-27T12:02:00+00:00",
+   "last_run": "2026-12-27T12:02:00+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:10+00:00",
-   "last_run": "2026-12-27T11:31:10+00:00",
+   "last_ok": "2026-12-27T12:01:49+00:00",
+   "last_run": "2026-12-27T12:01:49+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:33:46+00:00",
-   "last_run": "2026-12-27T11:33:46+00:00",
+   "last_ok": "2026-12-27T12:01:59+00:00",
+   "last_run": "2026-12-27T12:01:59+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:33:46+00:00",
-   "last_run": "2026-12-27T11:33:46+00:00",
+   "last_ok": "2026-12-27T12:02:00+00:00",
+   "last_run": "2026-12-27T12:02:00+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
-   "error": "",
-   "fail_streak": 0,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:pl.usembassy.gov+when:3d&hl=en-US&gl=US&ceid=US:en",
+   "fail_streak": 1,
    "items_last": 0,
    "last_ok": "2026-12-27T11:33:46+00:00",
-   "last_run": "2026-12-27T11:33:46+00:00",
-   "ok": true
+   "last_run": "2026-12-27T12:02:00+00:00",
+   "ok": false
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:09+00:00",
-   "last_run": "2026-12-27T11:31:09+00:00",
+   "last_ok": "2026-12-27T12:01:48+00:00",
+   "last_run": "2026-12-27T12:01:48+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-27T11:31:10+00:00",
-   "last_run": "2026-12-27T11:31:10+00:00",
+   "last_ok": "2026-12-27T12:01:49+00:00",
+   "last_run": "2026-12-27T12:01:49+00:00",
    "ok": true
   }
  },
@@ -295,16 +295,6 @@
  "overall_since": "2026-12-14T14:01:51+00:00",
  "pinned_message_id": 473,
  "recent_levels": [
-  {
-   "level": 2,
-   "raw_level": 2,
-   "reason": "region: estonia, russia · matched “threat”",
-   "source": "Google News — NATO & the Baltics",
-   "title": "How is Estonia preparing for war with Russia – and how seriously should we take the threat? - The Independent",
-   "title_key": "estonia preparing with russia seriously should take threat",
-   "ts": "2026-12-13T12:01:31+00:00",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUpCRERVaXZwV1ZXOXU1TEE5aGNtU0dKb09fTHY2WnpQMVhWeVpGZzdjNXZBM215cTFfOWZOdWVNYWpXaHlvTml5bGFEdzVhY05fNGtmd1JFUzk0NHluY0hhM29Oc3JESmxDalJ6eXJPWWExS2I4alc4X0hVZWJsZ09iWk5mS1RxSGdyV2RBeUVCbmVqeFlfR3hlX2U5MUE?oc=5"
-  },
   {
    "level": 2,
    "raw_level": 2,
@@ -1324,8 +1314,18 @@
    "title_key": "france baltic states join forces against russian hybrid",
    "ts": "2026-12-27T10:01:44+00:00",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1Qwcnc3V2o4S2NCUVFTN180a3dzX3NIX093dzNCMTNGX1hUNUV2YzNpQmUxdHRvV1JQOVFKeEI1aTZhWGZsVUlhU3p4QjBtM2FOU3NnMU8xN2M4bmZqbE8zbGY4YUdaVldpR18xWkxhY202aGlnNFVINnNXZ0x2MEVWOEdwX20zVldLaHljZ2FNVGVfOUltRU14UllRSEVER2RodXhEclBFNEk0?oc=5"
+  },
+  {
+   "level": 2,
+   "raw_level": 2,
+   "reason": "official warning about Russia / NATO · matched “official warning”",
+   "source": "Rybar",
+   "title": "📝 Поближе к Кубе 📝 авиация готовится к войне Шумиха вокруг Кубы не осталась незамеченной для политиков в США. Американские законодатели пред…",
+   "title_key": "поближе кубе авиация готовится войне шумиха вокруг кубы",
+   "ts": "2026-12-27T12:02:08+00:00",
+   "url": "https://t.me/rybar/85642"
   }
  ],
- "runs": 4612,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> France and the Baltic states join forces against Russian hybrid attacks\n<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1Qwcnc3V2o4S2NCUVFTN180a3dzX3NIX093dzNCMTNGX1hUNUV2YzNpQmUxdHRvV1JQOVFKeEI1aTZhWGZsVUlhU3p4QjBtM2FOU3NnMU8xN2M4bmZqbE8zbGY4YUdaVldpR18xWkxhY202aGlnNFVINnNXZ0x2MEVWOEdwX20zVldLaHljZ2FNVGVfOUltRU14UllRSEVER2RodXhEclBFNEk0?oc=5\">Defence24.com via Google News — Latvia security</a> · Sun 27 Dec 12:01 · at L2 since Thu 24 Dec 14:01 (11 items at this level in 72 h)\n<b>Why L2:</b> region: baltic, russia · matched “hybrid attack”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Sun 27 Dec 13:33 · sources OK 29/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 4613,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> 📝 Поближе к Кубе 📝 авиация готовится к войне Шумиха вокруг Кубы не осталась незамеченной для политиков в США. Американские законодатели пред…\n<a href=\"https://t.me/rybar/85642\">Rybar</a> · Sun 27 Dec 14:02 · at L2 since Thu 24 Dec 21:31 (11 items at this level in 72 h)\n<b>Why L2:</b> official warning about Russia / NATO · matched “official warning”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Sun 27 Dec 14:02 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }

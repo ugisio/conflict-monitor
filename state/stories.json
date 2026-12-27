@@ -1,23 +1,6 @@
 [
  {
   "level": 2,
-  "n": 2,
-  "source": "Google News — Latvia security",
-  "stems": [
-   "cable",
-   "fleet",
-   "foile",
-   "sabot",
-   "shado",
-   "suspe",
-   "tanke",
-   "thwar"
-  ],
-  "title": "Did Finland stop a Baltic Sea cable sabotage? A report says a tip-off foiled a tanker plot - Nacionale",
-  "ts": "2026-12-24T12:01:55+00:00"
- },
- {
-  "level": 2,
   "n": 7,
   "source": "Google News — NATO & the Baltics",
   "stems": [
@@ -302,5 +285,25 @@
   ],
   "title": "France and the Baltic states join forces against Russian hybrid attacks - Defence24.com",
   "ts": "2026-12-27T10:01:44+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Rybar",
+  "stems": [
+   "авиац",
+   "амери",
+   "войне",
+   "вокру",
+   "готов",
+   "закон",
+   "незам",
+   "остал",
+   "побли",
+   "полит",
+   "шумих"
+  ],
+  "title": "📝 Поближе к Кубе 📝 авиация готовится к войне Шумиха вокруг Кубы не осталась незамеченной для политиков в США. Американские законодатели пред…",
+  "ts": "2026-12-27T12:02:08+00:00"
  }
 ]
