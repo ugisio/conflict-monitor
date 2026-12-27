@@ -220,12 +220,16 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
+   "aircr",
+   "crash",
+   "drone",
    "fight",
    "inter",
-   "plane"
+   "plane",
+   "terri"
   ],
   "title": "Poland Says Its Jets Intercepted Russian Il-20 Spy Plane Over Baltic Sea - The Defense Post",
   "ts": "2026-12-26T15:01:36+00:00"
@@ -270,5 +274,30 @@
   ],
   "title": "Russian drone breaches Polish airspace amid growing tensions on NATO’s eastern flank - The News International",
   "ts": "2026-12-27T07:34:27+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "artic",
+   "close",
+   "reaso",
+   "techn"
+  ],
+  "title": "Latvia-Belarus border closed due to 'technical reasons' / Article - Latvian Public Service Media",
+  "ts": "2026-12-27T10:01:44+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "force",
+   "franc",
+   "hybri"
+  ],
+  "title": "France and the Baltic states join forces against Russian hybrid attacks - Defence24.com",
+  "ts": "2026-12-27T10:01:44+00:00"
  }
 ]
