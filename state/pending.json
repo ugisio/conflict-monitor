@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-27T19:01:37+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-27T15:22:08+00:00",
+  "reason": "official warning about Russia / NATO · matched “escalat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation” Insider.sm",
+  "tier": "news",
+  "title": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation” - Insider.sm",
+  "uid": "64d5952ef649512e",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yeGJQQk9jQ25JZ2xoUEZKdURDZlBVQUZNWlZqRjhBdTRlSjJBdHlUMEttNGlRYVBvRTBhX3pXT2JVZ0kwVzRNdzc5UkRsS1pRVUVVSnVqQU5nRzRJRzdzVnhmbWw5QnZucW9sR0ZoeFkzQVVWVUpfVkh2X1Q0QQ?oc=5",
+  "warning": true
+ }
+]
