@@ -61,5 +61,26 @@
   "uid": "9a1903b75bd85ad5",
   "url": "https://t.me/ClashReport/111963",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-27T23:31:30+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-27T22:32:40+00:00",
+  "reason": "region: baltic, nato, russia · matched “escalat” · another report of a story already in the channel",
+  "repeat_of": "Russian missile shot down in Finland, Stubb warns of risk of “unintentional escalation” - Insider.sm",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "WAR IN INSTALLMENTS ⟩ How NATO Could De-escalate Its Way Into a War With Russia The Baltic Sentinel",
+  "tier": "news",
+  "title": "WAR IN INSTALLMENTS ⟩ How NATO Could De-escalate Its Way Into a War With Russia - The Baltic Sentinel",
+  "uid": "311007423c4f8563",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVRId0k4VVpwOTFQX1BYUVVIVE5XWWZQRF9VSXZqMjV5aGlIMmF6dWlrNGs2V0JTNEdteW5UY0ZUZklzWHVYTkNscmlTbkV6ZVhDbDhORXVGYlZkMjFIVGFjaW15UmRaR096UWQ4WmQ2aTJhVkhRd29jNnBRaFBUNi1RZWtESmgxeHBqb2NCVkxQZmQ1RVJfbmtHZlFiT3lvay1YNDcyNE9BVGRCcmk5TQ?oc=5",
+  "warning": false
  }
 ]
