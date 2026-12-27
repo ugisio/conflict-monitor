@@ -61,5 +61,26 @@
   "uid": "9dc1d5f4f567e1cd",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vZXVhMDNfcExHTW1kUUFXYzZjRDFzd1M0Sko2emJVa2dXd1lOZ2NzNE1hZ0s0WkFIbXdZM0drZFZtNURjMl95azc1cWV6QjBFbVhRYXp6aDhiRHNCc0NpQmhQM01hVTh3aEpTeFJiUk5lLXE1VG15TDNaOEUtRmM?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-27T05:31:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-26T22:26:11+00:00",
+  "reason": "region: eastern flank, nato, russia · matched “breaches Polish airspace” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "More details released about recent drone incidents in Latvia / Article - Latvian Public Service Media",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russian drone breaches Polish airspace amid tensions on NATO's eastern flank جريدة القدس",
+  "tier": "news",
+  "title": "Russian drone breaches Polish airspace amid tensions on NATO's eastern flank - جريدة القدس",
+  "uid": "f6da7a6ca5481efa",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTgxbUdtTFc4ekFXVzhwNXRYQUtMNk84OEd4Z0RYUkhuSWZ2ZF8xNEoyV0RPSldSNjIxeEVEeE9Lcl9QM2hUb3BSdFJvNzRPTUlSR0p5WE0tMWhFVk8wa0Znbko0NmFEZlVXQTZ3a3MyMkZCbFJyWjYwVVdBSEhIZUx4YlpfRHBTaEhVeDhGVXd3MlJseGtCc2hFQXgtMjVMcnB1aWJ3UXRkWGhqcW8tTg?oc=5",
+  "warning": false
  }
 ]
