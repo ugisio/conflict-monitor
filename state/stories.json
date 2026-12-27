@@ -180,7 +180,7 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "artic",
@@ -191,11 +191,14 @@
    "drone",
    "happe",
    "incid",
+   "incur",
+   "inter",
    "recen",
    "relea",
    "senio",
    "shows",
    "soldi",
+   "suspe",
    "willi"
   ],
   "title": "More details released about recent drone incidents in Latvia / Article - Latvian Public Service Media",
