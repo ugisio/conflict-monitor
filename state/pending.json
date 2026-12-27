@@ -19,5 +19,26 @@
   "uid": "64d5952ef649512e",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yeGJQQk9jQ25JZ2xoUEZKdURDZlBVQUZNWlZqRjhBdTRlSjJBdHlUMEttNGlRYVBvRTBhX3pXT2JVZ0kwVzRNdzc5UkRsS1pRVUVVSnVqQU5nRzRJRzdzVnhmbWw5QnZucW9sR0ZoeFkzQVVWVUpfVkh2X1Q0QQ?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-27T20:04:22+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 1,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-27T19:46:50+00:00",
+  "reason": "region: estonia · matched “conscript”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Estonia wants to consider giving conscript status to all citizens aged 16–27, including women. READ MORE",
+  "tier": "osint",
+  "title": "Estonia wants to consider giving conscript status to all citizens aged 16–27, including women. READ MORE",
+  "uid": "2c830dce63634cc2",
+  "url": "https://t.me/ClashReport/111961",
+  "warning": false
  }
 ]
