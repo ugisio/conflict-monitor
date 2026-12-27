@@ -40,5 +40,26 @@
   "uid": "6a4b0b5a6940ebda",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWM4MVVJLUVwSFBQQ2R3S0doR1VIRTN3NC1TWUI1b05NRHhleWZ3RXVXcjhPWkNnQ2xwTjNIbGJ0eWVZdUQ0MGxlUjdFRlllR0RrVDNmeEZEd21jS1FQX2p4V21BbVBTelp4MGo3ZklGdGZGNzZPNmlnSEg2dXl1OXNLcDdrcWxMUmgtb0hSTXFKNXBOOXF3Y0tNT01UbUk5VENzbWl1SEN4UQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-27T04:31:23+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-27T03:50:02+00:00",
+  "reason": "region: suwałki, nato · matched “Suwałki”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Why the Suwałki Gap Matters to NATO The Defense Post",
+  "tier": "news",
+  "title": "Why the Suwałki Gap Matters to NATO - The Defense Post",
+  "uid": "9dc1d5f4f567e1cd",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vZXVhMDNfcExHTW1kUUFXYzZjRDFzd1M0Sko2emJVa2dXd1lOZ2NzNE1hZ0s0WkFIbXdZM0drZFZtNURjMl95azc1cWV6QjBFbVhRYXp6aDhiRHNCc0NpQmhQM01hVTh3aEpTeFJiUk5lLXE1VG15TDNaOEUtRmM?oc=5",
+  "warning": false
  }
 ]
