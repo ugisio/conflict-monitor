@@ -124,5 +124,26 @@
   "uid": "8bcd3db371642895",
   "url": "https://t.me/rybar/85642",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-27T12:31:18+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-27T00:00:00+00:00",
+  "reason": "matched “passport”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "israel_emb_riga",
+  "source_name": "Israeli Embassy Riga announcements",
+  "summary": "",
+  "text": "",
+  "tier": "official",
+  "title": "The option to enter and exit Israel using a foreign passport has been extended for another year.",
+  "uid": "a1c19b19dcf70e8d",
+  "url": "https://embassies.gov.il/riga/en/announcements/extension-possibility-exit-and-entry-israelis-holding-foreign-passports-27122026",
+  "warning": false
  }
 ]
