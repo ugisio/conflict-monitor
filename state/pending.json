@@ -40,5 +40,26 @@
   "uid": "2c830dce63634cc2",
   "url": "https://t.me/ClashReport/111961",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-27T20:31:28+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-27T20:16:37+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "German politician Sahra Wagenknecht: If Merz is not stopped, we are heading toward a war with Russia — not in five or ten years. The danger, as I see it, is very acute.",
+  "tier": "osint",
+  "title": "German politician Sahra Wagenknecht: If Merz is not stopped, we are heading toward a war with Russia — not in five or ten years. The danger,…",
+  "uid": "9a1903b75bd85ad5",
+  "url": "https://t.me/ClashReport/111963",
+  "warning": true
  }
 ]
