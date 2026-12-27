@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-27T07:34:21+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-27T04:55:00+00:00",
+  "reason": "region: eastern flank, nato, russia · matched “breaches Polish airspace” · single source, held at WATCH until another source corroborates",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russian drone breaches Polish airspace amid growing tensions on NATO’s eastern flank The News International",
+  "tier": "news",
+  "title": "Russian drone breaches Polish airspace amid growing tensions on NATO’s eastern flank - The News International",
+  "uid": "70011ba3a6b36efd",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlZPajhKeG83UnNETXV5aGhnUmEzaTZvWFFUZzBNSHdCNDNjbUdUX203WklrM2huYVcycEVrU2UxdE1tRzR1NDFuc25UcDQ5cjFxUnZ6QW1XZ2QtMnZRdzRhbG1iajBCdEhzZHQ2RTMxQzlnVVpQR1J3bEVtLTVDa1B4U2FTVDBnZFNJVzJYY19WaDJUWndhVzlWNE1CMW92ZWVOTjJuOFRUZTVJM19WZ0tiM04xYm5nd2l6YWQ2d3RLdjDSAb8BQVVfeXFMT2JreDRVZFBDTm9MNkpHNlE3bm03U2Ffck9fd0hwLUkxek0yLTlVYkdXazRpU3ota0lsQ0FVVTdkMW1aOW0yOENPZFNweG9zOXN4Q0kyTjZoUEhOQXJEVmE3VlpBRXZxcnFlMlJFdXFIQU11ZmRKVXRBVWlweDBMUjdHNEl0Tm1IUUJocVBnRUdRS0VaVlpEVmVla0FIcnpUZUFmWDkzVnV2d3dyRkJZWnZtMW54YzBJLWRObnpkVEU?oc=5",
+  "warning": false
+ }
+]
