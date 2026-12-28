@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-28T09:01:31+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-28T00:00:00+00:00",
+  "reason": "",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "israel_emb_riga",
+  "source_name": "Israeli Embassy Riga announcements",
+  "summary": "",
+  "text": "",
+  "tier": "official",
+  "title": "Izraēlas vēstniecība Latvijā ar prieku piedāvā studentiem iespēju iegūt profesionālo pieredzi, piedaloties mūsu prakses programmā.",
+  "uid": "159b367e5eef5276",
+  "url": "https://embassies.gov.il/riga/en/announcements/izraelas-vestnieciba-latvija-ar-prieku-piedava-studentiem-iespeju-iegut-profesionalo",
+  "warning": false
+ }
+]
