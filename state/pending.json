@@ -82,5 +82,26 @@
   "uid": "983e58c8966b9a93",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU3ZpN2tPdVdwQ0pvaXp4TXB5Wmt3SnpNRGtYek5OcG1NMlZNYll2QnU1UGlHZGtMaVRXNHN1aExPOUwwU2V6TTI0Yk9oUXJzNEJHUHFuQ1Fhd3FzRkI1MG0yXzdBQ3dpZ3FPUEJ5MmQ3UmZhWmlLRllVbW1iR2tnb0tqQzQwWXU2WHRwZ0JkMVk0cUNCU1FqMER0d3kyTmRUbE5lNFlleGZ5c05nT1I5MWdJVXhFVnhhcHdFaEtDTVBaVEROSVlLb0NyY1I1clo3cnhaQllSSkY4Ylc4YkMxNTBXZw?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-28T15:01:42+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-28T13:49:23+00:00",
+  "reason": "region: kaliningrad, russia · matched “Threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Russia’s Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline UNITED24 Media",
+  "tier": "news",
+  "title": "Russia’s Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline - UNITED24 Media",
+  "uid": "8249c450d92cd086",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWlBBZ0p2X3pjdFNidUthWC1rOXdpek9GbXcwMGMzbVlKd1pfWjZYVXY1MjFubGxEbEMzVHVPcldlTlVtUUYwWFpGQWdETjRIS3p4V2hMYmhnaFdVTEpCQVF6bWx5SHQ5ZUtqeFZSYUVKTG5EWjRyLWE0ZlhXY1Qtam90ZWdEYnZabEVDSzBzRk9FVnlxSy1vc0I4TXVxT2xEelNaOUZDSXFHVnowWHhTeVB1LVoyeF9ibnpWZTZMWHhqRG54MHd2RVVJZGxQQjVP?oc=5",
+  "warning": false
  }
 ]
