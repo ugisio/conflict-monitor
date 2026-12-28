@@ -103,5 +103,26 @@
   "uid": "8249c450d92cd086",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWlBBZ0p2X3pjdFNidUthWC1rOXdpek9GbXcwMGMzbVlKd1pfWjZYVXY1MjFubGxEbEMzVHVPcldlTlVtUUYwWFpGQWdETjRIS3p4V2hMYmhnaFdVTEpCQVF6bWx5SHQ5ZUtqeFZSYUVKTG5EWjRyLWE0ZlhXY1Qtam90ZWdEYnZabEVDSzBzRk9FVnlxSy1vc0I4TXVxT2xEelNaOUZDSXFHVnowWHhTeVB1LVoyeF9ibnpWZTZMWHhqRG54MHd2RVVJZGxQQjVP?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-28T17:32:11+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-28T16:01:33+00:00",
+  "reason": "region: kaliningrad · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "At the Kaliningrad border the greatest threat is a false-flag operation EUobserver",
+  "tier": "news",
+  "title": "At the Kaliningrad border the greatest threat is a false-flag operation - EUobserver",
+  "uid": "5a47b821cc642346",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWFILXQ3RUtPU3lmWEo0aGw2Ykt1YVh4ZmIyZkYteG9iV2hZZFRDNUZkNTRwMzU2V0JNZWFwRXhRTkQ2OTJQZFpWZnNSbkJOQnF0dW4xaTJsU0U2YzVKSG53dGRXYTl4YndQbUdJUk9VQVhQeUJlOEFTblFtcklmNk41N2k2RDlNaldMQ0xsc1ZpNGhDaVZMaHVtUnphR21yWVRXSg?oc=5",
+  "warning": false
  }
 ]
