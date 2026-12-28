@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-28T18:31:43+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": false,
+  "published": "2026-12-28T18:17:26+00:00",
+  "reason": "region: kaliningrad · matched “violation of Finnish airspace”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Putin: As for the violation of Finnish airspace, it was essentially a technical matter. Indeed, our aircraft, an An-124, I believe, entered Finnish airspace over the Gulf of Finland for literally three minutes. The Finnish air traffic controller immediately notified the aircraft's commander, who corrected his course and continued toward Kaliningrad without any further violations.",
+  "tier": "osint",
+  "title": "Putin: As for the violation of Finnish airspace, it was essentially a technical matter. Indeed, our aircraft, an An-124, I believe, entered …",
+  "uid": "0915f37ae8027822",
+  "url": "https://t.me/ClashReport/112166",
+  "warning": false
+ }
+]
