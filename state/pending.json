@@ -19,5 +19,26 @@
   "uid": "4b4a2a643bed6724",
   "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-29T09:02:03+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T07:30:41+00:00",
+  "reason": "official warning about Russia / NATO · matched “provocat” · another report of a story already in the channel",
+  "repeat_of": "Warsaw calls for stronger NATO eastern flank defences after drone incident - AzerNews",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Kh-101 missile over Finland: Zelensky discusses Russian provocation with Alexander Stubb ArmyInform",
+  "tier": "news",
+  "title": "Kh-101 missile over Finland: Zelensky discusses Russian provocation with Alexander Stubb - ArmyInform",
+  "uid": "df2d482d23939f4e",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFlNdF9hQmkweThRelFHNzJ6M1pQYi1iODZGemFnc2plaTRPcTAyb2ZKTFRmTVZ6M1BkRFJXWExkUk4yZGFucnlLeU9LaUlSN0NqM0ZBTUg5Mk5obTFUYjhjYTczeXdYMFBTb0RrTDJ4Y25iTmJZbzJGcmg0RWVBV3lMcThVaVBLVjNDcXA0dm5GcFMtWTRiRVYxSnRBZ3NIbjNTY2x3LVJ3VVpNNHo4N041a2J4eTFFbjI0LUdXS1FTSkFnOU9n?oc=5",
+  "warning": true
  }
 ]

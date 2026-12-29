@@ -198,15 +198,17 @@
  },
  {
   "level": 2,
-  "n": 3,
+  "n": 4,
   "source": "Google News — NATO & the Baltics",
   "stems": [
    "admit",
    "airsp",
+   "alexa",
    "breac",
    "built",
    "calls",
    "compa",
+   "discu",
    "drone",
    "easte",
    "flank",
@@ -216,10 +218,13 @@
    "local",
    "membe",
    "missi",
+   "provo",
    "putin",
    "shahe",
    "stron",
-   "warsa"
+   "stubb",
+   "warsa",
+   "zelen"
   ],
   "title": "Warsaw calls for stronger NATO eastern flank defences after drone incident - AzerNews",
   "ts": "2026-12-28T13:02:21+00:00"
