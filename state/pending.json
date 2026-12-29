@@ -82,5 +82,26 @@
   "uid": "1b96f1708957c324",
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTXd0ZGNKR1Z2RnhiRFVGcUFvZkw5eWFialZBclZjYmdRdHE5OTd6akQwMjhOZWNMUXp3QzFNWloxd2I1R1RPaUUtSlJheFRlR0U3bmVvdFlxeEJXTVZLUHNNNUZGRU85a1cwdVBSS3o0QQ?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-29T16:01:39+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T15:54:55+00:00",
+  "reason": "official warning about Russia / NATO · planning/hypothetical wording, softened · matched “airspace violation” · another report of a story already in the channel",
+  "repeat_of": "Putin: As for the violation of Finnish airspace, it was essentially a technical matter. Indeed, our aircraft, an An-124, I believe, entered …",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations France 24",
+  "tier": "news",
+  "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations - France 24",
+  "uid": "52663edf3aae11f1",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDBvMFdlMS1tdGkxaDFMVWlFMm4yaUR5RXZDemhZekY3SDVDTENTd0xhMXNXTzVpZ3BaMWxuWUQ0WEV6YWVhWmpWMHJFc3VxdkJ1MTYzSWFKYUhzYTdJMkJKaVlYeE45X1J3aG5VNmNsX1RFeDlxZ2wxZW5GZl9LWXhUUDAzTFY2ck5Zcl9NUmlZN3dxQ1VoR09PT0czT0FOOWQyaEwwdV92Q0NWSDg4?oc=5",
+  "warning": true
  }
 ]
