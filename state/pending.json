@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-29T08:02:03+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T07:14:00+00:00",
+  "reason": "region: estonia, nato, russia · matched “escalat (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "Russia's attempts to test NATO boundaries must draw a response, some of Estonia's leading politicians say, even as Finland declines to escalate diplomatically with Moscow.",
+  "tier": "news",
+  "title": "Estonian politicians: Russian boundary-testing demands a response",
+  "uid": "4b4a2a643bed6724",
+  "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response",
+  "warning": false
+ }
+]
