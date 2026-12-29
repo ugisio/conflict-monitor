@@ -61,5 +61,26 @@
   "uid": "254c5cc461f5bf30",
   "url": "https://t.me/novaya_europe/71630",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-29T15:04:10+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2026-12-29T14:13:44+00:00",
+  "reason": "official warning about Russia / NATO · matched “Drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions The Defense Post",
+  "tier": "news",
+  "title": "Poland’s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions - The Defense Post",
+  "uid": "1b96f1708957c324",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GTXd0ZGNKR1Z2RnhiRFVGcUFvZkw5eWFialZBclZjYmdRdHE5OTd6akQwMjhOZWNMUXp3QzFNWloxd2I1R1RPaUUtSlJheFRlR0U3bmVvdFlxeEJXTVZLUHNNNUZGRU85a1cwdVBSS3o0QQ?oc=5",
+  "warning": true
  }
 ]
