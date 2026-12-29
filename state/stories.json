@@ -229,9 +229,12 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — NATO & the Baltics",
   "stems": [
+   "admit",
+   "airsp",
+   "breac",
    "built",
    "calls",
    "compa",
@@ -243,6 +246,8 @@
    "launc",
    "local",
    "membe",
+   "missi",
+   "putin",
    "shahe",
    "stron",
    "warsa"
