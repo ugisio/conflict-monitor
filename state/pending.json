@@ -103,5 +103,26 @@
   "uid": "52663edf3aae11f1",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDBvMFdlMS1tdGkxaDFMVWlFMm4yaUR5RXZDemhZekY3SDVDTENTd0xhMXNXTzVpZ3BaMWxuWUQ0WEV6YWVhWmpWMHJFc3VxdkJ1MTYzSWFKYUhzYTdJMkJKaVlYeE45X1J3aG5VNmNsX1RFeDlxZ2wxZW5GZl9LWXhUUDAzTFY2ck5Zcl9NUmlZN3dxQ1VoR09PT0czT0FOOWQyaEwwdV92Q0NWSDg4?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-29T17:31:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T16:57:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “airspace violation” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Putin: As for the violation of Finnish airspace, it was essentially a technical matter. Indeed, our aircraft, an An-124, I believe, entered …",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Tusk warns Russia is trying to divide NATO over airspace violations in Finland and Poland The New Voice of Ukraine",
+  "tier": "news",
+  "title": "Tusk warns Russia is trying to divide NATO over airspace violations in Finland and Poland - The New Voice of Ukraine",
+  "uid": "3f12c6210cd93353",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0VJRUt4Y0MyOVExUkJlQkdDeVVLd3pTTlV3TlBzYVl0SE1faTFBaXE3SUhIRy1hNUc4V0pMbFRoWmRUZlR0VS1LbmdXSkQxMXBXS1JKdDNKQnlGX3BMQXZsQkQ4Y2RMZTd3Z053NFE5dVBMTDJOcThPQ3JUeWpmbTdFVkg0ODJ2NEJINW5EblhadldtWUdGbkJFS2RxR2J5R05QRWsxajJhQk91d2fSAaoBQVVfeXFMT1BiM3lESG8wSUFCRW9ueTBrV2d3SUxUczZMaE5NdFdMRm1vMHNadHpfUnpiS01fV1VvLXRxVkRiTGdldVZIN2kyRFdrc1dHeDZkc1dEN2dLaEZYdFMybjkxZFpYb2NKU0o1dXNvT2N3dzE1NkNudkJnWGprUzlMMk5RZVI1TFZ5NkdKSHo2N2hvbEhIbzE3WUpIeTAtSWJiSE1UR0lIdVF6TVE?oc=5",
+  "warning": true
  }
 ]
