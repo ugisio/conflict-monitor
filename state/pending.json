@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-29T19:31:27+00:00",
+  "kind": "alert",
+  "lang": "en",
+  "level": 1,
+  "note": "Read via Google News (the embassy site refuses GitHub's servers): headline only - open the link for the full alert.",
+  "posted": false,
+  "published": "2026-12-29T19:17:23+00:00",
+  "reason": "matched “Demonstration Alert”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "us_embassy_warsaw",
+  "source_name": "US Embassy Warsaw alerts",
+  "summary": "",
+  "text": "Demonstration Alert – U.S. Embassy Warsaw, Poland – December 29, 2026 U.S. Embassy In Poland (.gov)",
+  "tier": "official",
+  "title": "Demonstration Alert – U.S. Embassy Warsaw, Poland – December 29, 2026 - U.S. Embassy In Poland (.gov)",
+  "uid": "fd376b8702662fda",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzAzeGhrQjNsTFRiUUFnbVJmR1ZTdGZsRmxfYVpLSXhlYWJoOGpwaE9aa29jSkZTak9TMm8xbThxSkNsdkhmeGhodktVNVpLU0w2enQxeTd1Q1MzSnJZamFzcEN4cU43NHB0OU5yQlloZk9PTi12VHFCMDhEbU0zLUloUnFZbTdWTjgzWGQ5OUpjQQ?oc=5",
+  "warning": false
+ }
+]
