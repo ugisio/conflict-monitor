@@ -40,5 +40,26 @@
   "uid": "df2d482d23939f4e",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFlNdF9hQmkweThRelFHNzJ6M1pQYi1iODZGemFnc2plaTRPcTAyb2ZKTFRmTVZ6M1BkRFJXWExkUk4yZGFucnlLeU9LaUlSN0NqM0ZBTUg5Mk5obTFUYjhjYTczeXdYMFBTb0RrTDJ4Y25iTmJZbzJGcmg0RWVBV3lMcThVaVBLVjNDcXA0dm5GcFMtWTRiRVYxSnRBZ3NIbjNTY2x3LVJ3VVpNNHo4N041a2J4eTFFbjI0LUdXS1FTSkFnOU9n?oc=5",
   "warning": true
+ },
+ {
+  "first_seen": "2026-12-29T13:31:29+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 1,
+  "note": "RU, independent Russian media in exile",
+  "posted": false,
+  "published": "2026-12-29T13:05:19+00:00",
+  "reason": "region: балти, росси, кремл · matched “угроз (in text)”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_novaya",
+  "source_name": "Novaya Gazeta Europe",
+  "summary": "",
+  "text": "✍🏼 Под конец 2026 года людей по всему миру объединяет страх. Почему страх в западных странах выгоден Кремлю и как его преодолеть? В США боятся за будущее демократии, в Западной Европе — беспомощности перед российской угрозой, в странах Балтии — возможной войны, а в России страх перед будущим и безысходностью всё чаще оборачивается горькой шуткой. Но в каждой стране с ним справляются по-своему. Американцы пытаются превратить тревогу в политические гарантии, россияне — в сатиру и память о жертвах репрессий, а жители Балтии убеждают западных соседей: готовиться к угрозам нужно, но поддаваться панике нельзя. ❓ Почему страх западных обществ играет на руку Москве? Рассуждает Гасан Гусейнов . Ссылка без VPN",
+  "tier": "osint",
+  "title": "✍🏼 Под конец 2026 года людей по всему миру объединяет страх. Почему страх в западных странах выгоден Кремлю и как его преодолеть? В США боят…",
+  "uid": "254c5cc461f5bf30",
+  "url": "https://t.me/novaya_europe/71630",
+  "warning": false
  }
 ]
