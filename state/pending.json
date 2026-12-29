@@ -19,5 +19,26 @@
   "uid": "fd376b8702662fda",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzAzeGhrQjNsTFRiUUFnbVJmR1ZTdGZsRmxfYVpLSXhlYWJoOGpwaE9aa29jSkZTak9TMm8xbThxSkNsdkhmeGhodktVNVpLU0w2enQxeTd1Q1MzSnJZamFzcEN4cU43NHB0OU5yQlloZk9PTi12VHFCMDhEbU0zLUloUnFZbTdWTjgzWGQ5OUpjQQ?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-29T20:31:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T19:57:00+00:00",
+  "reason": "region: baltic, nato · matched “sabotage” · another report of a story already in the channel",
+  "repeat_of": "Estonian politicians: Russian boundary-testing demands a response",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Drone incursions, sabotage and political turmoil: A year on NATO’s Baltic front TVP World",
+  "tier": "news",
+  "title": "Drone incursions, sabotage and political turmoil: A year on NATO’s Baltic front - TVP World",
+  "uid": "b56a0130debff041",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGVQaF9HSlhYbjcyaGtzb2JWMkZ2MzdoVlpsbzIxckdmM2EtWVlOXzFkUmVZUnRSMXB5aTQtcUxmMVFJQzViNmFzZm5mbUhxWVRiUTNSWkUwQ19fRGZHVlZfa2d1V29DeWNxRm5hUDFEekhRMXpKSHZQSUljU0NqQzZZSkR4U0tLTmtyWk16NTFQNDhWRF8zTg?oc=5",
+  "warning": false
  }
 ]

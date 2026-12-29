@@ -239,14 +239,19 @@
  },
  {
   "level": 2,
-  "n": 1,
+  "n": 2,
   "source": "ERR News (Estonia, EN)",
   "stems": [
    "bound",
    "deman",
+   "drone",
+   "front",
+   "incur",
    "polit",
    "respo",
-   "testi"
+   "sabot",
+   "testi",
+   "turmo"
   ],
   "title": "Estonian politicians: Russian boundary-testing demands a response",
   "ts": "2026-12-29T08:02:12+00:00"
