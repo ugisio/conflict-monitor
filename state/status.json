@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:11+00:00",
-   "last_run": "2026-12-29T09:57:11+00:00",
+   "last_ok": "2026-12-29T10:01:27+00:00",
+   "last_run": "2026-12-29T10:01:27+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 39,
-   "last_ok": "2026-12-29T09:57:22+00:00",
-   "last_run": "2026-12-29T09:57:22+00:00",
+   "last_ok": "2026-12-29T10:01:36+00:00",
+   "last_run": "2026-12-29T10:01:36+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:09+00:00",
-   "last_run": "2026-12-29T09:57:09+00:00",
+   "last_ok": "2026-12-29T10:01:24+00:00",
+   "last_run": "2026-12-29T10:01:24+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:09+00:00",
-   "last_run": "2026-12-29T09:57:09+00:00",
+   "last_ok": "2026-12-29T10:01:24+00:00",
+   "last_run": "2026-12-29T10:01:24+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:10+00:00",
-   "last_run": "2026-12-29T09:57:10+00:00",
+   "last_ok": "2026-12-29T10:01:25+00:00",
+   "last_run": "2026-12-29T10:01:25+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:12+00:00",
-   "last_run": "2026-12-29T09:57:12+00:00",
+   "last_ok": "2026-12-29T10:01:28+00:00",
+   "last_run": "2026-12-29T10:01:28+00:00",
    "ok": true
   },
   "gnews_airspace": {
@@ -117,128 +117,128 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-29T09:57:15+00:00",
-   "last_run": "2026-12-29T09:57:15+00:00",
+   "last_ok": "2026-12-29T10:01:31+00:00",
+   "last_run": "2026-12-29T10:01:31+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-29T09:57:16+00:00",
-   "last_run": "2026-12-29T09:57:16+00:00",
+   "last_ok": "2026-12-29T10:01:32+00:00",
+   "last_run": "2026-12-29T10:01:32+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-29T09:57:14+00:00",
-   "last_run": "2026-12-29T09:57:14+00:00",
+   "last_ok": "2026-12-29T10:01:30+00:00",
+   "last_run": "2026-12-29T10:01:30+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-29T09:57:18+00:00",
-   "last_run": "2026-12-29T09:57:18+00:00",
+   "last_ok": "2026-12-29T10:01:33+00:00",
+   "last_run": "2026-12-29T10:01:33+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 5,
-   "last_ok": "2026-12-29T09:57:13+00:00",
-   "last_run": "2026-12-29T09:57:13+00:00",
+   "last_ok": "2026-12-29T10:01:29+00:00",
+   "last_run": "2026-12-29T10:01:29+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 16,
-   "last_ok": "2026-12-29T09:57:22+00:00",
-   "last_run": "2026-12-29T09:57:22+00:00",
+   "last_ok": "2026-12-29T10:01:36+00:00",
+   "last_run": "2026-12-29T10:01:36+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 19,
-   "last_ok": "2026-12-29T09:57:21+00:00",
-   "last_run": "2026-12-29T09:57:21+00:00",
+   "last_ok": "2026-12-29T10:01:35+00:00",
+   "last_run": "2026-12-29T10:01:35+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:31+00:00",
-   "last_run": "2026-12-29T09:57:31+00:00",
+   "last_ok": "2026-12-29T10:01:43+00:00",
+   "last_run": "2026-12-29T10:01:43+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 18,
-   "last_ok": "2026-12-29T09:57:27+00:00",
-   "last_run": "2026-12-29T09:57:27+00:00",
+   "last_ok": "2026-12-29T10:01:39+00:00",
+   "last_run": "2026-12-29T10:01:39+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-29T09:57:25+00:00",
-   "last_run": "2026-12-29T09:57:25+00:00",
+   "last_ok": "2026-12-29T10:01:37+00:00",
+   "last_run": "2026-12-29T10:01:37+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-29T09:57:25+00:00",
-   "last_run": "2026-12-29T09:57:25+00:00",
+   "last_ok": "2026-12-29T10:01:37+00:00",
+   "last_run": "2026-12-29T10:01:37+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 17,
-   "last_ok": "2026-12-29T09:57:27+00:00",
-   "last_run": "2026-12-29T09:57:27+00:00",
+   "last_ok": "2026-12-29T10:01:38+00:00",
+   "last_run": "2026-12-29T10:01:38+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 16,
-   "last_ok": "2026-12-29T09:57:26+00:00",
-   "last_run": "2026-12-29T09:57:26+00:00",
+   "last_ok": "2026-12-29T10:01:38+00:00",
+   "last_run": "2026-12-29T10:01:38+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-29T09:57:28+00:00",
-   "last_run": "2026-12-29T09:57:28+00:00",
+   "last_ok": "2026-12-29T10:01:40+00:00",
+   "last_run": "2026-12-29T10:01:40+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 18,
-   "last_ok": "2026-12-29T09:57:28+00:00",
-   "last_run": "2026-12-29T09:57:28+00:00",
+   "last_ok": "2026-12-29T10:01:40+00:00",
+   "last_run": "2026-12-29T10:01:40+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:20+00:00",
-   "last_run": "2026-12-29T09:57:20+00:00",
+   "last_ok": "2026-12-29T10:01:34+00:00",
+   "last_run": "2026-12-29T10:01:34+00:00",
    "ok": true
   },
   "us_embassy_riga": {
@@ -253,40 +253,40 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:19+00:00",
-   "last_run": "2026-12-29T09:57:19+00:00",
+   "last_ok": "2026-12-29T10:01:33+00:00",
+   "last_run": "2026-12-29T10:01:33+00:00",
    "ok": true
   },
   "us_embassy_vilnius": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:19+00:00",
-   "last_run": "2026-12-29T09:57:19+00:00",
+   "last_ok": "2026-12-29T10:01:34+00:00",
+   "last_run": "2026-12-29T10:01:34+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:20+00:00",
-   "last_run": "2026-12-29T09:57:20+00:00",
+   "last_ok": "2026-12-29T10:01:34+00:00",
+   "last_run": "2026-12-29T10:01:34+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:08+00:00",
-   "last_run": "2026-12-29T09:57:08+00:00",
+   "last_ok": "2026-12-29T10:01:23+00:00",
+   "last_run": "2026-12-29T10:01:23+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-29T09:57:09+00:00",
-   "last_run": "2026-12-29T09:57:09+00:00",
+   "last_ok": "2026-12-29T10:01:23+00:00",
+   "last_run": "2026-12-29T10:01:23+00:00",
    "ok": true
   }
  },
@@ -295,16 +295,6 @@
  "overall_since": "2026-12-14T14:01:51+00:00",
  "pinned_message_id": 482,
  "recent_levels": [
-  {
-   "level": 2,
-   "raw_level": 2,
-   "reason": "region: белорус, росси · matched “угроз (in text)” · story escalated from L1 (2 reports so far)",
-   "source": "Novaya Gazeta Europe",
-   "title": "Стендап-комика Славу Комиссаренко объявили в розыск в России МВД России объявило в уголовный розыск белорусского стендап-комика Славу Комисс…",
-   "title_key": "стендап комика славу комиссаренко объявили розыск россии россии",
-   "ts": "2026-12-15T10:01:38+00:00",
-   "url": "https://t.me/novaya_europe/70978"
-  },
   {
    "level": 1,
    "raw_level": 1,
@@ -1296,6 +1286,6 @@
    "url": "https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response"
   }
  ],
- "runs": 4711,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Estonian politicians: Russian boundary-testing demands a response\n<a href=\"https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response\">ERR News (Estonia, EN)</a> · Tue 29 Dec 10:02 · at L2 since Sat 26 Dec 17:01 (15 items at this level in 72 h)\n<b>Why L2:</b> region: estonia, nato, russia · matched “escalat (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Tue 29 Dec 11:57 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 4712,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Estonian politicians: Russian boundary-testing demands a response\n<a href=\"https://news.err.ee/1610235523/estonian-politicians-russian-boundary-testing-demands-a-response\">ERR News (Estonia, EN)</a> · Tue 29 Dec 10:02 · at L2 since Sat 26 Dec 17:01 (15 items at this level in 72 h)\n<b>Why L2:</b> region: estonia, nato, russia · matched “escalat (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Tue 29 Dec 12:01 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
