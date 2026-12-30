@@ -145,5 +145,26 @@
   "uid": "96a3c12366af23d6",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTE0YnpLcWc5cDY3azFJWDlhYWpBWV9wbjlIY2RGaTBqTzRvcFo5TEU1ZHF1RnRoTkl4V3BtZUxpOGdFc1ZyWmxxRkZzLW9WU24yX09kTkQweUl2YjlsaWtlYjJXTHVnTFJsN1VWM0o1ZlBoM0ZFZjZaaWlKcDU3c3JuNHNVVEhEXzU1aEo2M2VmVms3SGI1X3paa2tBVGppMlJCUE9IY2tpWGVqWlNHa3g0cW5lYjl5a0V4aTVHWWlQdWxJQ1HSAcIBQVVfeXFMTzZkVDhJd282SFBuclozMVZ5cEdKcVdscnotTDBiTTR0dmxVZnZsRUF6c1VKV0lpaGtYLUFxbUt0QzN4RWFpQjlDbm9MOEFTQk1lWlo1TnJ3aG5UX0IyUXN1RzdzMENZdmd4UFZmTzJjV0NrNWlnSVhhUmRLUUJob190eDVvbW5pS1gtWjNkOVU4elBPdGlYY25lQzhjeFdwYThTTDgyd19TQjNTUEEzeXRlcGJ2MHp4amx0MFlYcVc0Z1E?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-30T16:17:59+00:00",
+  "kind": "post",
+  "lang": "ru",
+  "level": 2,
+  "note": "RU, independent Russian media in exile",
+  "posted": false,
+  "published": "2026-12-30T15:41:49+00:00",
+  "reason": "region: беларус, росси · matched “ударственных органов Республики Беларус (in text)” · another report of a story already in the channel",
+  "repeat_of": "Россия и Украина передали друг другу по 350 пленных. Столько же должны обменять завтра На КПП «Новая Гута» на границе Беларуси с Украиной пр…",
+  "repeats": 0,
+  "source_id": "tg_novaya",
+  "source_name": "Novaya Gazeta Europe",
+  "summary": "",
+  "text": "В Беларуси признали «экстремистским» сайт «Афиши Daily». Издание входит в медиахолдинг, принадлежащий Сбербанку Сайт российского издания «Афиша Daily», входящего в подконтрольный Сбербанку медиахолдинг Rambler&Co, внесли в список «экстремистских материалов» Беларуси. Соответствующее решение 29 декабря принял суд Горецкого района Могилевской области. Оно «подлежит немедленному исполнению», говорится на сайте Министерства информации Беларуси. Причины признания материалов издания «экстремистскими» не уточняются. Тем же решением суда в перечень внесли сайты трех украинских изданий — LIGA.net , ASPInews и Gazeta.ua . 🔵 Реакция . Издание «Афиша Daily» работает в строгом соответствии с российским законодательством, выполняет требования РКН и других профильных ведомств, заявили там. «Предписаний от государственных органов Республики Беларусь компания \"Афиша\" не получала. Редакция открыта к диалогу и продолжает выпускать материалы в штатном режиме», — добавили в редакции. 🔵 Контекст . «Афиша Daily» — российское издание о культуре, искусстве, развлечениях и городской жизни. Помимо него, в медиахолдинг Rambler&Co входят «Лента.ру», «Газета.Ru», LiveJournal, «Чемпионат» и «Секрет фирмы». В 2020 году Сбербанк стал единственным владельцем Rambler Group, выкупив 45% холдинга у бизнесмена Александра Мамута. В 2020 году «Афиша Daily» освещала массовые протесты против фальсификации президентских выборов в Беларуси. 📍 Читать без VPN Подписаться на «Новую-Европа»",
+  "tier": "osint",
+  "title": "В Беларуси признали «экстремистским» сайт «Афиши Daily». Издание входит в медиахолдинг, принадлежащий Сбербанку Сайт российского издания «Аф…",
+  "uid": "55481f3393b496d5",
+  "url": "https://t.me/novaya_europe/71693",
+  "warning": false
  }
 ]
