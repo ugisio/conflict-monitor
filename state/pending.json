@@ -19,5 +19,26 @@
   "uid": "c2478db5433bcefc",
   "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-30T08:31:55+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-29T05:42:36+00:00",
+  "reason": "region: latvia, latvian, russia · matched “airspace closed” · single source, held at WATCH until another source corroborates · another report of a story already in the channel",
+  "repeat_of": "Possible airspace threat in Latvia's east is over / Article - Latvian Public Service Media",
+  "repeats": 0,
+  "source_id": "gnews_airspace",
+  "source_name": "Google News — airspace / NOTAM",
+  "summary": "",
+  "text": "Latvian airspace closed to Russian planes / Article Latvian Public Service Media",
+  "tier": "news",
+  "title": "Latvian airspace closed to Russian planes / Article - Latvian Public Service Media",
+  "uid": "f1374972b2d4e2cd",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJMa3c0R3ltUVRENk5ia2ZySE40SkUzYUtpYTltenBTMy0xY0c2ZDNDVDVzYTRjVVlYRkRfMjB6WC1FVTZSNFVhQmY3QXBIaExTcFY5RzlxTy10c21NSzlERnd6SVhZNl9qaWdqNWQ1aW15d21MZW1ZaEc3aU9nQ2tzOWU2WmVLX2FiTWNDTUJSYmVFaUl3cjBDTQ?oc=5",
+  "warning": false
  }
 ]
