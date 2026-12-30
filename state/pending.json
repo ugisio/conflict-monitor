@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-30T07:31:28+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-30T07:04:00+00:00",
+  "reason": "region: estonia, russia · matched “Drone” · another report of a story already in the channel",
+  "repeat_of": "Estonian politicians: Russian boundary-testing demands a response",
+  "repeats": 0,
+  "source_id": "err_en",
+  "source_name": "ERR News (Estonia, EN)",
+  "summary": "",
+  "text": "A large amount of suspected drone debris has washed up along the coast in eastern Estonia in recent days, and the parts are thought to be from Ukrainian UAVs used to attack Russia.",
+  "tier": "news",
+  "title": "Drone debris continues to wash up on Estonia's beaches",
+  "uid": "c2478db5433bcefc",
+  "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+  "warning": false
+ }
+]

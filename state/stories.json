@@ -229,10 +229,13 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "ERR News (Estonia, EN)",
   "stems": [
+   "beach",
    "bound",
+   "conti",
+   "debri",
    "deman",
    "drone",
    "front",
