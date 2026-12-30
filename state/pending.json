@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-30T19:31:41+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-30T15:50:00+00:00",
+  "reason": "region: baltic, estonia · matched “drone” · another report of a story already in the channel",
+  "repeat_of": "Possible airspace threat in Latvia's east is over / Article - Latvian Public Service Media",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones Українська правда",
+  "tier": "news",
+  "title": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones - Українська правда",
+  "uid": "b3116175c604bfba",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DR29uRElKQjdTc3hIWGF6RzY1WVB4UkRQZlpETUMyX3dEMFJQT1hPTFZ4UDFtaHVTaG54bVFySEdBVGk3QklJazE5c3VfR0ttZjBjWjRNTHNOSE9wQzduWVRFUkvSAXBBVV95cUxOVU5pRjNoejVRRFA0dHJaQ3hSRlRyR1FDOXUwM0lGeVpUbktQZ3RRMVFtdGMxLXY2emxXSDM3bEFxcDZLZGVRSTh6VmEzWXhsNks5ZXJUeE9ldnB2QXp0S094d3o3ZWNPY25VUURZV2hf?oc=5",
+  "warning": false
+ }
+]

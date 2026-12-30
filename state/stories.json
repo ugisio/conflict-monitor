@@ -207,14 +207,18 @@
  },
  {
   "level": 2,
-  "n": 2,
+  "n": 3,
   "source": "Google News — Latvia security",
   "stems": [
    "airsp",
    "artic",
    "close",
+   "coast",
+   "debri",
+   "drone",
    "plane",
-   "possi"
+   "possi",
+   "washe"
   ],
   "title": "Possible airspace threat in Latvia's east is over / Article - Latvian Public Service Media",
   "ts": "2026-12-30T00:31:34+00:00"
