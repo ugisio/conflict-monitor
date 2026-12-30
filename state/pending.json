@@ -40,5 +40,26 @@
   "uid": "b56a0130debff041",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGVQaF9HSlhYbjcyaGtzb2JWMkZ2MzdoVlpsbzIxckdmM2EtWVlOXzFkUmVZUnRSMXB5aTQtcUxmMVFJQzViNmFzZm5mbUhxWVRiUTNSWkUwQ19fRGZHVlZfa2d1V29DeWNxRm5hUDFEekhRMXpKSHZQSUljU0NqQzZZSkR4U0tLTmtyWk16NTFQNDhWRF8zTg?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-30T00:31:25+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-28T22:42:01+00:00",
+  "reason": "region: latvia, latvian · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Possible airspace threat in Latvia's east is over / Article Latvian Public Service Media",
+  "tier": "news",
+  "title": "Possible airspace threat in Latvia's east is over / Article - Latvian Public Service Media",
+  "uid": "389b493c449f9148",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3d5LTVSM2g4Y0NfeExieC1GM3BOX1pHeVB2bjh4QzRsd2dNeFRvRW1YaEMyRkZLOTBJdzRmVmdsNGoySl9GeEN0UGNFQkNTc0xYODgxZU01ejcxbFc0N2xGR2J2WVZHR0V3U2o1S1lpZFdMemF0UHBhU2dMVVBqMUgxTzQ5NDVLeE5Ydm9ZOE5jeWVaXzJNUmxKOHVMZXNmVllHVVlCTDVQbjdudVo5Yw?oc=5",
+  "warning": false
  }
 ]
