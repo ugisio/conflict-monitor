@@ -124,5 +124,26 @@
   "uid": "d3a14e5868f9b96f",
   "url": "https://t.me/meduzalive/152680",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-30T15:32:13+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-30T14:26:00+00:00",
+  "reason": "region: estonia, russia · matched “defense minister”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russia restores World War II-era runways near Estonia’s border, defense minister says The New Voice of Ukraine",
+  "tier": "news",
+  "title": "Russia restores World War II-era runways near Estonia’s border, defense minister says - The New Voice of Ukraine",
+  "uid": "96a3c12366af23d6",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTE0YnpLcWc5cDY3azFJWDlhYWpBWV9wbjlIY2RGaTBqTzRvcFo5TEU1ZHF1RnRoTkl4V3BtZUxpOGdFc1ZyWmxxRkZzLW9WU24yX09kTkQweUl2YjlsaWtlYjJXTHVnTFJsN1VWM0o1ZlBoM0ZFZjZaaWlKcDU3c3JuNHNVVEhEXzU1aEo2M2VmVms3SGI1X3paa2tBVGppMlJCUE9IY2tpWGVqWlNHa3g0cW5lYjl5a0V4aTVHWWlQdWxJQ1HSAcIBQVVfeXFMTzZkVDhJd282SFBuclozMVZ5cEdKcVdscnotTDBiTTR0dmxVZnZsRUF6c1VKV0lpaGtYLUFxbUt0QzN4RWFpQjlDbm9MOEFTQk1lWlo1TnJ3aG5UX0IyUXN1RzdzMENZdmd4UFZmTzJjV0NrNWlnSVhhUmRLUUJob190eDVvbW5pS1gtWjNkOVU4elBPdGlYY25lQzhjeFdwYThTTDgyd19TQjNTUEEzeXRlcGJ2MHp4amx0MFlYcVc0Z1E?oc=5",
+  "warning": false
  }
 ]
