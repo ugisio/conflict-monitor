@@ -40,5 +40,26 @@
   "uid": "a3c71bebe96d7cd0",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZ1NDFxaVJqcnYzQmlYLWlQbXJ6V183a3lFaWZNYkJNQm9pVF9yLW5rdmV1QzJOWGo2MjdCeW9fcGxQZkNscVRXOXVkMmFrSTlQUHU3ZmMwWnhMRGhMVWRqRk45V3hxTkdSN01HVTdHTXFXenl2X3pOdm1WMFJ5aWdILUM?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-31T14:01:33+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T13:33:47+00:00",
+  "reason": "region: estonia, russia · matched “Defense Minister” · another report of a story already in the channel",
+  "repeat_of": "Russia restores World War II-era runways near Estonia’s border, defense minister says - The New Voice of Ukraine",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russia Restores WWII-Era Airfields Near Estonian Border, Defense Minister Says Kyiv Post",
+  "tier": "news",
+  "title": "Russia Restores WWII-Era Airfields Near Estonian Border, Defense Minister Says - Kyiv Post",
+  "uid": "17f094a4b9173e4f",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuYkZPaE9DR1Y3T0FXdGF3aFRub0xoR1psV3ctbEk5TlRzNXFId3hKR1ozYlFMYjJmUEhmZE5TeG15TTJwd3llc0lPUQ?oc=5",
+  "warning": false
  }
 ]
