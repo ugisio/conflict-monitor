@@ -103,5 +103,26 @@
   "uid": "d3b50ecf087e5128",
   "url": "https://t.me/novaya_europe/71736",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-31T16:31:30+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T15:46:31+00:00",
+  "reason": "region: estonia, russia · matched “Drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_nato",
+  "source_name": "Google News — NATO & the Baltics",
+  "summary": "",
+  "text": "Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases? UNITED24 Media",
+  "tier": "news",
+  "title": "Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases? - UNITED24 Media",
+  "uid": "8948cd94c5ee30f7",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEZSY245dGlrYkNDelBqS2lNYUpyZVdNSE5fdmc5NXNGV0ZER1VKSUJ4bUlSRkJ4NU9GS3lOZ254YUpZOE5pMVZBVUxQQzhuRlNwc3pxQWJoRWdpZWthU3V2blcxWl8wa2IyTllZd0wtX3VWcktnQW5FX0VMYnpRUXlqZmNfTTVLT0FGUGlIcmhTTkNiVXRienpzaDJVdmxqUlBSWVR6dGcxNkxTdFRpQ0FoRzZGSGZtaUlRYmwwSQ?oc=5",
+  "warning": false
  }
 ]
