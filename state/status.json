@@ -5,48 +5,48 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:28+00:00",
-   "last_run": "2026-12-31T16:01:28+00:00",
+   "last_ok": "2026-12-31T16:17:49+00:00",
+   "last_run": "2026-12-31T16:17:49+00:00",
    "ok": true
   },
   "err_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 50,
-   "last_ok": "2026-12-31T16:01:39+00:00",
-   "last_run": "2026-12-31T16:01:39+00:00",
+   "last_ok": "2026-12-31T16:17:56+00:00",
+   "last_run": "2026-12-31T16:17:56+00:00",
    "ok": true
   },
   "fcdo_estonia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:26+00:00",
-   "last_run": "2026-12-31T16:01:26+00:00",
+   "last_ok": "2026-12-31T16:17:47+00:00",
+   "last_run": "2026-12-31T16:17:47+00:00",
    "ok": true
   },
   "fcdo_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:26+00:00",
-   "last_run": "2026-12-31T16:01:26+00:00",
+   "last_ok": "2026-12-31T16:17:47+00:00",
+   "last_run": "2026-12-31T16:17:47+00:00",
    "ok": true
   },
   "fcdo_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:26+00:00",
-   "last_run": "2026-12-31T16:01:26+00:00",
+   "last_ok": "2026-12-31T16:17:47+00:00",
+   "last_run": "2026-12-31T16:17:47+00:00",
    "ok": true
   },
   "germany_latvia": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:29+00:00",
-   "last_run": "2026-12-31T16:01:29+00:00",
+   "last_ok": "2026-12-31T16:17:49+00:00",
+   "last_run": "2026-12-31T16:17:49+00:00",
    "ok": true
   },
   "gnews_airspace": {
@@ -117,136 +117,136 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-31T16:01:34+00:00",
-   "last_run": "2026-12-31T16:01:34+00:00",
+   "last_ok": "2026-12-31T16:17:52+00:00",
+   "last_run": "2026-12-31T16:17:52+00:00",
    "ok": true
   },
   "israel_emb_finland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 4,
-   "last_ok": "2026-12-31T16:01:35+00:00",
-   "last_run": "2026-12-31T16:01:35+00:00",
+   "last_ok": "2026-12-31T16:17:53+00:00",
+   "last_run": "2026-12-31T16:17:53+00:00",
    "ok": true
   },
   "israel_emb_lithuania": {
    "error": "",
    "fail_streak": 0,
    "items_last": 2,
-   "last_ok": "2026-12-31T16:01:32+00:00",
-   "last_run": "2026-12-31T16:01:32+00:00",
+   "last_ok": "2026-12-31T16:17:51+00:00",
+   "last_run": "2026-12-31T16:17:51+00:00",
    "ok": true
   },
   "israel_emb_poland": {
    "error": "",
    "fail_streak": 0,
    "items_last": 3,
-   "last_ok": "2026-12-31T16:01:36+00:00",
-   "last_run": "2026-12-31T16:01:36+00:00",
+   "last_ok": "2026-12-31T16:17:54+00:00",
+   "last_run": "2026-12-31T16:17:54+00:00",
    "ok": true
   },
   "israel_emb_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 5,
-   "last_ok": "2026-12-31T16:01:31+00:00",
-   "last_run": "2026-12-31T16:01:31+00:00",
+   "last_ok": "2026-12-31T16:17:50+00:00",
+   "last_run": "2026-12-31T16:17:50+00:00",
    "ok": true
   },
   "lrt_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 25,
-   "last_ok": "2026-12-31T16:01:40+00:00",
-   "last_run": "2026-12-31T16:01:40+00:00",
+   "last_ok": "2026-12-31T16:17:56+00:00",
+   "last_run": "2026-12-31T16:17:56+00:00",
    "ok": true
   },
   "lsm_en": {
    "error": "",
    "fail_streak": 0,
    "items_last": 34,
-   "last_ok": "2026-12-31T16:01:38+00:00",
-   "last_run": "2026-12-31T16:01:38+00:00",
+   "last_ok": "2026-12-31T16:17:55+00:00",
+   "last_run": "2026-12-31T16:17:55+00:00",
    "ok": true
   },
   "polymarket": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:48+00:00",
-   "last_run": "2026-12-31T16:01:48+00:00",
+   "last_ok": "2026-12-31T16:18:01+00:00",
+   "last_run": "2026-12-31T16:18:01+00:00",
    "ok": true
   },
   "tg_astra": {
    "error": "",
    "fail_streak": 0,
    "items_last": 9,
-   "last_ok": "2026-12-31T16:01:43+00:00",
-   "last_run": "2026-12-31T16:01:43+00:00",
+   "last_ok": "2026-12-31T16:17:58+00:00",
+   "last_run": "2026-12-31T16:17:58+00:00",
    "ok": true
   },
   "tg_clashreport": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-31T16:01:41+00:00",
-   "last_run": "2026-12-31T16:01:41+00:00",
+   "last_ok": "2026-12-31T16:17:56+00:00",
+   "last_run": "2026-12-31T16:17:56+00:00",
    "ok": true
   },
   "tg_disclosetv": {
    "error": "",
    "fail_streak": 0,
-   "items_last": 14,
-   "last_ok": "2026-12-31T16:01:41+00:00",
-   "last_run": "2026-12-31T16:01:41+00:00",
+   "items_last": 13,
+   "last_ok": "2026-12-31T16:17:57+00:00",
+   "last_run": "2026-12-31T16:17:57+00:00",
    "ok": true
   },
   "tg_meduza": {
    "error": "",
    "fail_streak": 0,
    "items_last": 20,
-   "last_ok": "2026-12-31T16:01:43+00:00",
-   "last_run": "2026-12-31T16:01:43+00:00",
+   "last_ok": "2026-12-31T16:17:58+00:00",
+   "last_run": "2026-12-31T16:17:58+00:00",
    "ok": true
   },
   "tg_nexta": {
    "error": "",
    "fail_streak": 0,
    "items_last": 13,
-   "last_ok": "2026-12-31T16:01:42+00:00",
-   "last_run": "2026-12-31T16:01:42+00:00",
+   "last_ok": "2026-12-31T16:17:57+00:00",
+   "last_run": "2026-12-31T16:17:57+00:00",
    "ok": true
   },
   "tg_novaya": {
    "error": "",
    "fail_streak": 0,
    "items_last": 13,
-   "last_ok": "2026-12-31T16:01:44+00:00",
-   "last_run": "2026-12-31T16:01:44+00:00",
+   "last_ok": "2026-12-31T16:17:58+00:00",
+   "last_run": "2026-12-31T16:17:58+00:00",
    "ok": true
   },
   "tg_rybar": {
    "error": "",
    "fail_streak": 0,
    "items_last": 12,
-   "last_ok": "2026-12-31T16:01:45+00:00",
-   "last_run": "2026-12-31T16:01:45+00:00",
+   "last_ok": "2026-12-31T16:17:59+00:00",
+   "last_run": "2026-12-31T16:17:59+00:00",
    "ok": true
   },
   "us_embassy_helsinki": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:37+00:00",
-   "last_run": "2026-12-31T16:01:37+00:00",
+   "last_ok": "2026-12-31T16:17:55+00:00",
+   "last_run": "2026-12-31T16:17:55+00:00",
    "ok": true
   },
   "us_embassy_riga": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:26+00:00",
-   "last_run": "2026-12-31T16:01:26+00:00",
+   "last_ok": "2026-12-31T16:17:47+00:00",
+   "last_run": "2026-12-31T16:17:47+00:00",
    "ok": true
   },
   "us_embassy_tallinn": {
@@ -261,32 +261,32 @@
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:37+00:00",
-   "last_run": "2026-12-31T16:01:37+00:00",
+   "last_ok": "2026-12-31T16:17:54+00:00",
+   "last_run": "2026-12-31T16:17:54+00:00",
    "ok": true
   },
   "us_embassy_warsaw": {
    "error": "",
    "fail_streak": 0,
    "items_last": 1,
-   "last_ok": "2026-12-31T16:01:37+00:00",
-   "last_run": "2026-12-31T16:01:37+00:00",
+   "last_ok": "2026-12-31T16:17:54+00:00",
+   "last_run": "2026-12-31T16:17:54+00:00",
    "ok": true
   },
   "us_state_latvia": {
    "error": "page blocked (403); relying on the advisories RSS feed",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:25+00:00",
-   "last_run": "2026-12-31T16:01:25+00:00",
+   "last_ok": "2026-12-31T16:17:46+00:00",
+   "last_run": "2026-12-31T16:17:46+00:00",
    "ok": true
   },
   "us_state_rss": {
    "error": "",
    "fail_streak": 0,
    "items_last": 0,
-   "last_ok": "2026-12-31T16:01:25+00:00",
-   "last_run": "2026-12-31T16:01:25+00:00",
+   "last_ok": "2026-12-31T16:17:47+00:00",
+   "last_run": "2026-12-31T16:17:47+00:00",
    "ok": true
   }
  },
@@ -1226,6 +1226,6 @@
    "url": "https://t.me/novaya_europe/71736"
   }
  ],
- "runs": 4827,
- "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Россия перебросит в Калининград до 4000 военных, утверждают в НАТО Россия планирует увеличить военный контингет в Калининградской области на…\n<a href=\"https://t.me/novaya_europe/71736\">Novaya Gazeta Europe</a> · Thu 31 Dec 17:01 · at L2 since Mon 28 Dec 19:32 (12 items at this level in 72 h)\n<b>Why L2:</b> region: калининград, нато, росси · matched “переброски войск (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Thu 31 Dec 18:01 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
+ "runs": 4828,
+ "status_text": "📟 <b>CURRENT LEVEL: 🟡 L2 WATCH.</b> Россия перебросит в Калининград до 4000 военных, утверждают в НАТО Россия планирует увеличить военный контингет в Калининградской области на…\n<a href=\"https://t.me/novaya_europe/71736\">Novaya Gazeta Europe</a> · Thu 31 Dec 17:01 · at L2 since Mon 28 Dec 19:32 (12 items at this level in 72 h)\n<b>Why L2:</b> region: калининград, нато, росси · matched “переброски войск (in text)”\n<b>Suggested action at L2:</b> Stay aware.\nLevel = highest of the last 72 h · updated Thu 31 Dec 18:18 · sources OK 33/36 · <a href=\"https://t.me/c/4455291623/25\">📖 Level guide</a>\nScale: ⚫5 Critical 🔴4 Urgent 🟠3 Elevated 🟡2 Watch 🟢1 Info ⚪0 Quiet"
 }
