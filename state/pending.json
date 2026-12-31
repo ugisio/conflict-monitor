@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2026-12-31T23:31:33+00:00",
+  "kind": "post",
+  "lang": "en",
+  "level": 2,
+  "note": "EN, conflict news aggregator",
+  "posted": true,
+  "published": "2026-12-31T23:15:03+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "tg_clashreport",
+  "source_name": "Clash Report",
+  "summary": "",
+  "text": "Nicolás Maduro planned to sack Vice President Delcy Rodríguez just two days after the U.S. operation that ousted him. Rodríguez had already considered resigning amid growing tensions with Maduro and his wife, Cilia Flores. She repeatedly warned Maduro that Trump’s threats were real, but he dismissed her concerns, believing Russia and China would intervene. Instead of being dismissed on January 5, 2026, Rodríguez was sworn in as acting president that day. Source: El País",
+  "tier": "osint",
+  "title": "Nicolás Maduro planned to sack Vice President Delcy Rodríguez just two days after the U.S. operation that ousted him. Rodríguez had already …",
+  "uid": "ddc108886e4029db",
+  "url": "https://t.me/ClashReport/112481",
+  "warning": true
+ }
+]
