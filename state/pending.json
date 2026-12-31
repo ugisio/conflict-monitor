@@ -40,5 +40,26 @@
   "uid": "55f36a12f813360f",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0ZHWE10ZENYZzZSLXBhTzR0blJaQzdTT2V6aVN6UVlhMldCU0VxdHFfdUpNNW1ocTRXeVlCR3MxUFlyVmV1ZlhzWmhvSEFfNUlob1ExWkdJbXNnZTA5WFVuRk5kWTBPS0E1WnhJbkdUZnFhZDZELWZ3U1IzdlJsb3ZoN0ZtQzh2Qnp3bkkzY1U?oc=5",
   "warning": false
+ },
+ {
+  "first_seen": "2026-12-31T05:31:27+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T04:31:09+00:00",
+  "reason": "region: baltic, russia · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Baltic societies draw ever closer amid Russian threat Le Monde.fr",
+  "tier": "news",
+  "title": "Baltic societies draw ever closer amid Russian threat - Le Monde.fr",
+  "uid": "f7eb36ef4ba3b936",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajcxU3pQT1Ziam92aXJxU0taSUp2V0xFWUlMaWlUQTFoZV9PQWV6YVB3M3cxekJ2dEsxcXZYVmtkNUxGNmZnNTc2Zl9aSmhxVWNSU3hNdnlheWVPMlNFZnJJYnFOZ3dZX3BTellVRkdXaW9UMlZiZXFyVXYtalFqRzY1N3RBZ3RSS3dLN2pDdHJMbjhTdnUtYTBnMkZvVTU1bmYzTWoxcExCUlNWOXl2V0ZfanVXR0Z4Qms4VE1JSk83ajFjT2c?oc=5",
+  "warning": false
  }
 ]
