@@ -249,5 +249,34 @@
   ],
   "title": "Baltic societies draw ever closer amid Russian threat - Le Monde.fr",
   "ts": "2026-12-31T05:31:34+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "LRT (Lithuania, EN)",
+  "stems": [
+   "accou",
+   "cyber",
+   "expos",
+   "perso",
+   "sever",
+   "sodra",
+   "thous"
+  ],
+  "title": "Cyberattack on Lithuania’s Sodra exposes data from several thousand personal accounts",
+  "ts": "2026-12-31T13:01:46+00:00"
+ },
+ {
+  "level": 2,
+  "n": 1,
+  "source": "Google News — Latvia security",
+  "stems": [
+   "bigge",
+   "build",
+   "conce",
+   "troop"
+  ],
+  "title": "Kaliningrad's troop buildup may conceal a bigger threat to NATO - TVP World",
+  "ts": "2026-12-31T13:01:46+00:00"
  }
 ]

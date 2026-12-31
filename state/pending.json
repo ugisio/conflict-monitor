@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "first_seen": "2026-12-31T13:01:38+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T12:50:00+00:00",
+  "reason": "region: lithuania · hybrid incident (sabotage/arson/cyber) → WATCH · matched “attack on Lithuania”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "lrt_en",
+  "source_name": "LRT (Lithuania, EN)",
+  "summary": "",
+  "text": "Lithuania’s State Social Insurance Fund, Sodra, said Thursday that hackers had gained unauthorised access to thousands of residents’ personal accounts and leaked some of their data in a cyber incident.",
+  "tier": "news",
+  "title": "Cyberattack on Lithuania’s Sodra exposes data from several thousand personal accounts",
+  "uid": "46d95fdd26ec983d",
+  "url": "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts",
+  "warning": false
+ },
+ {
+  "first_seen": "2026-12-31T13:01:38+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T12:50:04+00:00",
+  "reason": "region: kaliningrad, nato · planning/hypothetical wording, softened · matched “troop buildup”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Kaliningrad's troop buildup may conceal a bigger threat to NATO TVP World",
+  "tier": "news",
+  "title": "Kaliningrad's troop buildup may conceal a bigger threat to NATO - TVP World",
+  "uid": "a3c71bebe96d7cd0",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZ1NDFxaVJqcnYzQmlYLWlQbXJ6V183a3lFaWZNYkJNQm9pVF9yLW5rdmV1QzJOWGo2MjdCeW9fcGxQZkNscVRXOXVkMmFrSTlQUHU3ZmMwWnhMRGhMVWRqRk45V3hxTkdSN01HVTdHTXFXenl2X3pOdm1WMFJ5aWdILUM?oc=5",
+  "warning": false
+ }
+]
