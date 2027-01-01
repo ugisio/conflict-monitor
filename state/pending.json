@@ -19,5 +19,26 @@
   "uid": "ddc108886e4029db",
   "url": "https://t.me/ClashReport/112481",
   "warning": true
+ },
+ {
+  "first_seen": "2027-01-01T05:01:35+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 1,
+  "note": "",
+  "posted": false,
+  "published": "2026-12-31T13:32:00+00:00",
+  "reason": "region: latvia · matched “training” · another report of a story already in the channel",
+  "repeat_of": "Nicolás Maduro planned to sack Vice President Delcy Rodríguez just two days after the U.S. operation that ousted him. Rodríguez had already …",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "U.S. Special Operations Forces host demolition training exercise in Latvia [Image 11 of 12] DVIDS",
+  "tier": "news",
+  "title": "U.S. Special Operations Forces host demolition training exercise in Latvia [Image 11 of 12] - DVIDS",
+  "uid": "1cd44ff97dd75dcf",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenFJeHlwR2RCNDRmc05ia3EyaDNFUzlRbXZ1Q2V2al9SZmwwbVRUWU9NWGhqclVTQnR4aHV2MnprVmVISDdEV08wLTNZNDQ4OHJGLV9GX2ZZbTRad3dScTNCTHRDck5FandzRGl4QmE0Tk55cFJnNUMwb2VRYkV1cE5hdWtpZFJlUDB4bmJTZEZDMUxTUUxfMmd4SFF5N1ZhMlZOdVpOdTFNeGR6aFE?oc=5",
+  "warning": false
  }
 ]
