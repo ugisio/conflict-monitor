@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2027-01-01T10:31:20+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2027-01-01T10:15:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “official warning”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Stubb warns of Russian security threats and AI disruption in New Year’s speech Helsinki Times",
+  "tier": "news",
+  "title": "Stubb warns of Russian security threats and AI disruption in New Year’s speech - Helsinki Times",
+  "uid": "70ea729e7b300417",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcjZ2SGUwckwyNVFmWnA5aGJDY2NIRUg3bzdPRWRVckM5ZjNNNUh3WEp6LTZNWGFpMTZYZGtTYUVreUpQM1d1UERhb3k5bTM4a0ZNV2VUUkNtd2lya1hodUNMaWY0OVZmRXFvUGRNTmd0YzhTTXVIYlpCWE1oRXJyYTF1UlJNLTFESkhydGlEQ2FCRG93U2o4SUFOeGpRVHRLVVZGdzU1ZXBqOFZab2lYTVRXeUZaeTBFTEs4blJ6R3hURVBTd1VGcmFGeWJVcTAta3Z2QXVsdU5iSmVzTndDMENrbw?oc=5",
+  "warning": true
+ }
+]
