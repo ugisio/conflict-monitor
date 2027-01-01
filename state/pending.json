@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2027-01-01T20:31:26+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": true,
+  "published": "2027-01-01T19:34:00+00:00",
+  "reason": "official warning about Russia / NATO · matched “threat”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_flank_warnings",
+  "source_name": "Google News — eastern flank (PL/FI/NATO)",
+  "summary": "",
+  "text": "Poland faces ‘extremely challenging’ year, Tusk warns amid Russian threat TVP World",
+  "tier": "news",
+  "title": "Poland faces ‘extremely challenging’ year, Tusk warns amid Russian threat - TVP World",
+  "uid": "74bfe1b740ae6335",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFJWRU5TRmVsQTdKcFhtdGVzSmZOTl81WjcweV9aYXphRjRramZXdjFQMHJCRFROQmZUUERMcndDZXBySTFwS1Q3Wl81QllxMWktNkhpYjFZUENvcDc4S2tqU0o3SV81OVBkTFNuVks3cjR5TVdHOVJVR09vQ29xa3FGUlZwTUVU?oc=5",
+  "warning": true
+ }
+]
