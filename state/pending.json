@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "first_seen": "2027-01-02T10:01:41+00:00",
+  "kind": "news",
+  "lang": "en",
+  "level": 2,
+  "note": "",
+  "posted": false,
+  "published": "2027-01-02T05:26:24+00:00",
+  "reason": "region: latvia, belarus · matched “Drone”",
+  "repeat_of": "",
+  "repeats": 0,
+  "source_id": "gnews_latvia_security",
+  "source_name": "Google News — Latvia security",
+  "summary": "",
+  "text": "Vilnius Airport Closes After Drone Alert Near Belarus Border as Latvia Issues Similar Warnings Avi-Go",
+  "tier": "news",
+  "title": "Vilnius Airport Closes After Drone Alert Near Belarus Border as Latvia Issues Similar Warnings - Avi-Go",
+  "uid": "5431cf503c466e97",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BVWZNajJ1eGxwU0FDMFFhdGtrdmlrMDd5UVMxazdKdTA3dTlpMkNZMWhXVXN3dTFLV3U1UHpqLUpRUU1ralZQTjFCSDFqOVhUY1FvYUE5MzZ2TmRMUzVfSVduemV6dl96R1c1LWNqNHM1TG8?oc=5",
+  "warning": false
+ }
+]
